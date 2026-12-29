@@ -1,0 +1,19 @@
+{
+  "name": "@sickui/loaders",
+  "version": "0.1.0",
+  "description": "Animated Sick UI loaders for React",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wtfdivyansh/sick-ui-motion.git",
+    "directory": "packages/loaders"
+  },
+  "files": ["dist"],
+  "sideEffects": false,
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./*": { "types": "./dist/*.d.ts", "import": "./dist/*.js" }
+  },
+  "peerDependencies": { "react": ">=18" }
+}

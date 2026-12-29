@@ -1,0 +1,5402 @@
+[
+  {
+    "slug": "abtest",
+    "title": "A/B test",
+    "component": "GlossyAbtest",
+    "file": "icons/abtest.json"
+  },
+  {
+    "slug": "accessibility",
+    "title": "Accessibility",
+    "component": "GlossyAccessibility",
+    "file": "icons/accessibility.json"
+  },
+  {
+    "slug": "accuracy",
+    "title": "Accuracy",
+    "component": "GlossyAccuracy",
+    "file": "icons/accuracy.json"
+  },
+  {
+    "slug": "actionrun",
+    "title": "Workflow run",
+    "component": "GlossyActionrun",
+    "file": "icons/actionrun.json"
+  },
+  {
+    "slug": "activity",
+    "title": "Activity",
+    "component": "GlossyActivity",
+    "file": "icons/activity.json"
+  },
+  {
+    "slug": "add",
+    "title": "Add",
+    "component": "GlossyAdd",
+    "file": "icons/add.json"
+  },
+  {
+    "slug": "addcircle",
+    "title": "Add circle",
+    "component": "GlossyAddcircle",
+    "file": "icons/addcircle.json"
+  },
+  {
+    "slug": "addgroup",
+    "title": "Add group",
+    "component": "GlossyAddgroup",
+    "file": "icons/addgroup.json"
+  },
+  {
+    "slug": "addimage",
+    "title": "Add image",
+    "component": "GlossyAddimage",
+    "file": "icons/addimage.json"
+  },
+  {
+    "slug": "addsquare",
+    "title": "Add square",
+    "component": "GlossyAddsquare",
+    "file": "icons/addsquare.json"
+  },
+  {
+    "slug": "addtolist",
+    "title": "Add to list",
+    "component": "GlossyAddtolist",
+    "file": "icons/addtolist.json"
+  },
+  {
+    "slug": "adjust",
+    "title": "Adjust",
+    "component": "GlossyAdjust",
+    "file": "icons/adjust.json"
+  },
+  {
+    "slug": "admin",
+    "title": "Admin",
+    "component": "GlossyAdmin",
+    "file": "icons/admin.json"
+  },
+  {
+    "slug": "agent",
+    "title": "Agent",
+    "component": "GlossyAgent",
+    "file": "icons/agent.json"
+  },
+  {
+    "slug": "agenthandbook",
+    "title": "Agent handbook",
+    "component": "GlossyAgenthandbook",
+    "file": "icons/agenthandbook.json"
+  },
+  {
+    "slug": "agentinbox",
+    "title": "Agent inbox",
+    "component": "GlossyAgentinbox",
+    "file": "icons/agentinbox.json"
+  },
+  {
+    "slug": "agentloop",
+    "title": "Agent loop",
+    "component": "GlossyAgentloop",
+    "file": "icons/agentloop.json"
+  },
+  {
+    "slug": "agentskill",
+    "title": "Agent skill",
+    "component": "GlossyAgentskill",
+    "file": "icons/agentskill.json"
+  },
+  {
+    "slug": "agentteam",
+    "title": "Agent team",
+    "component": "GlossyAgentteam",
+    "file": "icons/agentteam.json"
+  },
+  {
+    "slug": "agentwallet",
+    "title": "Agent wallet",
+    "component": "GlossyAgentwallet",
+    "file": "icons/agentwallet.json"
+  },
+  {
+    "slug": "aiavatar",
+    "title": "AI avatar",
+    "component": "GlossyAiavatar",
+    "file": "icons/aiavatar.json"
+  },
+  {
+    "slug": "aicalendar",
+    "title": "AI calendar",
+    "component": "GlossyAicalendar",
+    "file": "icons/aicalendar.json"
+  },
+  {
+    "slug": "aicall",
+    "title": "AI call",
+    "component": "GlossyAicall",
+    "file": "icons/aicall.json"
+  },
+  {
+    "slug": "aichart",
+    "title": "AI chart",
+    "component": "GlossyAichart",
+    "file": "icons/aichart.json"
+  },
+  {
+    "slug": "aichat",
+    "title": "AI chat",
+    "component": "GlossyAichat",
+    "file": "icons/aichat.json"
+  },
+  {
+    "slug": "aicodereview",
+    "title": "AI code review",
+    "component": "GlossyAicodereview",
+    "file": "icons/aicodereview.json"
+  },
+  {
+    "slug": "aimail",
+    "title": "AI mail",
+    "component": "GlossyAimail",
+    "file": "icons/aimail.json"
+  },
+  {
+    "slug": "aimeeting",
+    "title": "AI meeting notes",
+    "component": "GlossyAimeeting",
+    "file": "icons/aimeeting.json"
+  },
+  {
+    "slug": "aimusic",
+    "title": "AI music",
+    "component": "GlossyAimusic",
+    "file": "icons/aimusic.json"
+  },
+  {
+    "slug": "ainotes",
+    "title": "AI notes",
+    "component": "GlossyAinotes",
+    "file": "icons/ainotes.json"
+  },
+  {
+    "slug": "aisearch",
+    "title": "AI search",
+    "component": "GlossyAisearch",
+    "file": "icons/aisearch.json"
+  },
+  {
+    "slug": "aisheet",
+    "title": "AI spreadsheet",
+    "component": "GlossyAisheet",
+    "file": "icons/aisheet.json"
+  },
+  {
+    "slug": "aislides",
+    "title": "AI slides",
+    "component": "GlossyAislides",
+    "file": "icons/aislides.json"
+  },
+  {
+    "slug": "aiwatermark",
+    "title": "AI watermark",
+    "component": "GlossyAiwatermark",
+    "file": "icons/aiwatermark.json"
+  },
+  {
+    "slug": "alarm",
+    "title": "Alarm",
+    "component": "GlossyAlarm",
+    "file": "icons/alarm.json"
+  },
+  {
+    "slug": "alertcircle",
+    "title": "Alert circle",
+    "component": "GlossyAlertcircle",
+    "file": "icons/alertcircle.json"
+  },
+  {
+    "slug": "alerts",
+    "title": "Alerts",
+    "component": "GlossyAlerts",
+    "file": "icons/alerts.json"
+  },
+  {
+    "slug": "alien",
+    "title": "Alien",
+    "component": "GlossyAlien",
+    "file": "icons/alien.json"
+  },
+  {
+    "slug": "align",
+    "title": "Align left",
+    "component": "GlossyAlign",
+    "file": "icons/align.json"
+  },
+  {
+    "slug": "aligncenter",
+    "title": "Center text",
+    "component": "GlossyAligncenter",
+    "file": "icons/aligncenter.json"
+  },
+  {
+    "slug": "alignright",
+    "title": "Align right",
+    "component": "GlossyAlignright",
+    "file": "icons/alignright.json"
+  },
+  {
+    "slug": "announce",
+    "title": "Announce",
+    "component": "GlossyAnnounce",
+    "file": "icons/announce.json"
+  },
+  {
+    "slug": "antenna",
+    "title": "Antenna",
+    "component": "GlossyAntenna",
+    "file": "icons/antenna.json"
+  },
+  {
+    "slug": "antivirus",
+    "title": "Antivirus",
+    "component": "GlossyAntivirus",
+    "file": "icons/antivirus.json"
+  },
+  {
+    "slug": "anvil",
+    "title": "Anvil",
+    "component": "GlossyAnvil",
+    "file": "icons/anvil.json"
+  },
+  {
+    "slug": "apikey",
+    "title": "API key",
+    "component": "GlossyApikey",
+    "file": "icons/apikey.json"
+  },
+  {
+    "slug": "appfolder",
+    "title": "App folder",
+    "component": "GlossyAppfolder",
+    "file": "icons/appfolder.json"
+  },
+  {
+    "slug": "apple",
+    "title": "Apple",
+    "component": "GlossyApple",
+    "file": "icons/apple.json"
+  },
+  {
+    "slug": "approve",
+    "title": "Approve",
+    "component": "GlossyApprove",
+    "file": "icons/approve.json"
+  },
+  {
+    "slug": "approvedfile",
+    "title": "Approved file",
+    "component": "GlossyApprovedfile",
+    "file": "icons/approvedfile.json"
+  },
+  {
+    "slug": "apps",
+    "title": "Apps",
+    "component": "GlossyApps",
+    "file": "icons/apps.json"
+  },
+  {
+    "slug": "archive",
+    "title": "Archive",
+    "component": "GlossyArchive",
+    "file": "icons/archive.json"
+  },
+  {
+    "slug": "areachart",
+    "title": "Area chart",
+    "component": "GlossyAreachart",
+    "file": "icons/areachart.json"
+  },
+  {
+    "slug": "arrowdown",
+    "title": "Arrow down",
+    "component": "GlossyArrowdown",
+    "file": "icons/arrowdown.json"
+  },
+  {
+    "slug": "arrowdowncircle",
+    "title": "Arrow down circle",
+    "component": "GlossyArrowdowncircle",
+    "file": "icons/arrowdowncircle.json"
+  },
+  {
+    "slug": "arrowdownleft",
+    "title": "Arrow down left",
+    "component": "GlossyArrowdownleft",
+    "file": "icons/arrowdownleft.json"
+  },
+  {
+    "slug": "arrowdownright",
+    "title": "Arrow down right",
+    "component": "GlossyArrowdownright",
+    "file": "icons/arrowdownright.json"
+  },
+  {
+    "slug": "arrowleftcircle",
+    "title": "Arrow left circle",
+    "component": "GlossyArrowleftcircle",
+    "file": "icons/arrowleftcircle.json"
+  },
+  {
+    "slug": "arrowup",
+    "title": "Arrow up",
+    "component": "GlossyArrowup",
+    "file": "icons/arrowup.json"
+  },
+  {
+    "slug": "arrowupcircle",
+    "title": "Arrow up circle",
+    "component": "GlossyArrowupcircle",
+    "file": "icons/arrowupcircle.json"
+  },
+  {
+    "slug": "arrowupright",
+    "title": "Arrow up right",
+    "component": "GlossyArrowupright",
+    "file": "icons/arrowupright.json"
+  },
+  {
+    "slug": "art",
+    "title": "Art",
+    "component": "GlossyArt",
+    "file": "icons/art.json"
+  },
+  {
+    "slug": "artifact",
+    "title": "Artifact",
+    "component": "GlossyArtifact",
+    "file": "icons/artifact.json"
+  },
+  {
+    "slug": "assign",
+    "title": "Assign",
+    "component": "GlossyAssign",
+    "file": "icons/assign.json"
+  },
+  {
+    "slug": "assistant",
+    "title": "AI assistant",
+    "component": "GlossyAssistant",
+    "file": "icons/assistant.json"
+  },
+  {
+    "slug": "asterisk",
+    "title": "Asterisk",
+    "component": "GlossyAsterisk",
+    "file": "icons/asterisk.json"
+  },
+  {
+    "slug": "astronaut",
+    "title": "Astronaut",
+    "component": "GlossyAstronaut",
+    "file": "icons/astronaut.json"
+  },
+  {
+    "slug": "atm",
+    "title": "ATM",
+    "component": "GlossyAtm",
+    "file": "icons/atm.json"
+  },
+  {
+    "slug": "atom",
+    "title": "Atom",
+    "component": "GlossyAtom",
+    "file": "icons/atom.json"
+  },
+  {
+    "slug": "attach",
+    "title": "Attach",
+    "component": "GlossyAttach",
+    "file": "icons/attach.json"
+  },
+  {
+    "slug": "attention",
+    "title": "Attention",
+    "component": "GlossyAttention",
+    "file": "icons/attention.json"
+  },
+  {
+    "slug": "audiofile",
+    "title": "Audio file",
+    "component": "GlossyAudiofile",
+    "file": "icons/audiofile.json"
+  },
+  {
+    "slug": "audit",
+    "title": "Audit",
+    "component": "GlossyAudit",
+    "file": "icons/audit.json"
+  },
+  {
+    "slug": "automode",
+    "title": "Auto mode",
+    "component": "GlossyAutomode",
+    "file": "icons/automode.json"
+  },
+  {
+    "slug": "autopilot",
+    "title": "Autopilot",
+    "component": "GlossyAutopilot",
+    "file": "icons/autopilot.json"
+  },
+  {
+    "slug": "award",
+    "title": "Award",
+    "component": "GlossyAward",
+    "file": "icons/award.json"
+  },
+  {
+    "slug": "axe",
+    "title": "Axe",
+    "component": "GlossyAxe",
+    "file": "icons/axe.json"
+  },
+  {
+    "slug": "back",
+    "title": "Back",
+    "component": "GlossyBack",
+    "file": "icons/back.json"
+  },
+  {
+    "slug": "backdoor",
+    "title": "Backdoor",
+    "component": "GlossyBackdoor",
+    "file": "icons/backdoor.json"
+  },
+  {
+    "slug": "backgroundagent",
+    "title": "Background agent",
+    "component": "GlossyBackgroundagent",
+    "file": "icons/backgroundagent.json"
+  },
+  {
+    "slug": "backup",
+    "title": "Backup",
+    "component": "GlossyBackup",
+    "file": "icons/backup.json"
+  },
+  {
+    "slug": "bag",
+    "title": "Shopping",
+    "component": "GlossyBag",
+    "file": "icons/bag.json"
+  },
+  {
+    "slug": "bandage",
+    "title": "Bandage",
+    "component": "GlossyBandage",
+    "file": "icons/bandage.json"
+  },
+  {
+    "slug": "bank",
+    "title": "Bank",
+    "component": "GlossyBank",
+    "file": "icons/bank.json"
+  },
+  {
+    "slug": "barchart",
+    "title": "Bar chart",
+    "component": "GlossyBarchart",
+    "file": "icons/barchart.json"
+  },
+  {
+    "slug": "barcode",
+    "title": "Barcode",
+    "component": "GlossyBarcode",
+    "file": "icons/barcode.json"
+  },
+  {
+    "slug": "basket",
+    "title": "Basket",
+    "component": "GlossyBasket",
+    "file": "icons/basket.json"
+  },
+  {
+    "slug": "battery",
+    "title": "Battery",
+    "component": "GlossyBattery",
+    "file": "icons/battery.json"
+  },
+  {
+    "slug": "bee",
+    "title": "Bee",
+    "component": "GlossyBee",
+    "file": "icons/bee.json"
+  },
+  {
+    "slug": "bell",
+    "title": "Notifications",
+    "component": "GlossyBell",
+    "file": "icons/bell.json"
+  },
+  {
+    "slug": "belloff",
+    "title": "Quiet mode",
+    "component": "GlossyBelloff",
+    "file": "icons/belloff.json"
+  },
+  {
+    "slug": "bellringing",
+    "title": "Bell ringing",
+    "component": "GlossyBellringing",
+    "file": "icons/bellringing.json"
+  },
+  {
+    "slug": "benchmark",
+    "title": "Benchmark",
+    "component": "GlossyBenchmark",
+    "file": "icons/benchmark.json"
+  },
+  {
+    "slug": "bike",
+    "title": "Bicycle",
+    "component": "GlossyBike",
+    "file": "icons/bike.json"
+  },
+  {
+    "slug": "bill",
+    "title": "Invoice",
+    "component": "GlossyBill",
+    "file": "icons/bill.json"
+  },
+  {
+    "slug": "billing",
+    "title": "Billing",
+    "component": "GlossyBilling",
+    "file": "icons/billing.json"
+  },
+  {
+    "slug": "birthday",
+    "title": "Birthday",
+    "component": "GlossyBirthday",
+    "file": "icons/birthday.json"
+  },
+  {
+    "slug": "blame",
+    "title": "Line history",
+    "component": "GlossyBlame",
+    "file": "icons/blame.json"
+  },
+  {
+    "slug": "blend",
+    "title": "Blend",
+    "component": "GlossyBlend",
+    "file": "icons/blend.json"
+  },
+  {
+    "slug": "block",
+    "title": "Block",
+    "component": "GlossyBlock",
+    "file": "icons/block.json"
+  },
+  {
+    "slug": "blocks",
+    "title": "Blocks",
+    "component": "GlossyBlocks",
+    "file": "icons/blocks.json"
+  },
+  {
+    "slug": "bluegreen",
+    "title": "Blue-green deploy",
+    "component": "GlossyBluegreen",
+    "file": "icons/bluegreen.json"
+  },
+  {
+    "slug": "bluetooth",
+    "title": "Bluetooth",
+    "component": "GlossyBluetooth",
+    "file": "icons/bluetooth.json"
+  },
+  {
+    "slug": "board",
+    "title": "Kanban",
+    "component": "GlossyBoard",
+    "file": "icons/board.json"
+  },
+  {
+    "slug": "bold",
+    "title": "Bold",
+    "component": "GlossyBold",
+    "file": "icons/bold.json"
+  },
+  {
+    "slug": "bomb",
+    "title": "Bomb",
+    "component": "GlossyBomb",
+    "file": "icons/bomb.json"
+  },
+  {
+    "slug": "bookmark",
+    "title": "Bookmark",
+    "component": "GlossyBookmark",
+    "file": "icons/bookmark.json"
+  },
+  {
+    "slug": "bookmarkadd",
+    "title": "Bookmark add",
+    "component": "GlossyBookmarkadd",
+    "file": "icons/bookmarkadd.json"
+  },
+  {
+    "slug": "boot",
+    "title": "Speed boot",
+    "component": "GlossyBoot",
+    "file": "icons/boot.json"
+  },
+  {
+    "slug": "borders",
+    "title": "Borders",
+    "component": "GlossyBorders",
+    "file": "icons/borders.json"
+  },
+  {
+    "slug": "bottompanel",
+    "title": "Bottom panel",
+    "component": "GlossyBottompanel",
+    "file": "icons/bottompanel.json"
+  },
+  {
+    "slug": "bow",
+    "title": "Bow",
+    "component": "GlossyBow",
+    "file": "icons/bow.json"
+  },
+  {
+    "slug": "braces",
+    "title": "Braces",
+    "component": "GlossyBraces",
+    "file": "icons/braces.json"
+  },
+  {
+    "slug": "brain",
+    "title": "Brain",
+    "component": "GlossyBrain",
+    "file": "icons/brain.json"
+  },
+  {
+    "slug": "branch",
+    "title": "Branch",
+    "component": "GlossyBranch",
+    "file": "icons/branch.json"
+  },
+  {
+    "slug": "breadboard",
+    "title": "Breadboard",
+    "component": "GlossyBreadboard",
+    "file": "icons/breadboard.json"
+  },
+  {
+    "slug": "breakpoint",
+    "title": "Breakpoint",
+    "component": "GlossyBreakpoint",
+    "file": "icons/breakpoint.json"
+  },
+  {
+    "slug": "broadcast",
+    "title": "Broadcast",
+    "component": "GlossyBroadcast",
+    "file": "icons/broadcast.json"
+  },
+  {
+    "slug": "brokenimage",
+    "title": "Broken image",
+    "component": "GlossyBrokenimage",
+    "file": "icons/brokenimage.json"
+  },
+  {
+    "slug": "browse",
+    "title": "Browse",
+    "component": "GlossyBrowse",
+    "file": "icons/browse.json"
+  },
+  {
+    "slug": "browser",
+    "title": "Browser",
+    "component": "GlossyBrowser",
+    "file": "icons/browser.json"
+  },
+  {
+    "slug": "browseragent",
+    "title": "Browser agent",
+    "component": "GlossyBrowseragent",
+    "file": "icons/browseragent.json"
+  },
+  {
+    "slug": "bubbles",
+    "title": "Messages",
+    "component": "GlossyBubbles",
+    "file": "icons/bubbles.json"
+  },
+  {
+    "slug": "budget",
+    "title": "Budget",
+    "component": "GlossyBudget",
+    "file": "icons/budget.json"
+  },
+  {
+    "slug": "bug",
+    "title": "Bug",
+    "component": "GlossyBug",
+    "file": "icons/bug.json"
+  },
+  {
+    "slug": "bugbounty",
+    "title": "Bug bounty",
+    "component": "GlossyBugbounty",
+    "file": "icons/bugbounty.json"
+  },
+  {
+    "slug": "building",
+    "title": "Building",
+    "component": "GlossyBuilding",
+    "file": "icons/building.json"
+  },
+  {
+    "slug": "bullets",
+    "title": "Bulleted list",
+    "component": "GlossyBullets",
+    "file": "icons/bullets.json"
+  },
+  {
+    "slug": "bundle",
+    "title": "Bundle",
+    "component": "GlossyBundle",
+    "file": "icons/bundle.json"
+  },
+  {
+    "slug": "bus",
+    "title": "Bus",
+    "component": "GlossyBus",
+    "file": "icons/bus.json"
+  },
+  {
+    "slug": "butterfly",
+    "title": "Butterfly",
+    "component": "GlossyButterfly",
+    "file": "icons/butterfly.json"
+  },
+  {
+    "slug": "cache",
+    "title": "Cache",
+    "component": "GlossyCache",
+    "file": "icons/cache.json"
+  },
+  {
+    "slug": "cactus",
+    "title": "Cactus",
+    "component": "GlossyCactus",
+    "file": "icons/cactus.json"
+  },
+  {
+    "slug": "calculator",
+    "title": "Calculator",
+    "component": "GlossyCalculator",
+    "file": "icons/calculator.json"
+  },
+  {
+    "slug": "calendar",
+    "title": "Calendar",
+    "component": "GlossyCalendar",
+    "file": "icons/calendar.json"
+  },
+  {
+    "slug": "calendarcheck",
+    "title": "Calendar check",
+    "component": "GlossyCalendarcheck",
+    "file": "icons/calendarcheck.json"
+  },
+  {
+    "slug": "calendarevent",
+    "title": "Add event",
+    "component": "GlossyCalendarevent",
+    "file": "icons/calendarevent.json"
+  },
+  {
+    "slug": "call",
+    "title": "Call",
+    "component": "GlossyCall",
+    "file": "icons/call.json"
+  },
+  {
+    "slug": "camera",
+    "title": "Camera",
+    "component": "GlossyCamera",
+    "file": "icons/camera.json"
+  },
+  {
+    "slug": "cameraoff",
+    "title": "Camera off",
+    "component": "GlossyCameraoff",
+    "file": "icons/cameraoff.json"
+  },
+  {
+    "slug": "camp",
+    "title": "Camp",
+    "component": "GlossyCamp",
+    "file": "icons/camp.json"
+  },
+  {
+    "slug": "canary",
+    "title": "Canary release",
+    "component": "GlossyCanary",
+    "file": "icons/canary.json"
+  },
+  {
+    "slug": "captions",
+    "title": "Captions",
+    "component": "GlossyCaptions",
+    "file": "icons/captions.json"
+  },
+  {
+    "slug": "car",
+    "title": "Car",
+    "component": "GlossyCar",
+    "file": "icons/car.json"
+  },
+  {
+    "slug": "card",
+    "title": "Card",
+    "component": "GlossyCard",
+    "file": "icons/card.json"
+  },
+  {
+    "slug": "carousel",
+    "title": "Carousel",
+    "component": "GlossyCarousel",
+    "file": "icons/carousel.json"
+  },
+  {
+    "slug": "cart",
+    "title": "Cart",
+    "component": "GlossyCart",
+    "file": "icons/cart.json"
+  },
+  {
+    "slug": "cash",
+    "title": "Cash",
+    "component": "GlossyCash",
+    "file": "icons/cash.json"
+  },
+  {
+    "slug": "cdn",
+    "title": "CDN",
+    "component": "GlossyCdn",
+    "file": "icons/cdn.json"
+  },
+  {
+    "slug": "certificate",
+    "title": "Certificate",
+    "component": "GlossyCertificate",
+    "file": "icons/certificate.json"
+  },
+  {
+    "slug": "chainofthought",
+    "title": "Chain of thought",
+    "component": "GlossyChainofthought",
+    "file": "icons/chainofthought.json"
+  },
+  {
+    "slug": "charger",
+    "title": "Charger",
+    "component": "GlossyCharger",
+    "file": "icons/charger.json"
+  },
+  {
+    "slug": "chat",
+    "title": "Chat",
+    "component": "GlossyChat",
+    "file": "icons/chat.json"
+  },
+  {
+    "slug": "checkbox",
+    "title": "Checkbox ticked",
+    "component": "GlossyCheckbox",
+    "file": "icons/checkbox.json"
+  },
+  {
+    "slug": "checkcircle",
+    "title": "Check circle",
+    "component": "GlossyCheckcircle",
+    "file": "icons/checkcircle.json"
+  },
+  {
+    "slug": "checkpoint",
+    "title": "Checkpoint",
+    "component": "GlossyCheckpoint",
+    "file": "icons/checkpoint.json"
+  },
+  {
+    "slug": "cherrypick",
+    "title": "Cherry-pick",
+    "component": "GlossyCherrypick",
+    "file": "icons/cherrypick.json"
+  },
+  {
+    "slug": "chest",
+    "title": "Treasure",
+    "component": "GlossyChest",
+    "file": "icons/chest.json"
+  },
+  {
+    "slug": "chevron",
+    "title": "Chevron",
+    "component": "GlossyChevron",
+    "file": "icons/chevron.json"
+  },
+  {
+    "slug": "chevronleft",
+    "title": "Chevron left",
+    "component": "GlossyChevronleft",
+    "file": "icons/chevronleft.json"
+  },
+  {
+    "slug": "chevronright",
+    "title": "Chevron right",
+    "component": "GlossyChevronright",
+    "file": "icons/chevronright.json"
+  },
+  {
+    "slug": "chevronup",
+    "title": "Chevron up",
+    "component": "GlossyChevronup",
+    "file": "icons/chevronup.json"
+  },
+  {
+    "slug": "chunking",
+    "title": "Chunking",
+    "component": "GlossyChunking",
+    "file": "icons/chunking.json"
+  },
+  {
+    "slug": "circle",
+    "title": "Circle",
+    "component": "GlossyCircle",
+    "file": "icons/circle.json"
+  },
+  {
+    "slug": "cite",
+    "title": "Cite",
+    "component": "GlossyCite",
+    "file": "icons/cite.json"
+  },
+  {
+    "slug": "clamp",
+    "title": "Clamp",
+    "component": "GlossyClamp",
+    "file": "icons/clamp.json"
+  },
+  {
+    "slug": "cleanup",
+    "title": "Clean up",
+    "component": "GlossyCleanup",
+    "file": "icons/cleanup.json"
+  },
+  {
+    "slug": "clipboard",
+    "title": "Clipboard",
+    "component": "GlossyClipboard",
+    "file": "icons/clipboard.json"
+  },
+  {
+    "slug": "clipboardcheck",
+    "title": "Clipboard check",
+    "component": "GlossyClipboardcheck",
+    "file": "icons/clipboardcheck.json"
+  },
+  {
+    "slug": "clock",
+    "title": "Clock",
+    "component": "GlossyClock",
+    "file": "icons/clock.json"
+  },
+  {
+    "slug": "clonerepo",
+    "title": "Clone repository",
+    "component": "GlossyClonerepo",
+    "file": "icons/clonerepo.json"
+  },
+  {
+    "slug": "close",
+    "title": "Close",
+    "component": "GlossyClose",
+    "file": "icons/close.json"
+  },
+  {
+    "slug": "closedissue",
+    "title": "Closed issue",
+    "component": "GlossyClosedissue",
+    "file": "icons/closedissue.json"
+  },
+  {
+    "slug": "closedpr",
+    "title": "Closed pull request",
+    "component": "GlossyClosedpr",
+    "file": "icons/closedpr.json"
+  },
+  {
+    "slug": "closepanel",
+    "title": "Close panel",
+    "component": "GlossyClosepanel",
+    "file": "icons/closepanel.json"
+  },
+  {
+    "slug": "cloud",
+    "title": "Cloud",
+    "component": "GlossyCloud",
+    "file": "icons/cloud.json"
+  },
+  {
+    "slug": "clouddownload",
+    "title": "Cloud download",
+    "component": "GlossyClouddownload",
+    "file": "icons/clouddownload.json"
+  },
+  {
+    "slug": "cloudoff",
+    "title": "Cloud off",
+    "component": "GlossyCloudoff",
+    "file": "icons/cloudoff.json"
+  },
+  {
+    "slug": "cloudserver",
+    "title": "Cloud server",
+    "component": "GlossyCloudserver",
+    "file": "icons/cloudserver.json"
+  },
+  {
+    "slug": "cloudsync",
+    "title": "Cloud sync",
+    "component": "GlossyCloudsync",
+    "file": "icons/cloudsync.json"
+  },
+  {
+    "slug": "cloudupload",
+    "title": "Cloud upload",
+    "component": "GlossyCloudupload",
+    "file": "icons/cloudupload.json"
+  },
+  {
+    "slug": "code",
+    "title": "Code",
+    "component": "GlossyCode",
+    "file": "icons/code.json"
+  },
+  {
+    "slug": "codeblock",
+    "title": "Code block",
+    "component": "GlossyCodeblock",
+    "file": "icons/codeblock.json"
+  },
+  {
+    "slug": "codecomment",
+    "title": "Code comment",
+    "component": "GlossyCodecomment",
+    "file": "icons/codecomment.json"
+  },
+  {
+    "slug": "codecompletion",
+    "title": "Code completion",
+    "component": "GlossyCodecompletion",
+    "file": "icons/codecompletion.json"
+  },
+  {
+    "slug": "codefile",
+    "title": "Code file",
+    "component": "GlossyCodefile",
+    "file": "icons/codefile.json"
+  },
+  {
+    "slug": "codefolding",
+    "title": "Code folding",
+    "component": "GlossyCodefolding",
+    "file": "icons/codefolding.json"
+  },
+  {
+    "slug": "codegeneration",
+    "title": "Code generation",
+    "component": "GlossyCodegeneration",
+    "file": "icons/codegeneration.json"
+  },
+  {
+    "slug": "codeowner",
+    "title": "Code owner",
+    "component": "GlossyCodeowner",
+    "file": "icons/codeowner.json"
+  },
+  {
+    "slug": "codespace",
+    "title": "Cloud workspace",
+    "component": "GlossyCodespace",
+    "file": "icons/codespace.json"
+  },
+  {
+    "slug": "coffee",
+    "title": "Coffee",
+    "component": "GlossyCoffee",
+    "file": "icons/coffee.json"
+  },
+  {
+    "slug": "coins",
+    "title": "Coins",
+    "component": "GlossyCoins",
+    "file": "icons/coins.json"
+  },
+  {
+    "slug": "collapse",
+    "title": "Collapse",
+    "component": "GlossyCollapse",
+    "file": "icons/collapse.json"
+  },
+  {
+    "slug": "collapserows",
+    "title": "Collapse rows",
+    "component": "GlossyCollapserows",
+    "file": "icons/collapserows.json"
+  },
+  {
+    "slug": "columns",
+    "title": "Columns",
+    "component": "GlossyColumns",
+    "file": "icons/columns.json"
+  },
+  {
+    "slug": "comet",
+    "title": "Comet",
+    "component": "GlossyComet",
+    "file": "icons/comet.json"
+  },
+  {
+    "slug": "commandkey",
+    "title": "Command key",
+    "component": "GlossyCommandkey",
+    "file": "icons/commandkey.json"
+  },
+  {
+    "slug": "commandpalette",
+    "title": "Command palette",
+    "component": "GlossyCommandpalette",
+    "file": "icons/commandpalette.json"
+  },
+  {
+    "slug": "commit",
+    "title": "Commit",
+    "component": "GlossyCommit",
+    "file": "icons/commit.json"
+  },
+  {
+    "slug": "compare",
+    "title": "Compare",
+    "component": "GlossyCompare",
+    "file": "icons/compare.json"
+  },
+  {
+    "slug": "comparebranches",
+    "title": "Compare branches",
+    "component": "GlossyComparebranches",
+    "file": "icons/comparebranches.json"
+  },
+  {
+    "slug": "compass",
+    "title": "Compass",
+    "component": "GlossyCompass",
+    "file": "icons/compass.json"
+  },
+  {
+    "slug": "compute",
+    "title": "Compute",
+    "component": "GlossyCompute",
+    "file": "icons/compute.json"
+  },
+  {
+    "slug": "computeruse",
+    "title": "Computer use",
+    "component": "GlossyComputeruse",
+    "file": "icons/computeruse.json"
+  },
+  {
+    "slug": "confidence",
+    "title": "Confidence",
+    "component": "GlossyConfidence",
+    "file": "icons/confidence.json"
+  },
+  {
+    "slug": "configfile",
+    "title": "Config file",
+    "component": "GlossyConfigfile",
+    "file": "icons/configfile.json"
+  },
+  {
+    "slug": "conflict",
+    "title": "Merge conflict",
+    "component": "GlossyConflict",
+    "file": "icons/conflict.json"
+  },
+  {
+    "slug": "connect",
+    "title": "Connect",
+    "component": "GlossyConnect",
+    "file": "icons/connect.json"
+  },
+  {
+    "slug": "construction",
+    "title": "Construction",
+    "component": "GlossyConstruction",
+    "file": "icons/construction.json"
+  },
+  {
+    "slug": "contactcard",
+    "title": "Contact card",
+    "component": "GlossyContactcard",
+    "file": "icons/contactcard.json"
+  },
+  {
+    "slug": "contacts",
+    "title": "Contacts",
+    "component": "GlossyContacts",
+    "file": "icons/contacts.json"
+  },
+  {
+    "slug": "containers",
+    "title": "Containers",
+    "component": "GlossyContainers",
+    "file": "icons/containers.json"
+  },
+  {
+    "slug": "context",
+    "title": "Context",
+    "component": "GlossyContext",
+    "file": "icons/context.json"
+  },
+  {
+    "slug": "contextlimit",
+    "title": "Context limit",
+    "component": "GlossyContextlimit",
+    "file": "icons/contextlimit.json"
+  },
+  {
+    "slug": "contributions",
+    "title": "Contribution graph",
+    "component": "GlossyContributions",
+    "file": "icons/contributions.json"
+  },
+  {
+    "slug": "cookie",
+    "title": "Cookie",
+    "component": "GlossyCookie",
+    "file": "icons/cookie.json"
+  },
+  {
+    "slug": "coolingfan",
+    "title": "Cooling fan",
+    "component": "GlossyCoolingfan",
+    "file": "icons/coolingfan.json"
+  },
+  {
+    "slug": "copy",
+    "title": "Copy",
+    "component": "GlossyCopy",
+    "file": "icons/copy.json"
+  },
+  {
+    "slug": "couch",
+    "title": "Sofa",
+    "component": "GlossyCouch",
+    "file": "icons/couch.json"
+  },
+  {
+    "slug": "coupon",
+    "title": "Coupon",
+    "component": "GlossyCoupon",
+    "file": "icons/coupon.json"
+  },
+  {
+    "slug": "coverage",
+    "title": "Code coverage",
+    "component": "GlossyCoverage",
+    "file": "icons/coverage.json"
+  },
+  {
+    "slug": "cpu",
+    "title": "Processor",
+    "component": "GlossyCpu",
+    "file": "icons/cpu.json"
+  },
+  {
+    "slug": "cronjob",
+    "title": "Scheduled job",
+    "component": "GlossyCronjob",
+    "file": "icons/cronjob.json"
+  },
+  {
+    "slug": "crop",
+    "title": "Crop",
+    "component": "GlossyCrop",
+    "file": "icons/crop.json"
+  },
+  {
+    "slug": "crosshair",
+    "title": "Crosshair",
+    "component": "GlossyCrosshair",
+    "file": "icons/crosshair.json"
+  },
+  {
+    "slug": "cursor",
+    "title": "Cursor",
+    "component": "GlossyCursor",
+    "file": "icons/cursor.json"
+  },
+  {
+    "slug": "cut",
+    "title": "Cut",
+    "component": "GlossyCut",
+    "file": "icons/cut.json"
+  },
+  {
+    "slug": "dashboard",
+    "title": "Dashboard",
+    "component": "GlossyDashboard",
+    "file": "icons/dashboard.json"
+  },
+  {
+    "slug": "dashedcircle",
+    "title": "Dashed circle",
+    "component": "GlossyDashedcircle",
+    "file": "icons/dashedcircle.json"
+  },
+  {
+    "slug": "database",
+    "title": "Database",
+    "component": "GlossyDatabase",
+    "file": "icons/database.json"
+  },
+  {
+    "slug": "databasesync",
+    "title": "Database sync",
+    "component": "GlossyDatabasesync",
+    "file": "icons/databasesync.json"
+  },
+  {
+    "slug": "datacleaning",
+    "title": "Data cleaning",
+    "component": "GlossyDatacleaning",
+    "file": "icons/datacleaning.json"
+  },
+  {
+    "slug": "datalake",
+    "title": "Data lake",
+    "component": "GlossyDatalake",
+    "file": "icons/datalake.json"
+  },
+  {
+    "slug": "dataset",
+    "title": "Dataset",
+    "component": "GlossyDataset",
+    "file": "icons/dataset.json"
+  },
+  {
+    "slug": "daterange",
+    "title": "Date range",
+    "component": "GlossyDaterange",
+    "file": "icons/daterange.json"
+  },
+  {
+    "slug": "deadline",
+    "title": "Due date",
+    "component": "GlossyDeadline",
+    "file": "icons/deadline.json"
+  },
+  {
+    "slug": "debug",
+    "title": "Debug",
+    "component": "GlossyDebug",
+    "file": "icons/debug.json"
+  },
+  {
+    "slug": "decrypt",
+    "title": "Decrypt",
+    "component": "GlossyDecrypt",
+    "file": "icons/decrypt.json"
+  },
+  {
+    "slug": "deepresearch",
+    "title": "Deep research",
+    "component": "GlossyDeepresearch",
+    "file": "icons/deepresearch.json"
+  },
+  {
+    "slug": "deletebranch",
+    "title": "Delete branch",
+    "component": "GlossyDeletebranch",
+    "file": "icons/deletebranch.json"
+  },
+  {
+    "slug": "deletefile",
+    "title": "Delete file",
+    "component": "GlossyDeletefile",
+    "file": "icons/deletefile.json"
+  },
+  {
+    "slug": "deletefolder",
+    "title": "Delete folder",
+    "component": "GlossyDeletefolder",
+    "file": "icons/deletefolder.json"
+  },
+  {
+    "slug": "delivery",
+    "title": "Delivery",
+    "component": "GlossyDelivery",
+    "file": "icons/delivery.json"
+  },
+  {
+    "slug": "dependabot",
+    "title": "Dependency bot",
+    "component": "GlossyDependabot",
+    "file": "icons/dependabot.json"
+  },
+  {
+    "slug": "dependencygraph",
+    "title": "Dependency graph",
+    "component": "GlossyDependencygraph",
+    "file": "icons/dependencygraph.json"
+  },
+  {
+    "slug": "deploy",
+    "title": "Deploy",
+    "component": "GlossyDeploy",
+    "file": "icons/deploy.json"
+  },
+  {
+    "slug": "depthmap",
+    "title": "Depth map",
+    "component": "GlossyDepthmap",
+    "file": "icons/depthmap.json"
+  },
+  {
+    "slug": "desktop",
+    "title": "Desktop",
+    "component": "GlossyDesktop",
+    "file": "icons/desktop.json"
+  },
+  {
+    "slug": "dessert",
+    "title": "Dessert",
+    "component": "GlossyDessert",
+    "file": "icons/dessert.json"
+  },
+  {
+    "slug": "detection",
+    "title": "Object detection",
+    "component": "GlossyDetection",
+    "file": "icons/detection.json"
+  },
+  {
+    "slug": "diamond",
+    "title": "Diamond",
+    "component": "GlossyDiamond",
+    "file": "icons/diamond.json"
+  },
+  {
+    "slug": "diff",
+    "title": "Changes",
+    "component": "GlossyDiff",
+    "file": "icons/diff.json"
+  },
+  {
+    "slug": "directory",
+    "title": "Folder",
+    "component": "GlossyDirectory",
+    "file": "icons/directory.json"
+  },
+  {
+    "slug": "discussion",
+    "title": "Discussions",
+    "component": "GlossyDiscussion",
+    "file": "icons/discussion.json"
+  },
+  {
+    "slug": "disk",
+    "title": "Hard drive",
+    "component": "GlossyDisk",
+    "file": "icons/disk.json"
+  },
+  {
+    "slug": "dislike",
+    "title": "Thumbs down",
+    "component": "GlossyDislike",
+    "file": "icons/dislike.json"
+  },
+  {
+    "slug": "distillation",
+    "title": "Distillation",
+    "component": "GlossyDistillation",
+    "file": "icons/distillation.json"
+  },
+  {
+    "slug": "dns",
+    "title": "DNS",
+    "component": "GlossyDns",
+    "file": "icons/dns.json"
+  },
+  {
+    "slug": "document",
+    "title": "Document",
+    "component": "GlossyDocument",
+    "file": "icons/document.json"
+  },
+  {
+    "slug": "dollar",
+    "title": "Dollar",
+    "component": "GlossyDollar",
+    "file": "icons/dollar.json"
+  },
+  {
+    "slug": "done",
+    "title": "Done",
+    "component": "GlossyDone",
+    "file": "icons/done.json"
+  },
+  {
+    "slug": "door",
+    "title": "Door",
+    "component": "GlossyDoor",
+    "file": "icons/door.json"
+  },
+  {
+    "slug": "doublecheck",
+    "title": "Double check",
+    "component": "GlossyDoublecheck",
+    "file": "icons/doublecheck.json"
+  },
+  {
+    "slug": "doublechevrondown",
+    "title": "Double chevron down",
+    "component": "GlossyDoublechevrondown",
+    "file": "icons/doublechevrondown.json"
+  },
+  {
+    "slug": "doublechevronup",
+    "title": "Double chevron up",
+    "component": "GlossyDoublechevronup",
+    "file": "icons/doublechevronup.json"
+  },
+  {
+    "slug": "doubletap",
+    "title": "Double tap",
+    "component": "GlossyDoubletap",
+    "file": "icons/doubletap.json"
+  },
+  {
+    "slug": "download",
+    "title": "Download",
+    "component": "GlossyDownload",
+    "file": "icons/download.json"
+  },
+  {
+    "slug": "downloadfile",
+    "title": "Download file",
+    "component": "GlossyDownloadfile",
+    "file": "icons/downloadfile.json"
+  },
+  {
+    "slug": "draftpr",
+    "title": "Draft pull request",
+    "component": "GlossyDraftpr",
+    "file": "icons/draftpr.json"
+  },
+  {
+    "slug": "drafts",
+    "title": "Drafts",
+    "component": "GlossyDrafts",
+    "file": "icons/drafts.json"
+  },
+  {
+    "slug": "drag",
+    "title": "Drag handle",
+    "component": "GlossyDrag",
+    "file": "icons/drag.json"
+  },
+  {
+    "slug": "dragsideways",
+    "title": "Drag sideways",
+    "component": "GlossyDragsideways",
+    "file": "icons/dragsideways.json"
+  },
+  {
+    "slug": "drill",
+    "title": "Drill",
+    "component": "GlossyDrill",
+    "file": "icons/drill.json"
+  },
+  {
+    "slug": "drink",
+    "title": "Drink",
+    "component": "GlossyDrink",
+    "file": "icons/drink.json"
+  },
+  {
+    "slug": "drone",
+    "title": "Drone",
+    "component": "GlossyDrone",
+    "file": "icons/drone.json"
+  },
+  {
+    "slug": "dropper",
+    "title": "Eyedropper",
+    "component": "GlossyDropper",
+    "file": "icons/dropper.json"
+  },
+  {
+    "slug": "duplicate",
+    "title": "Duplicate",
+    "component": "GlossyDuplicate",
+    "file": "icons/duplicate.json"
+  },
+  {
+    "slug": "edge",
+    "title": "Edge function",
+    "component": "GlossyEdge",
+    "file": "icons/edge.json"
+  },
+  {
+    "slug": "edit",
+    "title": "Edit",
+    "component": "GlossyEdit",
+    "file": "icons/edit.json"
+  },
+  {
+    "slug": "editfile",
+    "title": "Edit file",
+    "component": "GlossyEditfile",
+    "file": "icons/editfile.json"
+  },
+  {
+    "slug": "editprofile",
+    "title": "Edit profile",
+    "component": "GlossyEditprofile",
+    "file": "icons/editprofile.json"
+  },
+  {
+    "slug": "editwithai",
+    "title": "Edit with AI",
+    "component": "GlossyEditwithai",
+    "file": "icons/editwithai.json"
+  },
+  {
+    "slug": "embedding",
+    "title": "Embedding",
+    "component": "GlossyEmbedding",
+    "file": "icons/embedding.json"
+  },
+  {
+    "slug": "emoji",
+    "title": "Smile",
+    "component": "GlossyEmoji",
+    "file": "icons/emoji.json"
+  },
+  {
+    "slug": "encrypt",
+    "title": "Encrypt",
+    "component": "GlossyEncrypt",
+    "file": "icons/encrypt.json"
+  },
+  {
+    "slug": "enterkey",
+    "title": "Enter key",
+    "component": "GlossyEnterkey",
+    "file": "icons/enterkey.json"
+  },
+  {
+    "slug": "envelope",
+    "title": "Envelope",
+    "component": "GlossyEnvelope",
+    "file": "icons/envelope.json"
+  },
+  {
+    "slug": "envfile",
+    "title": "Env file",
+    "component": "GlossyEnvfile",
+    "file": "icons/envfile.json"
+  },
+  {
+    "slug": "eraser",
+    "title": "Eraser",
+    "component": "GlossyEraser",
+    "file": "icons/eraser.json"
+  },
+  {
+    "slug": "errorcircle",
+    "title": "Error circle",
+    "component": "GlossyErrorcircle",
+    "file": "icons/errorcircle.json"
+  },
+  {
+    "slug": "ethernet",
+    "title": "Ethernet",
+    "component": "GlossyEthernet",
+    "file": "icons/ethernet.json"
+  },
+  {
+    "slug": "evaluation",
+    "title": "Evaluation",
+    "component": "GlossyEvaluation",
+    "file": "icons/evaluation.json"
+  },
+  {
+    "slug": "exchange",
+    "title": "Exchange",
+    "component": "GlossyExchange",
+    "file": "icons/exchange.json"
+  },
+  {
+    "slug": "exclamation",
+    "title": "Exclamation mark",
+    "component": "GlossyExclamation",
+    "file": "icons/exclamation.json"
+  },
+  {
+    "slug": "expand",
+    "title": "Expand",
+    "component": "GlossyExpand",
+    "file": "icons/expand.json"
+  },
+  {
+    "slug": "experiment",
+    "title": "Experiment",
+    "component": "GlossyExperiment",
+    "file": "icons/experiment.json"
+  },
+  {
+    "slug": "export",
+    "title": "Export",
+    "component": "GlossyExport",
+    "file": "icons/export.json"
+  },
+  {
+    "slug": "external",
+    "title": "Open link",
+    "component": "GlossyExternal",
+    "file": "icons/external.json"
+  },
+  {
+    "slug": "facescan",
+    "title": "Face scan",
+    "component": "GlossyFacescan",
+    "file": "icons/facescan.json"
+  },
+  {
+    "slug": "favourite",
+    "title": "Favourite",
+    "component": "GlossyFavourite",
+    "file": "icons/favourite.json"
+  },
+  {
+    "slug": "feather",
+    "title": "Feather",
+    "component": "GlossyFeather",
+    "file": "icons/feather.json"
+  },
+  {
+    "slug": "featureflag",
+    "title": "Feature flag",
+    "component": "GlossyFeatureflag",
+    "file": "icons/featureflag.json"
+  },
+  {
+    "slug": "feedback",
+    "title": "Feedback",
+    "component": "GlossyFeedback",
+    "file": "icons/feedback.json"
+  },
+  {
+    "slug": "fileplus",
+    "title": "New document",
+    "component": "GlossyFileplus",
+    "file": "icons/fileplus.json"
+  },
+  {
+    "slug": "filewarning",
+    "title": "File warning",
+    "component": "GlossyFilewarning",
+    "file": "icons/filewarning.json"
+  },
+  {
+    "slug": "filter",
+    "title": "Filter",
+    "component": "GlossyFilter",
+    "file": "icons/filter.json"
+  },
+  {
+    "slug": "filterlines",
+    "title": "Filter lines",
+    "component": "GlossyFilterlines",
+    "file": "icons/filterlines.json"
+  },
+  {
+    "slug": "findinfile",
+    "title": "Find in file",
+    "component": "GlossyFindinfile",
+    "file": "icons/findinfile.json"
+  },
+  {
+    "slug": "finetuning",
+    "title": "Fine-tuning",
+    "component": "GlossyFinetuning",
+    "file": "icons/finetuning.json"
+  },
+  {
+    "slug": "fingerprint",
+    "title": "Fingerprint",
+    "component": "GlossyFingerprint",
+    "file": "icons/fingerprint.json"
+  },
+  {
+    "slug": "firewall",
+    "title": "Firewall",
+    "component": "GlossyFirewall",
+    "file": "icons/firewall.json"
+  },
+  {
+    "slug": "firstpage",
+    "title": "First page",
+    "component": "GlossyFirstpage",
+    "file": "icons/firstpage.json"
+  },
+  {
+    "slug": "fitness",
+    "title": "Fitness",
+    "component": "GlossyFitness",
+    "file": "icons/fitness.json"
+  },
+  {
+    "slug": "flag",
+    "title": "Flag",
+    "component": "GlossyFlag",
+    "file": "icons/flag.json"
+  },
+  {
+    "slug": "flashlight",
+    "title": "Flashlight",
+    "component": "GlossyFlashlight",
+    "file": "icons/flashlight.json"
+  },
+  {
+    "slug": "flip",
+    "title": "Flip",
+    "component": "GlossyFlip",
+    "file": "icons/flip.json"
+  },
+  {
+    "slug": "flower",
+    "title": "Sunflower",
+    "component": "GlossyFlower",
+    "file": "icons/flower.json"
+  },
+  {
+    "slug": "focus",
+    "title": "Focus",
+    "component": "GlossyFocus",
+    "file": "icons/focus.json"
+  },
+  {
+    "slug": "folder",
+    "title": "Files",
+    "component": "GlossyFolder",
+    "file": "icons/folder.json"
+  },
+  {
+    "slug": "folderopen",
+    "title": "Open folder",
+    "component": "GlossyFolderopen",
+    "file": "icons/folderopen.json"
+  },
+  {
+    "slug": "folders",
+    "title": "Folders",
+    "component": "GlossyFolders",
+    "file": "icons/folders.json"
+  },
+  {
+    "slug": "folderupload",
+    "title": "Folder upload",
+    "component": "GlossyFolderupload",
+    "file": "icons/folderupload.json"
+  },
+  {
+    "slug": "fontsize",
+    "title": "Text size",
+    "component": "GlossyFontsize",
+    "file": "icons/fontsize.json"
+  },
+  {
+    "slug": "food",
+    "title": "Food",
+    "component": "GlossyFood",
+    "file": "icons/food.json"
+  },
+  {
+    "slug": "forecast",
+    "title": "Forecast",
+    "component": "GlossyForecast",
+    "file": "icons/forecast.json"
+  },
+  {
+    "slug": "fork",
+    "title": "Fork",
+    "component": "GlossyFork",
+    "file": "icons/fork.json"
+  },
+  {
+    "slug": "formatter",
+    "title": "Formatter",
+    "component": "GlossyFormatter",
+    "file": "icons/formatter.json"
+  },
+  {
+    "slug": "forward",
+    "title": "Forward",
+    "component": "GlossyForward",
+    "file": "icons/forward.json"
+  },
+  {
+    "slug": "frame",
+    "title": "Frame",
+    "component": "GlossyFrame",
+    "file": "icons/frame.json"
+  },
+  {
+    "slug": "fuel",
+    "title": "Fuel",
+    "component": "GlossyFuel",
+    "file": "icons/fuel.json"
+  },
+  {
+    "slug": "fullscreen",
+    "title": "Full screen",
+    "component": "GlossyFullscreen",
+    "file": "icons/fullscreen.json"
+  },
+  {
+    "slug": "function",
+    "title": "Function",
+    "component": "GlossyFunction",
+    "file": "icons/function.json"
+  },
+  {
+    "slug": "funnelchart",
+    "title": "Funnel chart",
+    "component": "GlossyFunnelchart",
+    "file": "icons/funnelchart.json"
+  },
+  {
+    "slug": "galaxy",
+    "title": "Galaxy",
+    "component": "GlossyGalaxy",
+    "file": "icons/galaxy.json"
+  },
+  {
+    "slug": "gallery",
+    "title": "Gallery",
+    "component": "GlossyGallery",
+    "file": "icons/gallery.json"
+  },
+  {
+    "slug": "games",
+    "title": "Games",
+    "component": "GlossyGames",
+    "file": "icons/games.json"
+  },
+  {
+    "slug": "gantt",
+    "title": "Gantt",
+    "component": "GlossyGantt",
+    "file": "icons/gantt.json"
+  },
+  {
+    "slug": "gateway",
+    "title": "API gateway",
+    "component": "GlossyGateway",
+    "file": "icons/gateway.json"
+  },
+  {
+    "slug": "generate",
+    "title": "Generate",
+    "component": "GlossyGenerate",
+    "file": "icons/generate.json"
+  },
+  {
+    "slug": "ghost",
+    "title": "Ghost",
+    "component": "GlossyGhost",
+    "file": "icons/ghost.json"
+  },
+  {
+    "slug": "gift",
+    "title": "Gift",
+    "component": "GlossyGift",
+    "file": "icons/gift.json"
+  },
+  {
+    "slug": "gist",
+    "title": "Code snippet",
+    "component": "GlossyGist",
+    "file": "icons/gist.json"
+  },
+  {
+    "slug": "gitgraph",
+    "title": "Commit graph",
+    "component": "GlossyGitgraph",
+    "file": "icons/gitgraph.json"
+  },
+  {
+    "slug": "gitignore",
+    "title": "Ignored file",
+    "component": "GlossyGitignore",
+    "file": "icons/gitignore.json"
+  },
+  {
+    "slug": "glasses",
+    "title": "Glasses",
+    "component": "GlossyGlasses",
+    "file": "icons/glasses.json"
+  },
+  {
+    "slug": "globe",
+    "title": "World",
+    "component": "GlossyGlobe",
+    "file": "icons/globe.json"
+  },
+  {
+    "slug": "glue",
+    "title": "Glue",
+    "component": "GlossyGlue",
+    "file": "icons/glue.json"
+  },
+  {
+    "slug": "goodfirstissue",
+    "title": "Good first issue",
+    "component": "GlossyGoodfirstissue",
+    "file": "icons/goodfirstissue.json"
+  },
+  {
+    "slug": "gpu",
+    "title": "GPU",
+    "component": "GlossyGpu",
+    "file": "icons/gpu.json"
+  },
+  {
+    "slug": "grid",
+    "title": "Grid",
+    "component": "GlossyGrid",
+    "file": "icons/grid.json"
+  },
+  {
+    "slug": "group",
+    "title": "Group",
+    "component": "GlossyGroup",
+    "file": "icons/group.json"
+  },
+  {
+    "slug": "groupchat",
+    "title": "Group chat",
+    "component": "GlossyGroupchat",
+    "file": "icons/groupchat.json"
+  },
+  {
+    "slug": "growth",
+    "title": "Growth",
+    "component": "GlossyGrowth",
+    "file": "icons/growth.json"
+  },
+  {
+    "slug": "guardrails",
+    "title": "Guardrails",
+    "component": "GlossyGuardrails",
+    "file": "icons/guardrails.json"
+  },
+  {
+    "slug": "hallucination",
+    "title": "Hallucination",
+    "component": "GlossyHallucination",
+    "file": "icons/hallucination.json"
+  },
+  {
+    "slug": "hammer",
+    "title": "Hammer",
+    "component": "GlossyHammer",
+    "file": "icons/hammer.json"
+  },
+  {
+    "slug": "hand",
+    "title": "Hand",
+    "component": "GlossyHand",
+    "file": "icons/hand.json"
+  },
+  {
+    "slug": "handoff",
+    "title": "Handoff",
+    "component": "GlossyHandoff",
+    "file": "icons/handoff.json"
+  },
+  {
+    "slug": "handshake",
+    "title": "Handshake",
+    "component": "GlossyHandshake",
+    "file": "icons/handshake.json"
+  },
+  {
+    "slug": "hangup",
+    "title": "End call",
+    "component": "GlossyHangup",
+    "file": "icons/hangup.json"
+  },
+  {
+    "slug": "haptics",
+    "title": "Haptics",
+    "component": "GlossyHaptics",
+    "file": "icons/haptics.json"
+  },
+  {
+    "slug": "hardhat",
+    "title": "Hard hat",
+    "component": "GlossyHardhat",
+    "file": "icons/hardhat.json"
+  },
+  {
+    "slug": "hashtag",
+    "title": "Hashtag",
+    "component": "GlossyHashtag",
+    "file": "icons/hashtag.json"
+  },
+  {
+    "slug": "heading",
+    "title": "Heading",
+    "component": "GlossyHeading",
+    "file": "icons/heading.json"
+  },
+  {
+    "slug": "headphones",
+    "title": "Headphones",
+    "component": "GlossyHeadphones",
+    "file": "icons/headphones.json"
+  },
+  {
+    "slug": "health",
+    "title": "Health",
+    "component": "GlossyHealth",
+    "file": "icons/health.json"
+  },
+  {
+    "slug": "healthcheck",
+    "title": "Health check",
+    "component": "GlossyHealthcheck",
+    "file": "icons/healthcheck.json"
+  },
+  {
+    "slug": "heart",
+    "title": "Like",
+    "component": "GlossyHeart",
+    "file": "icons/heart.json"
+  },
+  {
+    "slug": "heatmap",
+    "title": "Heatmap",
+    "component": "GlossyHeatmap",
+    "file": "icons/heatmap.json"
+  },
+  {
+    "slug": "help",
+    "title": "Help",
+    "component": "GlossyHelp",
+    "file": "icons/help.json"
+  },
+  {
+    "slug": "hexagon",
+    "title": "Hexagon",
+    "component": "GlossyHexagon",
+    "file": "icons/hexagon.json"
+  },
+  {
+    "slug": "hide",
+    "title": "Hide",
+    "component": "GlossyHide",
+    "file": "icons/hide.json"
+  },
+  {
+    "slug": "highlight",
+    "title": "Highlight",
+    "component": "GlossyHighlight",
+    "file": "icons/highlight.json"
+  },
+  {
+    "slug": "histogram",
+    "title": "Histogram",
+    "component": "GlossyHistogram",
+    "file": "icons/histogram.json"
+  },
+  {
+    "slug": "history",
+    "title": "History",
+    "component": "GlossyHistory",
+    "file": "icons/history.json"
+  },
+  {
+    "slug": "home",
+    "title": "Home",
+    "component": "GlossyHome",
+    "file": "icons/home.json"
+  },
+  {
+    "slug": "honeypot",
+    "title": "Honeypot",
+    "component": "GlossyHoneypot",
+    "file": "icons/honeypot.json"
+  },
+  {
+    "slug": "hotel",
+    "title": "Hotel",
+    "component": "GlossyHotel",
+    "file": "icons/hotel.json"
+  },
+  {
+    "slug": "hotreload",
+    "title": "Hot reload",
+    "component": "GlossyHotreload",
+    "file": "icons/hotreload.json"
+  },
+  {
+    "slug": "humaninloop",
+    "title": "Human in the loop",
+    "component": "GlossyHumaninloop",
+    "file": "icons/humaninloop.json"
+  },
+  {
+    "slug": "idea",
+    "title": "Idea",
+    "component": "GlossyIdea",
+    "file": "icons/idea.json"
+  },
+  {
+    "slug": "image",
+    "title": "Image",
+    "component": "GlossyImage",
+    "file": "icons/image.json"
+  },
+  {
+    "slug": "imagefile",
+    "title": "Image file",
+    "component": "GlossyImagefile",
+    "file": "icons/imagefile.json"
+  },
+  {
+    "slug": "imagegeneration",
+    "title": "Image generation",
+    "component": "GlossyImagegeneration",
+    "file": "icons/imagegeneration.json"
+  },
+  {
+    "slug": "imagetovideo",
+    "title": "Image to video",
+    "component": "GlossyImagetovideo",
+    "file": "icons/imagetovideo.json"
+  },
+  {
+    "slug": "import",
+    "title": "Import",
+    "component": "GlossyImport",
+    "file": "icons/import.json"
+  },
+  {
+    "slug": "improveprompt",
+    "title": "Improve prompt",
+    "component": "GlossyImproveprompt",
+    "file": "icons/improveprompt.json"
+  },
+  {
+    "slug": "inbox",
+    "title": "Inbox",
+    "component": "GlossyInbox",
+    "file": "icons/inbox.json"
+  },
+  {
+    "slug": "incognito",
+    "title": "Incognito",
+    "component": "GlossyIncognito",
+    "file": "icons/incognito.json"
+  },
+  {
+    "slug": "incoming",
+    "title": "Incoming call",
+    "component": "GlossyIncoming",
+    "file": "icons/incoming.json"
+  },
+  {
+    "slug": "indent",
+    "title": "Indent",
+    "component": "GlossyIndent",
+    "file": "icons/indent.json"
+  },
+  {
+    "slug": "infinity",
+    "title": "Infinity",
+    "component": "GlossyInfinity",
+    "file": "icons/infinity.json"
+  },
+  {
+    "slug": "info",
+    "title": "Info",
+    "component": "GlossyInfo",
+    "file": "icons/info.json"
+  },
+  {
+    "slug": "inpaint",
+    "title": "Inpaint",
+    "component": "GlossyInpaint",
+    "file": "icons/inpaint.json"
+  },
+  {
+    "slug": "inspectelement",
+    "title": "Inspect element",
+    "component": "GlossyInspectelement",
+    "file": "icons/inspectelement.json"
+  },
+  {
+    "slug": "invite",
+    "title": "Add user",
+    "component": "GlossyInvite",
+    "file": "icons/invite.json"
+  },
+  {
+    "slug": "italic",
+    "title": "Italic",
+    "component": "GlossyItalic",
+    "file": "icons/italic.json"
+  },
+  {
+    "slug": "jailbreak",
+    "title": "Jailbreak",
+    "component": "GlossyJailbreak",
+    "file": "icons/jailbreak.json"
+  },
+  {
+    "slug": "joystick",
+    "title": "Joystick",
+    "component": "GlossyJoystick",
+    "file": "icons/joystick.json"
+  },
+  {
+    "slug": "jumpto",
+    "title": "Go to definition",
+    "component": "GlossyJumpto",
+    "file": "icons/jumpto.json"
+  },
+  {
+    "slug": "justify",
+    "title": "Justify",
+    "component": "GlossyJustify",
+    "file": "icons/justify.json"
+  },
+  {
+    "slug": "key",
+    "title": "Key",
+    "component": "GlossyKey",
+    "file": "icons/key.json"
+  },
+  {
+    "slug": "keyboard",
+    "title": "Keyboard",
+    "component": "GlossyKeyboard",
+    "file": "icons/keyboard.json"
+  },
+  {
+    "slug": "keychain",
+    "title": "Keychain",
+    "component": "GlossyKeychain",
+    "file": "icons/keychain.json"
+  },
+  {
+    "slug": "killswitch",
+    "title": "Kill switch",
+    "component": "GlossyKillswitch",
+    "file": "icons/killswitch.json"
+  },
+  {
+    "slug": "knowledge",
+    "title": "Knowledge",
+    "component": "GlossyKnowledge",
+    "file": "icons/knowledge.json"
+  },
+  {
+    "slug": "knowledgegraph",
+    "title": "Knowledge graph",
+    "component": "GlossyKnowledgegraph",
+    "file": "icons/knowledgegraph.json"
+  },
+  {
+    "slug": "labelling",
+    "title": "Data labelling",
+    "component": "GlossyLabelling",
+    "file": "icons/labelling.json"
+  },
+  {
+    "slug": "ladder",
+    "title": "Ladder",
+    "component": "GlossyLadder",
+    "file": "icons/ladder.json"
+  },
+  {
+    "slug": "lamp",
+    "title": "Lamp",
+    "component": "GlossyLamp",
+    "file": "icons/lamp.json"
+  },
+  {
+    "slug": "lander",
+    "title": "Lander",
+    "component": "GlossyLander",
+    "file": "icons/lander.json"
+  },
+  {
+    "slug": "language",
+    "title": "Language",
+    "component": "GlossyLanguage",
+    "file": "icons/language.json"
+  },
+  {
+    "slug": "laptop",
+    "title": "Laptop",
+    "component": "GlossyLaptop",
+    "file": "icons/laptop.json"
+  },
+  {
+    "slug": "lastpage",
+    "title": "Last page",
+    "component": "GlossyLastpage",
+    "file": "icons/lastpage.json"
+  },
+  {
+    "slug": "latency",
+    "title": "Latency",
+    "component": "GlossyLatency",
+    "file": "icons/latency.json"
+  },
+  {
+    "slug": "laundry",
+    "title": "Laundry",
+    "component": "GlossyLaundry",
+    "file": "icons/laundry.json"
+  },
+  {
+    "slug": "layers",
+    "title": "Layers",
+    "component": "GlossyLayers",
+    "file": "icons/layers.json"
+  },
+  {
+    "slug": "leaderboard",
+    "title": "Leaderboard",
+    "component": "GlossyLeaderboard",
+    "file": "icons/leaderboard.json"
+  },
+  {
+    "slug": "leaf",
+    "title": "Leaf",
+    "component": "GlossyLeaf",
+    "file": "icons/leaf.json"
+  },
+  {
+    "slug": "libai",
+    "title": "AI components",
+    "component": "GlossyLibai",
+    "file": "icons/libai.json"
+  },
+  {
+    "slug": "liball",
+    "title": "Everything",
+    "component": "GlossyLiball",
+    "file": "icons/liball.json"
+  },
+  {
+    "slug": "libarrow",
+    "title": "Go there",
+    "component": "GlossyLibarrow",
+    "file": "icons/libarrow.json"
+  },
+  {
+    "slug": "libbuttons",
+    "title": "Buttons",
+    "component": "GlossyLibbuttons",
+    "file": "icons/libbuttons.json"
+  },
+  {
+    "slug": "libcheck",
+    "title": "Library done",
+    "component": "GlossyLibcheck",
+    "file": "icons/libcheck.json"
+  },
+  {
+    "slug": "libchevron",
+    "title": "Open the list",
+    "component": "GlossyLibchevron",
+    "file": "icons/libchevron.json"
+  },
+  {
+    "slug": "libchoices",
+    "title": "Choices",
+    "component": "GlossyLibchoices",
+    "file": "icons/libchoices.json"
+  },
+  {
+    "slug": "libclose",
+    "title": "Library close",
+    "component": "GlossyLibclose",
+    "file": "icons/libclose.json"
+  },
+  {
+    "slug": "libcode",
+    "title": "Source code",
+    "component": "GlossyLibcode",
+    "file": "icons/libcode.json"
+  },
+  {
+    "slug": "libcomponents",
+    "title": "Components",
+    "component": "GlossyLibcomponents",
+    "file": "icons/libcomponents.json"
+  },
+  {
+    "slug": "libcontent",
+    "title": "Content",
+    "component": "GlossyLibcontent",
+    "file": "icons/libcontent.json"
+  },
+  {
+    "slug": "libcopy",
+    "title": "Library copy",
+    "component": "GlossyLibcopy",
+    "file": "icons/libcopy.json"
+  },
+  {
+    "slug": "libcube",
+    "title": "3D component",
+    "component": "GlossyLibcube",
+    "file": "icons/libcube.json"
+  },
+  {
+    "slug": "libcustomize",
+    "title": "Customize",
+    "component": "GlossyLibcustomize",
+    "file": "icons/libcustomize.json"
+  },
+  {
+    "slug": "libdisplay",
+    "title": "Display",
+    "component": "GlossyLibdisplay",
+    "file": "icons/libdisplay.json"
+  },
+  {
+    "slug": "libfeedback",
+    "title": "Feedback bubble",
+    "component": "GlossyLibfeedback",
+    "file": "icons/libfeedback.json"
+  },
+  {
+    "slug": "libfields",
+    "title": "Fields",
+    "component": "GlossyLibfields",
+    "file": "icons/libfields.json"
+  },
+  {
+    "slug": "libfilter",
+    "title": "Library filter",
+    "component": "GlossyLibfilter",
+    "file": "icons/libfilter.json"
+  },
+  {
+    "slug": "libgrid",
+    "title": "Browse the grid",
+    "component": "GlossyLibgrid",
+    "file": "icons/libgrid.json"
+  },
+  {
+    "slug": "libinputs",
+    "title": "Inputs",
+    "component": "GlossyLibinputs",
+    "file": "icons/libinputs.json"
+  },
+  {
+    "slug": "libinstall",
+    "title": "Install",
+    "component": "GlossyLibinstall",
+    "file": "icons/libinstall.json"
+  },
+  {
+    "slug": "liblock",
+    "title": "Pro lock",
+    "component": "GlossyLiblock",
+    "file": "icons/liblock.json"
+  },
+  {
+    "slug": "libmicro",
+    "title": "Micro-interactions",
+    "component": "GlossyLibmicro",
+    "file": "icons/libmicro.json"
+  },
+  {
+    "slug": "libminus",
+    "title": "Library remove",
+    "component": "GlossyLibminus",
+    "file": "icons/libminus.json"
+  },
+  {
+    "slug": "libmute",
+    "title": "Sound off",
+    "component": "GlossyLibmute",
+    "file": "icons/libmute.json"
+  },
+  {
+    "slug": "libnavigation",
+    "title": "Navigation",
+    "component": "GlossyLibnavigation",
+    "file": "icons/libnavigation.json"
+  },
+  {
+    "slug": "libnumbers",
+    "title": "Numbers",
+    "component": "GlossyLibnumbers",
+    "file": "icons/libnumbers.json"
+  },
+  {
+    "slug": "libpanel",
+    "title": "Description panel",
+    "component": "GlossyLibpanel",
+    "file": "icons/libpanel.json"
+  },
+  {
+    "slug": "libpause",
+    "title": "Pause the clip",
+    "component": "GlossyLibpause",
+    "file": "icons/libpause.json"
+  },
+  {
+    "slug": "libplay",
+    "title": "Play the clip",
+    "component": "GlossyLibplay",
+    "file": "icons/libplay.json"
+  },
+  {
+    "slug": "libplus",
+    "title": "Library add",
+    "component": "GlossyLibplus",
+    "file": "icons/libplus.json"
+  },
+  {
+    "slug": "libpreview",
+    "title": "Full preview",
+    "component": "GlossyLibpreview",
+    "file": "icons/libpreview.json"
+  },
+  {
+    "slug": "libpro",
+    "title": "Library Pro",
+    "component": "GlossyLibpro",
+    "file": "icons/libpro.json"
+  },
+  {
+    "slug": "libsearch",
+    "title": "Library search",
+    "component": "GlossyLibsearch",
+    "file": "icons/libsearch.json"
+  },
+  {
+    "slug": "libsidebar",
+    "title": "Library sidebar",
+    "component": "GlossyLibsidebar",
+    "file": "icons/libsidebar.json"
+  },
+  {
+    "slug": "libsound",
+    "title": "Sound on",
+    "component": "GlossyLibsound",
+    "file": "icons/libsound.json"
+  },
+  {
+    "slug": "libstop",
+    "title": "Stop the clip",
+    "component": "GlossyLibstop",
+    "file": "icons/libstop.json"
+  },
+  {
+    "slug": "libtheme",
+    "title": "Light and dark",
+    "component": "GlossyLibtheme",
+    "file": "icons/libtheme.json"
+  },
+  {
+    "slug": "libupdown",
+    "title": "Change the value",
+    "component": "GlossyLibupdown",
+    "file": "icons/libupdown.json"
+  },
+  {
+    "slug": "libwidgets",
+    "title": "Widgets",
+    "component": "GlossyLibwidgets",
+    "file": "icons/libwidgets.json"
+  },
+  {
+    "slug": "lifebuoy",
+    "title": "Lifebuoy",
+    "component": "GlossyLifebuoy",
+    "file": "icons/lifebuoy.json"
+  },
+  {
+    "slug": "lightning",
+    "title": "Lightning",
+    "component": "GlossyLightning",
+    "file": "icons/lightning.json"
+  },
+  {
+    "slug": "like",
+    "title": "Thumbs up",
+    "component": "GlossyLike",
+    "file": "icons/like.json"
+  },
+  {
+    "slug": "link",
+    "title": "Link",
+    "component": "GlossyLink",
+    "file": "icons/link.json"
+  },
+  {
+    "slug": "linter",
+    "title": "Linter",
+    "component": "GlossyLinter",
+    "file": "icons/linter.json"
+  },
+  {
+    "slug": "lipsync",
+    "title": "Lip sync",
+    "component": "GlossyLipsync",
+    "file": "icons/lipsync.json"
+  },
+  {
+    "slug": "list",
+    "title": "List",
+    "component": "GlossyList",
+    "file": "icons/list.json"
+  },
+  {
+    "slug": "listen",
+    "title": "Listen",
+    "component": "GlossyListen",
+    "file": "icons/listen.json"
+  },
+  {
+    "slug": "loadarcs",
+    "title": "Double spinner",
+    "component": "GlossyLoadarcs",
+    "file": "icons/loadarcs.json"
+  },
+  {
+    "slug": "loadbalancer",
+    "title": "Load balancer",
+    "component": "GlossyLoadbalancer",
+    "file": "icons/loadbalancer.json"
+  },
+  {
+    "slug": "loadbars",
+    "title": "Bar loader",
+    "component": "GlossyLoadbars",
+    "file": "icons/loadbars.json"
+  },
+  {
+    "slug": "loaddots",
+    "title": "Three dot loader",
+    "component": "GlossyLoaddots",
+    "file": "icons/loaddots.json"
+  },
+  {
+    "slug": "loadinfinity",
+    "title": "Infinity loader",
+    "component": "GlossyLoadinfinity",
+    "file": "icons/loadinfinity.json"
+  },
+  {
+    "slug": "loading",
+    "title": "Loading",
+    "component": "GlossyLoading",
+    "file": "icons/loading.json"
+  },
+  {
+    "slug": "loadprogress",
+    "title": "Progress loader",
+    "component": "GlossyLoadprogress",
+    "file": "icons/loadprogress.json"
+  },
+  {
+    "slug": "loadpulse",
+    "title": "Pulse loader",
+    "component": "GlossyLoadpulse",
+    "file": "icons/loadpulse.json"
+  },
+  {
+    "slug": "loadround",
+    "title": "Dot ring",
+    "component": "GlossyLoadround",
+    "file": "icons/loadround.json"
+  },
+  {
+    "slug": "loadspokes",
+    "title": "Spinner",
+    "component": "GlossyLoadspokes",
+    "file": "icons/loadspokes.json"
+  },
+  {
+    "slug": "loadsquares",
+    "title": "Square loader",
+    "component": "GlossyLoadsquares",
+    "file": "icons/loadsquares.json"
+  },
+  {
+    "slug": "loadswap",
+    "title": "Swap loader",
+    "component": "GlossyLoadswap",
+    "file": "icons/loadswap.json"
+  },
+  {
+    "slug": "localmodel",
+    "title": "Local model",
+    "component": "GlossyLocalmodel",
+    "file": "icons/localmodel.json"
+  },
+  {
+    "slug": "location",
+    "title": "Location",
+    "component": "GlossyLocation",
+    "file": "icons/location.json"
+  },
+  {
+    "slug": "lock",
+    "title": "Lock",
+    "component": "GlossyLock",
+    "file": "icons/lock.json"
+  },
+  {
+    "slug": "log",
+    "title": "Activity log",
+    "component": "GlossyLog",
+    "file": "icons/log.json"
+  },
+  {
+    "slug": "longpress",
+    "title": "Long press",
+    "component": "GlossyLongpress",
+    "file": "icons/longpress.json"
+  },
+  {
+    "slug": "magicwand",
+    "title": "Magic wand",
+    "component": "GlossyMagicwand",
+    "file": "icons/magicwand.json"
+  },
+  {
+    "slug": "magnet",
+    "title": "Magnet",
+    "component": "GlossyMagnet",
+    "file": "icons/magnet.json"
+  },
+  {
+    "slug": "magnify",
+    "title": "Find",
+    "component": "GlossyMagnify",
+    "file": "icons/magnify.json"
+  },
+  {
+    "slug": "mail",
+    "title": "Mail",
+    "component": "GlossyMail",
+    "file": "icons/mail.json"
+  },
+  {
+    "slug": "malware",
+    "title": "Malware",
+    "component": "GlossyMalware",
+    "file": "icons/malware.json"
+  },
+  {
+    "slug": "map",
+    "title": "Quest",
+    "component": "GlossyMap",
+    "file": "icons/map.json"
+  },
+  {
+    "slug": "mcpserver",
+    "title": "MCP server",
+    "component": "GlossyMcpserver",
+    "file": "icons/mcpserver.json"
+  },
+  {
+    "slug": "medical",
+    "title": "First aid",
+    "component": "GlossyMedical",
+    "file": "icons/medical.json"
+  },
+  {
+    "slug": "medicine",
+    "title": "Medication",
+    "component": "GlossyMedicine",
+    "file": "icons/medicine.json"
+  },
+  {
+    "slug": "meeting",
+    "title": "Meeting",
+    "component": "GlossyMeeting",
+    "file": "icons/meeting.json"
+  },
+  {
+    "slug": "memory",
+    "title": "Memory",
+    "component": "GlossyMemory",
+    "file": "icons/memory.json"
+  },
+  {
+    "slug": "memorycard",
+    "title": "Memory card",
+    "component": "GlossyMemorycard",
+    "file": "icons/memorycard.json"
+  },
+  {
+    "slug": "mention",
+    "title": "Mention",
+    "component": "GlossyMention",
+    "file": "icons/mention.json"
+  },
+  {
+    "slug": "menu",
+    "title": "Menu",
+    "component": "GlossyMenu",
+    "file": "icons/menu.json"
+  },
+  {
+    "slug": "merge",
+    "title": "Merge",
+    "component": "GlossyMerge",
+    "file": "icons/merge.json"
+  },
+  {
+    "slug": "mergequeue",
+    "title": "Merge queue",
+    "component": "GlossyMergequeue",
+    "file": "icons/mergequeue.json"
+  },
+  {
+    "slug": "mic",
+    "title": "Voice",
+    "component": "GlossyMic",
+    "file": "icons/mic.json"
+  },
+  {
+    "slug": "micoff",
+    "title": "Mic off",
+    "component": "GlossyMicoff",
+    "file": "icons/micoff.json"
+  },
+  {
+    "slug": "microscope",
+    "title": "Microscope",
+    "component": "GlossyMicroscope",
+    "file": "icons/microscope.json"
+  },
+  {
+    "slug": "migration",
+    "title": "Data migration",
+    "component": "GlossyMigration",
+    "file": "icons/migration.json"
+  },
+  {
+    "slug": "milestone",
+    "title": "Milestone",
+    "component": "GlossyMilestone",
+    "file": "icons/milestone.json"
+  },
+  {
+    "slug": "minify",
+    "title": "Minify",
+    "component": "GlossyMinify",
+    "file": "icons/minify.json"
+  },
+  {
+    "slug": "minimap",
+    "title": "Minimap",
+    "component": "GlossyMinimap",
+    "file": "icons/minimap.json"
+  },
+  {
+    "slug": "mixtureofexperts",
+    "title": "Mixture of experts",
+    "component": "GlossyMixtureofexperts",
+    "file": "icons/mixtureofexperts.json"
+  },
+  {
+    "slug": "model",
+    "title": "Model",
+    "component": "GlossyModel",
+    "file": "icons/model.json"
+  },
+  {
+    "slug": "modelarena",
+    "title": "Model arena",
+    "component": "GlossyModelarena",
+    "file": "icons/modelarena.json"
+  },
+  {
+    "slug": "modelpicker",
+    "title": "Model picker",
+    "component": "GlossyModelpicker",
+    "file": "icons/modelpicker.json"
+  },
+  {
+    "slug": "modelrouting",
+    "title": "Model routing",
+    "component": "GlossyModelrouting",
+    "file": "icons/modelrouting.json"
+  },
+  {
+    "slug": "monorepo",
+    "title": "Monorepo",
+    "component": "GlossyMonorepo",
+    "file": "icons/monorepo.json"
+  },
+  {
+    "slug": "more",
+    "title": "More",
+    "component": "GlossyMore",
+    "file": "icons/more.json"
+  },
+  {
+    "slug": "morevertical",
+    "title": "More vertical",
+    "component": "GlossyMorevertical",
+    "file": "icons/morevertical.json"
+  },
+  {
+    "slug": "motherboard",
+    "title": "Motherboard",
+    "component": "GlossyMotherboard",
+    "file": "icons/motherboard.json"
+  },
+  {
+    "slug": "mountain",
+    "title": "Mountain",
+    "component": "GlossyMountain",
+    "file": "icons/mountain.json"
+  },
+  {
+    "slug": "mouse",
+    "title": "Mouse",
+    "component": "GlossyMouse",
+    "file": "icons/mouse.json"
+  },
+  {
+    "slug": "move",
+    "title": "Move",
+    "component": "GlossyMove",
+    "file": "icons/move.json"
+  },
+  {
+    "slug": "movetofolder",
+    "title": "Move to folder",
+    "component": "GlossyMovetofolder",
+    "file": "icons/movetofolder.json"
+  },
+  {
+    "slug": "movie",
+    "title": "Film",
+    "component": "GlossyMovie",
+    "file": "icons/movie.json"
+  },
+  {
+    "slug": "multicursor",
+    "title": "Multiple cursors",
+    "component": "GlossyMulticursor",
+    "file": "icons/multicursor.json"
+  },
+  {
+    "slug": "multimeter",
+    "title": "Multimeter",
+    "component": "GlossyMultimeter",
+    "file": "icons/multimeter.json"
+  },
+  {
+    "slug": "multimodal",
+    "title": "Multimodal",
+    "component": "GlossyMultimodal",
+    "file": "icons/multimodal.json"
+  },
+  {
+    "slug": "mushroom",
+    "title": "Mushroom",
+    "component": "GlossyMushroom",
+    "file": "icons/mushroom.json"
+  },
+  {
+    "slug": "music",
+    "title": "Music",
+    "component": "GlossyMusic",
+    "file": "icons/music.json"
+  },
+  {
+    "slug": "mute",
+    "title": "Mute",
+    "component": "GlossyMute",
+    "file": "icons/mute.json"
+  },
+  {
+    "slug": "mutechat",
+    "title": "Mute chat",
+    "component": "GlossyMutechat",
+    "file": "icons/mutechat.json"
+  },
+  {
+    "slug": "nail",
+    "title": "Nail",
+    "component": "GlossyNail",
+    "file": "icons/nail.json"
+  },
+  {
+    "slug": "navigation",
+    "title": "Navigate",
+    "component": "GlossyNavigation",
+    "file": "icons/navigation.json"
+  },
+  {
+    "slug": "nearbyshare",
+    "title": "Nearby share",
+    "component": "GlossyNearbyshare",
+    "file": "icons/nearbyshare.json"
+  },
+  {
+    "slug": "neuralnetwork",
+    "title": "Neural network",
+    "component": "GlossyNeuralnetwork",
+    "file": "icons/neuralnetwork.json"
+  },
+  {
+    "slug": "newfolder",
+    "title": "New folder",
+    "component": "GlossyNewfolder",
+    "file": "icons/newfolder.json"
+  },
+  {
+    "slug": "newmessage",
+    "title": "New message",
+    "component": "GlossyNewmessage",
+    "file": "icons/newmessage.json"
+  },
+  {
+    "slug": "news",
+    "title": "News",
+    "component": "GlossyNews",
+    "file": "icons/news.json"
+  },
+  {
+    "slug": "next",
+    "title": "Next",
+    "component": "GlossyNext",
+    "file": "icons/next.json"
+  },
+  {
+    "slug": "nextstep",
+    "title": "Next step",
+    "component": "GlossyNextstep",
+    "file": "icons/nextstep.json"
+  },
+  {
+    "slug": "nib",
+    "title": "Pen tool",
+    "component": "GlossyNib",
+    "file": "icons/nib.json"
+  },
+  {
+    "slug": "night",
+    "title": "Night",
+    "component": "GlossyNight",
+    "file": "icons/night.json"
+  },
+  {
+    "slug": "noresults",
+    "title": "No results",
+    "component": "GlossyNoresults",
+    "file": "icons/noresults.json"
+  },
+  {
+    "slug": "notebook",
+    "title": "Notebook",
+    "component": "GlossyNotebook",
+    "file": "icons/notebook.json"
+  },
+  {
+    "slug": "notes",
+    "title": "Notes",
+    "component": "GlossyNotes",
+    "file": "icons/notes.json"
+  },
+  {
+    "slug": "nutbolt",
+    "title": "Nut and bolt",
+    "component": "GlossyNutbolt",
+    "file": "icons/nutbolt.json"
+  },
+  {
+    "slug": "offline",
+    "title": "Away",
+    "component": "GlossyOffline",
+    "file": "icons/offline.json"
+  },
+  {
+    "slug": "online",
+    "title": "Online",
+    "component": "GlossyOnline",
+    "file": "icons/online.json"
+  },
+  {
+    "slug": "opacity",
+    "title": "Opacity",
+    "component": "GlossyOpacity",
+    "file": "icons/opacity.json"
+  },
+  {
+    "slug": "openbook",
+    "title": "Open book",
+    "component": "GlossyOpenbook",
+    "file": "icons/openbook.json"
+  },
+  {
+    "slug": "openissue",
+    "title": "Open issue",
+    "component": "GlossyOpenissue",
+    "file": "icons/openissue.json"
+  },
+  {
+    "slug": "openmail",
+    "title": "Open mail",
+    "component": "GlossyOpenmail",
+    "file": "icons/openmail.json"
+  },
+  {
+    "slug": "openpackage",
+    "title": "Open package",
+    "component": "GlossyOpenpackage",
+    "file": "icons/openpackage.json"
+  },
+  {
+    "slug": "openpanel",
+    "title": "Open panel",
+    "component": "GlossyOpenpanel",
+    "file": "icons/openpanel.json"
+  },
+  {
+    "slug": "orchestrator",
+    "title": "Orchestrator",
+    "component": "GlossyOrchestrator",
+    "file": "icons/orchestrator.json"
+  },
+  {
+    "slug": "ordered",
+    "title": "Numbered list",
+    "component": "GlossyOrdered",
+    "file": "icons/ordered.json"
+  },
+  {
+    "slug": "oscilloscope",
+    "title": "Oscilloscope",
+    "component": "GlossyOscilloscope",
+    "file": "icons/oscilloscope.json"
+  },
+  {
+    "slug": "outdent",
+    "title": "Outdent",
+    "component": "GlossyOutdent",
+    "file": "icons/outdent.json"
+  },
+  {
+    "slug": "outgoing",
+    "title": "Outgoing call",
+    "component": "GlossyOutgoing",
+    "file": "icons/outgoing.json"
+  },
+  {
+    "slug": "outpaint",
+    "title": "Outpaint",
+    "component": "GlossyOutpaint",
+    "file": "icons/outpaint.json"
+  },
+  {
+    "slug": "packagecheck",
+    "title": "Package check",
+    "component": "GlossyPackagecheck",
+    "file": "icons/packagecheck.json"
+  },
+  {
+    "slug": "paintbrush",
+    "title": "Paint brush",
+    "component": "GlossyPaintbrush",
+    "file": "icons/paintbrush.json"
+  },
+  {
+    "slug": "paintbucket",
+    "title": "Paint bucket",
+    "component": "GlossyPaintbucket",
+    "file": "icons/paintbucket.json"
+  },
+  {
+    "slug": "paintroller",
+    "title": "Copy style",
+    "component": "GlossyPaintroller",
+    "file": "icons/paintroller.json"
+  },
+  {
+    "slug": "palette",
+    "title": "Palette",
+    "component": "GlossyPalette",
+    "file": "icons/palette.json"
+  },
+  {
+    "slug": "parcel",
+    "title": "Parcel",
+    "component": "GlossyParcel",
+    "file": "icons/parcel.json"
+  },
+  {
+    "slug": "parking",
+    "title": "Parking",
+    "component": "GlossyParking",
+    "file": "icons/parking.json"
+  },
+  {
+    "slug": "party",
+    "title": "Party",
+    "component": "GlossyParty",
+    "file": "icons/party.json"
+  },
+  {
+    "slug": "passingtests",
+    "title": "Passing tests",
+    "component": "GlossyPassingtests",
+    "file": "icons/passingtests.json"
+  },
+  {
+    "slug": "passkey",
+    "title": "Passkey",
+    "component": "GlossyPasskey",
+    "file": "icons/passkey.json"
+  },
+  {
+    "slug": "passport",
+    "title": "Passport",
+    "component": "GlossyPassport",
+    "file": "icons/passport.json"
+  },
+  {
+    "slug": "password",
+    "title": "Password",
+    "component": "GlossyPassword",
+    "file": "icons/password.json"
+  },
+  {
+    "slug": "paste",
+    "title": "Paste",
+    "component": "GlossyPaste",
+    "file": "icons/paste.json"
+  },
+  {
+    "slug": "pause",
+    "title": "Pause",
+    "component": "GlossyPause",
+    "file": "icons/pause.json"
+  },
+  {
+    "slug": "pausecircle",
+    "title": "Pause circle",
+    "component": "GlossyPausecircle",
+    "file": "icons/pausecircle.json"
+  },
+  {
+    "slug": "payment",
+    "title": "Payment",
+    "component": "GlossyPayment",
+    "file": "icons/payment.json"
+  },
+  {
+    "slug": "pdf",
+    "title": "PDF",
+    "component": "GlossyPdf",
+    "file": "icons/pdf.json"
+  },
+  {
+    "slug": "pencil",
+    "title": "Write",
+    "component": "GlossyPencil",
+    "file": "icons/pencil.json"
+  },
+  {
+    "slug": "percent",
+    "title": "Percent",
+    "component": "GlossyPercent",
+    "file": "icons/percent.json"
+  },
+  {
+    "slug": "permissionrequest",
+    "title": "Permission request",
+    "component": "GlossyPermissionrequest",
+    "file": "icons/permissionrequest.json"
+  },
+  {
+    "slug": "pets",
+    "title": "Pets",
+    "component": "GlossyPets",
+    "file": "icons/pets.json"
+  },
+  {
+    "slug": "phishing",
+    "title": "Phishing",
+    "component": "GlossyPhishing",
+    "file": "icons/phishing.json"
+  },
+  {
+    "slug": "phone",
+    "title": "Phone",
+    "component": "GlossyPhone",
+    "file": "icons/phone.json"
+  },
+  {
+    "slug": "photo",
+    "title": "Photo",
+    "component": "GlossyPhoto",
+    "file": "icons/photo.json"
+  },
+  {
+    "slug": "pickaxe",
+    "title": "Pickaxe",
+    "component": "GlossyPickaxe",
+    "file": "icons/pickaxe.json"
+  },
+  {
+    "slug": "pill",
+    "title": "Pill",
+    "component": "GlossyPill",
+    "file": "icons/pill.json"
+  },
+  {
+    "slug": "pin",
+    "title": "Pin",
+    "component": "GlossyPin",
+    "file": "icons/pin.json"
+  },
+  {
+    "slug": "pinch",
+    "title": "Pinch to zoom",
+    "component": "GlossyPinch",
+    "file": "icons/pinch.json"
+  },
+  {
+    "slug": "pinoff",
+    "title": "Pin off",
+    "component": "GlossyPinoff",
+    "file": "icons/pinoff.json"
+  },
+  {
+    "slug": "pip",
+    "title": "Picture in picture",
+    "component": "GlossyPip",
+    "file": "icons/pip.json"
+  },
+  {
+    "slug": "pipeline",
+    "title": "Data pipeline",
+    "component": "GlossyPipeline",
+    "file": "icons/pipeline.json"
+  },
+  {
+    "slug": "plan",
+    "title": "Plan",
+    "component": "GlossyPlan",
+    "file": "icons/plan.json"
+  },
+  {
+    "slug": "plane",
+    "title": "Paper plane",
+    "component": "GlossyPlane",
+    "file": "icons/plane.json"
+  },
+  {
+    "slug": "plant",
+    "title": "Plant",
+    "component": "GlossyPlant",
+    "file": "icons/plant.json"
+  },
+  {
+    "slug": "play",
+    "title": "Play",
+    "component": "GlossyPlay",
+    "file": "icons/play.json"
+  },
+  {
+    "slug": "playcircle",
+    "title": "Play circle",
+    "component": "GlossyPlaycircle",
+    "file": "icons/playcircle.json"
+  },
+  {
+    "slug": "playlist",
+    "title": "Playlist",
+    "component": "GlossyPlaylist",
+    "file": "icons/playlist.json"
+  },
+  {
+    "slug": "playonscreen",
+    "title": "Play on screen",
+    "component": "GlossyPlayonscreen",
+    "file": "icons/playonscreen.json"
+  },
+  {
+    "slug": "pliers",
+    "title": "Pliers",
+    "component": "GlossyPliers",
+    "file": "icons/pliers.json"
+  },
+  {
+    "slug": "plugin",
+    "title": "Plugin",
+    "component": "GlossyPlugin",
+    "file": "icons/plugin.json"
+  },
+  {
+    "slug": "pointinghand",
+    "title": "Pointing hand",
+    "component": "GlossyPointinghand",
+    "file": "icons/pointinghand.json"
+  },
+  {
+    "slug": "poll",
+    "title": "Poll",
+    "component": "GlossyPoll",
+    "file": "icons/poll.json"
+  },
+  {
+    "slug": "poseestimation",
+    "title": "Pose estimation",
+    "component": "GlossyPoseestimation",
+    "file": "icons/poseestimation.json"
+  },
+  {
+    "slug": "potion",
+    "title": "Potion",
+    "component": "GlossyPotion",
+    "file": "icons/potion.json"
+  },
+  {
+    "slug": "power",
+    "title": "Power",
+    "component": "GlossyPower",
+    "file": "icons/power.json"
+  },
+  {
+    "slug": "powerbank",
+    "title": "Power bank",
+    "component": "GlossyPowerbank",
+    "file": "icons/powerbank.json"
+  },
+  {
+    "slug": "powersocket",
+    "title": "Power socket",
+    "component": "GlossyPowersocket",
+    "file": "icons/powersocket.json"
+  },
+  {
+    "slug": "premium",
+    "title": "Premium",
+    "component": "GlossyPremium",
+    "file": "icons/premium.json"
+  },
+  {
+    "slug": "presentation",
+    "title": "Presentation",
+    "component": "GlossyPresentation",
+    "file": "icons/presentation.json"
+  },
+  {
+    "slug": "previous",
+    "title": "Previous",
+    "component": "GlossyPrevious",
+    "file": "icons/previous.json"
+  },
+  {
+    "slug": "print",
+    "title": "Print",
+    "component": "GlossyPrint",
+    "file": "icons/print.json"
+  },
+  {
+    "slug": "printer3d",
+    "title": "3D printer",
+    "component": "GlossyPrinter3d",
+    "file": "icons/printer3d.json"
+  },
+  {
+    "slug": "priority",
+    "title": "Priority",
+    "component": "GlossyPriority",
+    "file": "icons/priority.json"
+  },
+  {
+    "slug": "profiler",
+    "title": "Profiler",
+    "component": "GlossyProfiler",
+    "file": "icons/profiler.json"
+  },
+  {
+    "slug": "project",
+    "title": "Project",
+    "component": "GlossyProject",
+    "file": "icons/project.json"
+  },
+  {
+    "slug": "projector",
+    "title": "Projector",
+    "component": "GlossyProjector",
+    "file": "icons/projector.json"
+  },
+  {
+    "slug": "prompt",
+    "title": "Prompt",
+    "component": "GlossyPrompt",
+    "file": "icons/prompt.json"
+  },
+  {
+    "slug": "promptcache",
+    "title": "Prompt cache",
+    "component": "GlossyPromptcache",
+    "file": "icons/promptcache.json"
+  },
+  {
+    "slug": "promptinjection",
+    "title": "Prompt injection",
+    "component": "GlossyPromptinjection",
+    "file": "icons/promptinjection.json"
+  },
+  {
+    "slug": "promptlibrary",
+    "title": "Prompt library",
+    "component": "GlossyPromptlibrary",
+    "file": "icons/promptlibrary.json"
+  },
+  {
+    "slug": "protected",
+    "title": "Protected",
+    "component": "GlossyProtected",
+    "file": "icons/protected.json"
+  },
+  {
+    "slug": "protectedbranch",
+    "title": "Protected branch",
+    "component": "GlossyProtectedbranch",
+    "file": "icons/protectedbranch.json"
+  },
+  {
+    "slug": "proxy",
+    "title": "Proxy",
+    "component": "GlossyProxy",
+    "file": "icons/proxy.json"
+  },
+  {
+    "slug": "pullrequest",
+    "title": "Pull request",
+    "component": "GlossyPullrequest",
+    "file": "icons/pullrequest.json"
+  },
+  {
+    "slug": "pulse",
+    "title": "Heart rate",
+    "component": "GlossyPulse",
+    "file": "icons/pulse.json"
+  },
+  {
+    "slug": "pulseline",
+    "title": "Pulse line",
+    "component": "GlossyPulseline",
+    "file": "icons/pulseline.json"
+  },
+  {
+    "slug": "puzzle",
+    "title": "Puzzle",
+    "component": "GlossyPuzzle",
+    "file": "icons/puzzle.json"
+  },
+  {
+    "slug": "qr",
+    "title": "QR code",
+    "component": "GlossyQr",
+    "file": "icons/qr.json"
+  },
+  {
+    "slug": "qrscan",
+    "title": "Scan code",
+    "component": "GlossyQrscan",
+    "file": "icons/qrscan.json"
+  },
+  {
+    "slug": "quantisation",
+    "title": "Quantisation",
+    "component": "GlossyQuantisation",
+    "file": "icons/quantisation.json"
+  },
+  {
+    "slug": "questionbubble",
+    "title": "Question bubble",
+    "component": "GlossyQuestionbubble",
+    "file": "icons/questionbubble.json"
+  },
+  {
+    "slug": "questionmark",
+    "title": "Question mark",
+    "component": "GlossyQuestionmark",
+    "file": "icons/questionmark.json"
+  },
+  {
+    "slug": "queue",
+    "title": "Queue",
+    "component": "GlossyQueue",
+    "file": "icons/queue.json"
+  },
+  {
+    "slug": "quote",
+    "title": "Quote",
+    "component": "GlossyQuote",
+    "file": "icons/quote.json"
+  },
+  {
+    "slug": "radar",
+    "title": "Radar",
+    "component": "GlossyRadar",
+    "file": "icons/radar.json"
+  },
+  {
+    "slug": "radarchart",
+    "title": "Radar chart",
+    "component": "GlossyRadarchart",
+    "file": "icons/radarchart.json"
+  },
+  {
+    "slug": "radioselected",
+    "title": "Radio selected",
+    "component": "GlossyRadioselected",
+    "file": "icons/radioselected.json"
+  },
+  {
+    "slug": "rain",
+    "title": "Rain",
+    "component": "GlossyRain",
+    "file": "icons/rain.json"
+  },
+  {
+    "slug": "ram",
+    "title": "RAM",
+    "component": "GlossyRam",
+    "file": "icons/ram.json"
+  },
+  {
+    "slug": "random",
+    "title": "Random",
+    "component": "GlossyRandom",
+    "file": "icons/random.json"
+  },
+  {
+    "slug": "ratelimit",
+    "title": "Rate limit",
+    "component": "GlossyRatelimit",
+    "file": "icons/ratelimit.json"
+  },
+  {
+    "slug": "reactions",
+    "title": "Reaction",
+    "component": "GlossyReactions",
+    "file": "icons/reactions.json"
+  },
+  {
+    "slug": "read",
+    "title": "Mark read",
+    "component": "GlossyRead",
+    "file": "icons/read.json"
+  },
+  {
+    "slug": "readme",
+    "title": "Read me",
+    "component": "GlossyReadme",
+    "file": "icons/readme.json"
+  },
+  {
+    "slug": "readtext",
+    "title": "Read text",
+    "component": "GlossyReadtext",
+    "file": "icons/readtext.json"
+  },
+  {
+    "slug": "reasoningeffort",
+    "title": "Reasoning effort",
+    "component": "GlossyReasoningeffort",
+    "file": "icons/reasoningeffort.json"
+  },
+  {
+    "slug": "rebase",
+    "title": "Rebase",
+    "component": "GlossyRebase",
+    "file": "icons/rebase.json"
+  },
+  {
+    "slug": "receipt",
+    "title": "Receipt",
+    "component": "GlossyReceipt",
+    "file": "icons/receipt.json"
+  },
+  {
+    "slug": "record",
+    "title": "Record",
+    "component": "GlossyRecord",
+    "file": "icons/record.json"
+  },
+  {
+    "slug": "redo",
+    "title": "Redo",
+    "component": "GlossyRedo",
+    "file": "icons/redo.json"
+  },
+  {
+    "slug": "redteam",
+    "title": "Red team",
+    "component": "GlossyRedteam",
+    "file": "icons/redteam.json"
+  },
+  {
+    "slug": "refresh",
+    "title": "Refresh",
+    "component": "GlossyRefresh",
+    "file": "icons/refresh.json"
+  },
+  {
+    "slug": "regex",
+    "title": "Regex",
+    "component": "GlossyRegex",
+    "file": "icons/regex.json"
+  },
+  {
+    "slug": "releasetag",
+    "title": "Release",
+    "component": "GlossyReleasetag",
+    "file": "icons/releasetag.json"
+  },
+  {
+    "slug": "reminder",
+    "title": "Reminder",
+    "component": "GlossyReminder",
+    "file": "icons/reminder.json"
+  },
+  {
+    "slug": "remote",
+    "title": "Remote control",
+    "component": "GlossyRemote",
+    "file": "icons/remote.json"
+  },
+  {
+    "slug": "remove",
+    "title": "Remove",
+    "component": "GlossyRemove",
+    "file": "icons/remove.json"
+  },
+  {
+    "slug": "removebackground",
+    "title": "Remove background",
+    "component": "GlossyRemovebackground",
+    "file": "icons/removebackground.json"
+  },
+  {
+    "slug": "removecircle",
+    "title": "Remove circle",
+    "component": "GlossyRemovecircle",
+    "file": "icons/removecircle.json"
+  },
+  {
+    "slug": "removefilter",
+    "title": "Remove filter",
+    "component": "GlossyRemovefilter",
+    "file": "icons/removefilter.json"
+  },
+  {
+    "slug": "removefromlist",
+    "title": "Remove from list",
+    "component": "GlossyRemovefromlist",
+    "file": "icons/removefromlist.json"
+  },
+  {
+    "slug": "removesquare",
+    "title": "Remove square",
+    "component": "GlossyRemovesquare",
+    "file": "icons/removesquare.json"
+  },
+  {
+    "slug": "renamesymbol",
+    "title": "Rename symbol",
+    "component": "GlossyRenamesymbol",
+    "file": "icons/renamesymbol.json"
+  },
+  {
+    "slug": "repeat",
+    "title": "Repeat",
+    "component": "GlossyRepeat",
+    "file": "icons/repeat.json"
+  },
+  {
+    "slug": "replace",
+    "title": "Replace",
+    "component": "GlossyReplace",
+    "file": "icons/replace.json"
+  },
+  {
+    "slug": "replica",
+    "title": "Replica",
+    "component": "GlossyReplica",
+    "file": "icons/replica.json"
+  },
+  {
+    "slug": "reply",
+    "title": "Reply",
+    "component": "GlossyReply",
+    "file": "icons/reply.json"
+  },
+  {
+    "slug": "repository",
+    "title": "Repository",
+    "component": "GlossyRepository",
+    "file": "icons/repository.json"
+  },
+  {
+    "slug": "repost",
+    "title": "Repost",
+    "component": "GlossyRepost",
+    "file": "icons/repost.json"
+  },
+  {
+    "slug": "reranking",
+    "title": "Reranking",
+    "component": "GlossyReranking",
+    "file": "icons/reranking.json"
+  },
+  {
+    "slug": "resistor",
+    "title": "Resistor",
+    "component": "GlossyResistor",
+    "file": "icons/resistor.json"
+  },
+  {
+    "slug": "resize",
+    "title": "Resize",
+    "component": "GlossyResize",
+    "file": "icons/resize.json"
+  },
+  {
+    "slug": "responsive",
+    "title": "Responsive screens",
+    "component": "GlossyResponsive",
+    "file": "icons/responsive.json"
+  },
+  {
+    "slug": "restaurant",
+    "title": "Restaurant",
+    "component": "GlossyRestaurant",
+    "file": "icons/restaurant.json"
+  },
+  {
+    "slug": "restore",
+    "title": "Restore",
+    "component": "GlossyRestore",
+    "file": "icons/restore.json"
+  },
+  {
+    "slug": "retrieval",
+    "title": "Retrieval",
+    "component": "GlossyRetrieval",
+    "file": "icons/retrieval.json"
+  },
+  {
+    "slug": "retry",
+    "title": "Retry",
+    "component": "GlossyRetry",
+    "file": "icons/retry.json"
+  },
+  {
+    "slug": "returns",
+    "title": "Returns",
+    "component": "GlossyReturns",
+    "file": "icons/returns.json"
+  },
+  {
+    "slug": "revertcommit",
+    "title": "Revert commit",
+    "component": "GlossyRevertcommit",
+    "file": "icons/revertcommit.json"
+  },
+  {
+    "slug": "rewind",
+    "title": "Rewind",
+    "component": "GlossyRewind",
+    "file": "icons/rewind.json"
+  },
+  {
+    "slug": "rightpanel",
+    "title": "Right panel",
+    "component": "GlossyRightpanel",
+    "file": "icons/rightpanel.json"
+  },
+  {
+    "slug": "robotarm",
+    "title": "Robot arm",
+    "component": "GlossyRobotarm",
+    "file": "icons/robotarm.json"
+  },
+  {
+    "slug": "rollback",
+    "title": "Rollback",
+    "component": "GlossyRollback",
+    "file": "icons/rollback.json"
+  },
+  {
+    "slug": "rotate",
+    "title": "Rotate",
+    "component": "GlossyRotate",
+    "file": "icons/rotate.json"
+  },
+  {
+    "slug": "route",
+    "title": "Route",
+    "component": "GlossyRoute",
+    "file": "icons/route.json"
+  },
+  {
+    "slug": "router",
+    "title": "Router",
+    "component": "GlossyRouter",
+    "file": "icons/router.json"
+  },
+  {
+    "slug": "rover",
+    "title": "Rover",
+    "component": "GlossyRover",
+    "file": "icons/rover.json"
+  },
+  {
+    "slug": "rss",
+    "title": "RSS",
+    "component": "GlossyRss",
+    "file": "icons/rss.json"
+  },
+  {
+    "slug": "ruler",
+    "title": "Ruler",
+    "component": "GlossyRuler",
+    "file": "icons/ruler.json"
+  },
+  {
+    "slug": "runner",
+    "title": "Build runner",
+    "component": "GlossyRunner",
+    "file": "icons/runner.json"
+  },
+  {
+    "slug": "sadface",
+    "title": "Sad face",
+    "component": "GlossySadface",
+    "file": "icons/sadface.json"
+  },
+  {
+    "slug": "safe",
+    "title": "Safe",
+    "component": "GlossySafe",
+    "file": "icons/safe.json"
+  },
+  {
+    "slug": "safety",
+    "title": "Safety",
+    "component": "GlossySafety",
+    "file": "icons/safety.json"
+  },
+  {
+    "slug": "sale",
+    "title": "Sale",
+    "component": "GlossySale",
+    "file": "icons/sale.json"
+  },
+  {
+    "slug": "sandbox",
+    "title": "Sandbox",
+    "component": "GlossySandbox",
+    "file": "icons/sandbox.json"
+  },
+  {
+    "slug": "satellite",
+    "title": "Satellite",
+    "component": "GlossySatellite",
+    "file": "icons/satellite.json"
+  },
+  {
+    "slug": "saturn",
+    "title": "Saturn",
+    "component": "GlossySaturn",
+    "file": "icons/saturn.json"
+  },
+  {
+    "slug": "save",
+    "title": "Save",
+    "component": "GlossySave",
+    "file": "icons/save.json"
+  },
+  {
+    "slug": "savings",
+    "title": "Savings",
+    "component": "GlossySavings",
+    "file": "icons/savings.json"
+  },
+  {
+    "slug": "saw",
+    "title": "Hand saw",
+    "component": "GlossySaw",
+    "file": "icons/saw.json"
+  },
+  {
+    "slug": "scale",
+    "title": "Scale",
+    "component": "GlossyScale",
+    "file": "icons/scale.json"
+  },
+  {
+    "slug": "scanner",
+    "title": "Scanner",
+    "component": "GlossyScanner",
+    "file": "icons/scanner.json"
+  },
+  {
+    "slug": "scansearch",
+    "title": "Scan and search",
+    "component": "GlossyScansearch",
+    "file": "icons/scansearch.json"
+  },
+  {
+    "slug": "scatterplot",
+    "title": "Scatter plot",
+    "component": "GlossyScatterplot",
+    "file": "icons/scatterplot.json"
+  },
+  {
+    "slug": "schedule",
+    "title": "Schedule",
+    "component": "GlossySchedule",
+    "file": "icons/schedule.json"
+  },
+  {
+    "slug": "scheduledagent",
+    "title": "Scheduled agent",
+    "component": "GlossyScheduledagent",
+    "file": "icons/scheduledagent.json"
+  },
+  {
+    "slug": "scooter",
+    "title": "Scooter",
+    "component": "GlossyScooter",
+    "file": "icons/scooter.json"
+  },
+  {
+    "slug": "screenshare",
+    "title": "Share screen",
+    "component": "GlossyScreenshare",
+    "file": "icons/screenshare.json"
+  },
+  {
+    "slug": "screwdriver",
+    "title": "Screwdriver",
+    "component": "GlossyScrewdriver",
+    "file": "icons/screwdriver.json"
+  },
+  {
+    "slug": "scroll",
+    "title": "Scroll",
+    "component": "GlossyScroll",
+    "file": "icons/scroll.json"
+  },
+  {
+    "slug": "scrolltotop",
+    "title": "Scroll to top",
+    "component": "GlossyScrolltotop",
+    "file": "icons/scrolltotop.json"
+  },
+  {
+    "slug": "search",
+    "title": "Search",
+    "component": "GlossySearch",
+    "file": "icons/search.json"
+  },
+  {
+    "slug": "searchcode",
+    "title": "Search code",
+    "component": "GlossySearchcode",
+    "file": "icons/searchcode.json"
+  },
+  {
+    "slug": "searchfolder",
+    "title": "Search folder",
+    "component": "GlossySearchfolder",
+    "file": "icons/searchfolder.json"
+  },
+  {
+    "slug": "securityquestion",
+    "title": "Security question",
+    "component": "GlossySecurityquestion",
+    "file": "icons/securityquestion.json"
+  },
+  {
+    "slug": "securityscan",
+    "title": "Security scan",
+    "component": "GlossySecurityscan",
+    "file": "icons/securityscan.json"
+  },
+  {
+    "slug": "segmentation",
+    "title": "Segmentation",
+    "component": "GlossySegmentation",
+    "file": "icons/segmentation.json"
+  },
+  {
+    "slug": "selectarrows",
+    "title": "Select arrows",
+    "component": "GlossySelectarrows",
+    "file": "icons/selectarrows.json"
+  },
+  {
+    "slug": "selection",
+    "title": "Selection",
+    "component": "GlossySelection",
+    "file": "icons/selection.json"
+  },
+  {
+    "slug": "send",
+    "title": "Send",
+    "component": "GlossySend",
+    "file": "icons/send.json"
+  },
+  {
+    "slug": "sendlater",
+    "title": "Send later",
+    "component": "GlossySendlater",
+    "file": "icons/sendlater.json"
+  },
+  {
+    "slug": "server",
+    "title": "Server",
+    "component": "GlossyServer",
+    "file": "icons/server.json"
+  },
+  {
+    "slug": "serverdown",
+    "title": "Server down",
+    "component": "GlossyServerdown",
+    "file": "icons/serverdown.json"
+  },
+  {
+    "slug": "serverstack",
+    "title": "Server stack",
+    "component": "GlossyServerstack",
+    "file": "icons/serverstack.json"
+  },
+  {
+    "slug": "settings",
+    "title": "Settings",
+    "component": "GlossySettings",
+    "file": "icons/settings.json"
+  },
+  {
+    "slug": "settingsgears",
+    "title": "Settings gears",
+    "component": "GlossySettingsgears",
+    "file": "icons/settingsgears.json"
+  },
+  {
+    "slug": "sharding",
+    "title": "Sharding",
+    "component": "GlossySharding",
+    "file": "icons/sharding.json"
+  },
+  {
+    "slug": "share",
+    "title": "Share",
+    "component": "GlossyShare",
+    "file": "icons/share.json"
+  },
+  {
+    "slug": "shield",
+    "title": "Shield",
+    "component": "GlossyShield",
+    "file": "icons/shield.json"
+  },
+  {
+    "slug": "shieldalert",
+    "title": "Security alert",
+    "component": "GlossyShieldalert",
+    "file": "icons/shieldalert.json"
+  },
+  {
+    "slug": "shieldlock",
+    "title": "Shield lock",
+    "component": "GlossyShieldlock",
+    "file": "icons/shieldlock.json"
+  },
+  {
+    "slug": "shieldoff",
+    "title": "Shield off",
+    "component": "GlossyShieldoff",
+    "file": "icons/shieldoff.json"
+  },
+  {
+    "slug": "shop",
+    "title": "Shop",
+    "component": "GlossyShop",
+    "file": "icons/shop.json"
+  },
+  {
+    "slug": "shovel",
+    "title": "Shovel",
+    "component": "GlossyShovel",
+    "file": "icons/shovel.json"
+  },
+  {
+    "slug": "show",
+    "title": "Show",
+    "component": "GlossyShow",
+    "file": "icons/show.json"
+  },
+  {
+    "slug": "shuffle",
+    "title": "Shuffle",
+    "component": "GlossyShuffle",
+    "file": "icons/shuffle.json"
+  },
+  {
+    "slug": "sidebar",
+    "title": "Sidebar",
+    "component": "GlossySidebar",
+    "file": "icons/sidebar.json"
+  },
+  {
+    "slug": "signal",
+    "title": "Signal",
+    "component": "GlossySignal",
+    "file": "icons/signal.json"
+  },
+  {
+    "slug": "signature",
+    "title": "Signature",
+    "component": "GlossySignature",
+    "file": "icons/signature.json"
+  },
+  {
+    "slug": "signin",
+    "title": "Sign in",
+    "component": "GlossySignin",
+    "file": "icons/signin.json"
+  },
+  {
+    "slug": "signout",
+    "title": "Sign out",
+    "component": "GlossySignout",
+    "file": "icons/signout.json"
+  },
+  {
+    "slug": "skipahead",
+    "title": "Skip ahead",
+    "component": "GlossySkipahead",
+    "file": "icons/skipahead.json"
+  },
+  {
+    "slug": "sleep",
+    "title": "Sleep",
+    "component": "GlossySleep",
+    "file": "icons/sleep.json"
+  },
+  {
+    "slug": "slidesfile",
+    "title": "Slides file",
+    "component": "GlossySlidesfile",
+    "file": "icons/slidesfile.json"
+  },
+  {
+    "slug": "smartglasses",
+    "title": "Smart glasses",
+    "component": "GlossySmartglasses",
+    "file": "icons/smartglasses.json"
+  },
+  {
+    "slug": "smartspeaker",
+    "title": "Smart speaker",
+    "component": "GlossySmartspeaker",
+    "file": "icons/smartspeaker.json"
+  },
+  {
+    "slug": "smartwatch",
+    "title": "Smartwatch",
+    "component": "GlossySmartwatch",
+    "file": "icons/smartwatch.json"
+  },
+  {
+    "slug": "snowflake",
+    "title": "Snowflake",
+    "component": "GlossySnowflake",
+    "file": "icons/snowflake.json"
+  },
+  {
+    "slug": "solderingiron",
+    "title": "Soldering iron",
+    "component": "GlossySolderingiron",
+    "file": "icons/solderingiron.json"
+  },
+  {
+    "slug": "sort",
+    "title": "Sort",
+    "component": "GlossySort",
+    "file": "icons/sort.json"
+  },
+  {
+    "slug": "sortascending",
+    "title": "Sort ascending",
+    "component": "GlossySortascending",
+    "file": "icons/sortascending.json"
+  },
+  {
+    "slug": "sortaz",
+    "title": "Sort A to Z",
+    "component": "GlossySortaz",
+    "file": "icons/sortaz.json"
+  },
+  {
+    "slug": "sortdescending",
+    "title": "Sort descending",
+    "component": "GlossySortdescending",
+    "file": "icons/sortdescending.json"
+  },
+  {
+    "slug": "sources",
+    "title": "Sources",
+    "component": "GlossySources",
+    "file": "icons/sources.json"
+  },
+  {
+    "slug": "spam",
+    "title": "Spam",
+    "component": "GlossySpam",
+    "file": "icons/spam.json"
+  },
+  {
+    "slug": "speakerlow",
+    "title": "Speaker low",
+    "component": "GlossySpeakerlow",
+    "file": "icons/speakerlow.json"
+  },
+  {
+    "slug": "speech",
+    "title": "Speech",
+    "component": "GlossySpeech",
+    "file": "icons/speech.json"
+  },
+  {
+    "slug": "speechtotext",
+    "title": "Speech to text",
+    "component": "GlossySpeechtotext",
+    "file": "icons/speechtotext.json"
+  },
+  {
+    "slug": "speed",
+    "title": "Speed",
+    "component": "GlossySpeed",
+    "file": "icons/speed.json"
+  },
+  {
+    "slug": "spiritlevel",
+    "title": "Spirit level",
+    "component": "GlossySpiritlevel",
+    "file": "icons/spiritlevel.json"
+  },
+  {
+    "slug": "split",
+    "title": "Split",
+    "component": "GlossySplit",
+    "file": "icons/split.json"
+  },
+  {
+    "slug": "splitscreen",
+    "title": "Split screen",
+    "component": "GlossySplitscreen",
+    "file": "icons/splitscreen.json"
+  },
+  {
+    "slug": "sponsor",
+    "title": "Sponsor",
+    "component": "GlossySponsor",
+    "file": "icons/sponsor.json"
+  },
+  {
+    "slug": "sport",
+    "title": "Sport",
+    "component": "GlossySport",
+    "file": "icons/sport.json"
+  },
+  {
+    "slug": "spraycan",
+    "title": "Spray can",
+    "component": "GlossySpraycan",
+    "file": "icons/spraycan.json"
+  },
+  {
+    "slug": "spreadsheet",
+    "title": "Spreadsheet",
+    "component": "GlossySpreadsheet",
+    "file": "icons/spreadsheet.json"
+  },
+  {
+    "slug": "square",
+    "title": "Square",
+    "component": "GlossySquare",
+    "file": "icons/square.json"
+  },
+  {
+    "slug": "squashcommits",
+    "title": "Squash commits",
+    "component": "GlossySquashcommits",
+    "file": "icons/squashcommits.json"
+  },
+  {
+    "slug": "sshkey",
+    "title": "SSH key",
+    "component": "GlossySshkey",
+    "file": "icons/sshkey.json"
+  },
+  {
+    "slug": "sslcertificate",
+    "title": "SSL certificate",
+    "component": "GlossySslcertificate",
+    "file": "icons/sslcertificate.json"
+  },
+  {
+    "slug": "stacktrace",
+    "title": "Stack trace",
+    "component": "GlossyStacktrace",
+    "file": "icons/stacktrace.json"
+  },
+  {
+    "slug": "star",
+    "title": "Star",
+    "component": "GlossyStar",
+    "file": "icons/star.json"
+  },
+  {
+    "slug": "stash",
+    "title": "Stash",
+    "component": "GlossyStash",
+    "file": "icons/stash.json"
+  },
+  {
+    "slug": "status",
+    "title": "Status",
+    "component": "GlossyStatus",
+    "file": "icons/status.json"
+  },
+  {
+    "slug": "stepinto",
+    "title": "Step into",
+    "component": "GlossyStepinto",
+    "file": "icons/stepinto.json"
+  },
+  {
+    "slug": "stepout",
+    "title": "Step out",
+    "component": "GlossyStepout",
+    "file": "icons/stepout.json"
+  },
+  {
+    "slug": "stepover",
+    "title": "Step over",
+    "component": "GlossyStepover",
+    "file": "icons/stepover.json"
+  },
+  {
+    "slug": "stethoscope",
+    "title": "Stethoscope",
+    "component": "GlossyStethoscope",
+    "file": "icons/stethoscope.json"
+  },
+  {
+    "slug": "sticky",
+    "title": "Sticky note",
+    "component": "GlossySticky",
+    "file": "icons/sticky.json"
+  },
+  {
+    "slug": "stop",
+    "title": "Stop",
+    "component": "GlossyStop",
+    "file": "icons/stop.json"
+  },
+  {
+    "slug": "stopsign",
+    "title": "Stop sign",
+    "component": "GlossyStopsign",
+    "file": "icons/stopsign.json"
+  },
+  {
+    "slug": "streak",
+    "title": "Streak",
+    "component": "GlossyStreak",
+    "file": "icons/streak.json"
+  },
+  {
+    "slug": "streaming",
+    "title": "Streaming reply",
+    "component": "GlossyStreaming",
+    "file": "icons/streaming.json"
+  },
+  {
+    "slug": "streetmap",
+    "title": "Map",
+    "component": "GlossyStreetmap",
+    "file": "icons/streetmap.json"
+  },
+  {
+    "slug": "strike",
+    "title": "Strikethrough",
+    "component": "GlossyStrike",
+    "file": "icons/strike.json"
+  },
+  {
+    "slug": "study",
+    "title": "Study",
+    "component": "GlossyStudy",
+    "file": "icons/study.json"
+  },
+  {
+    "slug": "styletransfer",
+    "title": "Style transfer",
+    "component": "GlossyStyletransfer",
+    "file": "icons/styletransfer.json"
+  },
+  {
+    "slug": "subagent",
+    "title": "Subagent",
+    "component": "GlossySubagent",
+    "file": "icons/subagent.json"
+  },
+  {
+    "slug": "submodule",
+    "title": "Submodule",
+    "component": "GlossySubmodule",
+    "file": "icons/submodule.json"
+  },
+  {
+    "slug": "suggestedprompts",
+    "title": "Suggested prompts",
+    "component": "GlossySuggestedprompts",
+    "file": "icons/suggestedprompts.json"
+  },
+  {
+    "slug": "suitcase",
+    "title": "Suitcase",
+    "component": "GlossySuitcase",
+    "file": "icons/suitcase.json"
+  },
+  {
+    "slug": "sum",
+    "title": "Sum",
+    "component": "GlossySum",
+    "file": "icons/sum.json"
+  },
+  {
+    "slug": "summarise",
+    "title": "Summarise",
+    "component": "GlossySummarise",
+    "file": "icons/summarise.json"
+  },
+  {
+    "slug": "sun",
+    "title": "Sun",
+    "component": "GlossySun",
+    "file": "icons/sun.json"
+  },
+  {
+    "slug": "support",
+    "title": "Support",
+    "component": "GlossySupport",
+    "file": "icons/support.json"
+  },
+  {
+    "slug": "swarm",
+    "title": "Agent swarm",
+    "component": "GlossySwarm",
+    "file": "icons/swarm.json"
+  },
+  {
+    "slug": "swipe",
+    "title": "Swipe",
+    "component": "GlossySwipe",
+    "file": "icons/swipe.json"
+  },
+  {
+    "slug": "switch",
+    "title": "Switch",
+    "component": "GlossySwitch",
+    "file": "icons/switch.json"
+  },
+  {
+    "slug": "sword",
+    "title": "Sword",
+    "component": "GlossySword",
+    "file": "icons/sword.json"
+  },
+  {
+    "slug": "sync",
+    "title": "Sync",
+    "component": "GlossySync",
+    "file": "icons/sync.json"
+  },
+  {
+    "slug": "systemprompt",
+    "title": "System prompt",
+    "component": "GlossySystemprompt",
+    "file": "icons/systemprompt.json"
+  },
+  {
+    "slug": "table",
+    "title": "Table",
+    "component": "GlossyTable",
+    "file": "icons/table.json"
+  },
+  {
+    "slug": "tablerows",
+    "title": "Table rows",
+    "component": "GlossyTablerows",
+    "file": "icons/tablerows.json"
+  },
+  {
+    "slug": "tablet",
+    "title": "Tablet",
+    "component": "GlossyTablet",
+    "file": "icons/tablet.json"
+  },
+  {
+    "slug": "tag",
+    "title": "Tag",
+    "component": "GlossyTag",
+    "file": "icons/tag.json"
+  },
+  {
+    "slug": "tags",
+    "title": "Tags",
+    "component": "GlossyTags",
+    "file": "icons/tags.json"
+  },
+  {
+    "slug": "tapemeasure",
+    "title": "Tape measure",
+    "component": "GlossyTapemeasure",
+    "file": "icons/tapemeasure.json"
+  },
+  {
+    "slug": "taptopay",
+    "title": "Tap to pay",
+    "component": "GlossyTaptopay",
+    "file": "icons/taptopay.json"
+  },
+  {
+    "slug": "tasks",
+    "title": "Tasks",
+    "component": "GlossyTasks",
+    "file": "icons/tasks.json"
+  },
+  {
+    "slug": "taxi",
+    "title": "Taxi",
+    "component": "GlossyTaxi",
+    "file": "icons/taxi.json"
+  },
+  {
+    "slug": "team",
+    "title": "Team",
+    "component": "GlossyTeam",
+    "file": "icons/team.json"
+  },
+  {
+    "slug": "temperature",
+    "title": "Temperature",
+    "component": "GlossyTemperature",
+    "file": "icons/temperature.json"
+  },
+  {
+    "slug": "template",
+    "title": "Template",
+    "component": "GlossyTemplate",
+    "file": "icons/template.json"
+  },
+  {
+    "slug": "terminal",
+    "title": "Terminal",
+    "component": "GlossyTerminal",
+    "file": "icons/terminal.json"
+  },
+  {
+    "slug": "testtube",
+    "title": "Test tube",
+    "component": "GlossyTesttube",
+    "file": "icons/testtube.json"
+  },
+  {
+    "slug": "text",
+    "title": "Text",
+    "component": "GlossyText",
+    "file": "icons/text.json"
+  },
+  {
+    "slug": "textcolor",
+    "title": "Text colour",
+    "component": "GlossyTextcolor",
+    "file": "icons/textcolor.json"
+  },
+  {
+    "slug": "textcursor",
+    "title": "Text cursor",
+    "component": "GlossyTextcursor",
+    "file": "icons/textcursor.json"
+  },
+  {
+    "slug": "textto3d",
+    "title": "Text to 3D",
+    "component": "GlossyTextto3d",
+    "file": "icons/textto3d.json"
+  },
+  {
+    "slug": "texttospeech",
+    "title": "Text to speech",
+    "component": "GlossyTexttospeech",
+    "file": "icons/texttospeech.json"
+  },
+  {
+    "slug": "theme",
+    "title": "Theme",
+    "component": "GlossyTheme",
+    "file": "icons/theme.json"
+  },
+  {
+    "slug": "thinking",
+    "title": "Thinking",
+    "component": "GlossyThinking",
+    "file": "icons/thinking.json"
+  },
+  {
+    "slug": "ticket",
+    "title": "Ticket",
+    "component": "GlossyTicket",
+    "file": "icons/ticket.json"
+  },
+  {
+    "slug": "timeline",
+    "title": "Timeline",
+    "component": "GlossyTimeline",
+    "file": "icons/timeline.json"
+  },
+  {
+    "slug": "timer",
+    "title": "Timer",
+    "component": "GlossyTimer",
+    "file": "icons/timer.json"
+  },
+  {
+    "slug": "timeseries",
+    "title": "Time series",
+    "component": "GlossyTimeseries",
+    "file": "icons/timeseries.json"
+  },
+  {
+    "slug": "tokens",
+    "title": "Tokens",
+    "component": "GlossyTokens",
+    "file": "icons/tokens.json"
+  },
+  {
+    "slug": "toolbox",
+    "title": "Toolbox",
+    "component": "GlossyToolbox",
+    "file": "icons/toolbox.json"
+  },
+  {
+    "slug": "toolcall",
+    "title": "Tool call",
+    "component": "GlossyToolcall",
+    "file": "icons/toolcall.json"
+  },
+  {
+    "slug": "tools",
+    "title": "Tools",
+    "component": "GlossyTools",
+    "file": "icons/tools.json"
+  },
+  {
+    "slug": "topbar",
+    "title": "Top bar",
+    "component": "GlossyTopbar",
+    "file": "icons/topbar.json"
+  },
+  {
+    "slug": "train",
+    "title": "Train",
+    "component": "GlossyTrain",
+    "file": "icons/train.json"
+  },
+  {
+    "slug": "training",
+    "title": "Training",
+    "component": "GlossyTraining",
+    "file": "icons/training.json"
+  },
+  {
+    "slug": "transfer",
+    "title": "Transfer",
+    "component": "GlossyTransfer",
+    "file": "icons/transfer.json"
+  },
+  {
+    "slug": "translate",
+    "title": "Translate",
+    "component": "GlossyTranslate",
+    "file": "icons/translate.json"
+  },
+  {
+    "slug": "trash",
+    "title": "Delete",
+    "component": "GlossyTrash",
+    "file": "icons/trash.json"
+  },
+  {
+    "slug": "travel",
+    "title": "Travel",
+    "component": "GlossyTravel",
+    "file": "icons/travel.json"
+  },
+  {
+    "slug": "tree",
+    "title": "Pine",
+    "component": "GlossyTree",
+    "file": "icons/tree.json"
+  },
+  {
+    "slug": "treeview",
+    "title": "Tree view",
+    "component": "GlossyTreeview",
+    "file": "icons/treeview.json"
+  },
+  {
+    "slug": "trendingdown",
+    "title": "Trending down",
+    "component": "GlossyTrendingdown",
+    "file": "icons/trendingdown.json"
+  },
+  {
+    "slug": "trophy",
+    "title": "Trophy",
+    "component": "GlossyTrophy",
+    "file": "icons/trophy.json"
+  },
+  {
+    "slug": "tv",
+    "title": "Watch",
+    "component": "GlossyTv",
+    "file": "icons/tv.json"
+  },
+  {
+    "slug": "twofactor",
+    "title": "Two-factor",
+    "component": "GlossyTwofactor",
+    "file": "icons/twofactor.json"
+  },
+  {
+    "slug": "ufo",
+    "title": "UFO",
+    "component": "GlossyUfo",
+    "file": "icons/ufo.json"
+  },
+  {
+    "slug": "umbrella",
+    "title": "Umbrella",
+    "component": "GlossyUmbrella",
+    "file": "icons/umbrella.json"
+  },
+  {
+    "slug": "unarchive",
+    "title": "Unarchive",
+    "component": "GlossyUnarchive",
+    "file": "icons/unarchive.json"
+  },
+  {
+    "slug": "underline",
+    "title": "Underline",
+    "component": "GlossyUnderline",
+    "file": "icons/underline.json"
+  },
+  {
+    "slug": "undo",
+    "title": "Undo",
+    "component": "GlossyUndo",
+    "file": "icons/undo.json"
+  },
+  {
+    "slug": "unfollow",
+    "title": "Remove user",
+    "component": "GlossyUnfollow",
+    "file": "icons/unfollow.json"
+  },
+  {
+    "slug": "unknownfile",
+    "title": "Unknown file",
+    "component": "GlossyUnknownfile",
+    "file": "icons/unknownfile.json"
+  },
+  {
+    "slug": "unlink",
+    "title": "Unlink",
+    "component": "GlossyUnlink",
+    "file": "icons/unlink.json"
+  },
+  {
+    "slug": "unlock",
+    "title": "Unlock",
+    "component": "GlossyUnlock",
+    "file": "icons/unlock.json"
+  },
+  {
+    "slug": "unplug",
+    "title": "Unplug",
+    "component": "GlossyUnplug",
+    "file": "icons/unplug.json"
+  },
+  {
+    "slug": "unread",
+    "title": "Unread",
+    "component": "GlossyUnread",
+    "file": "icons/unread.json"
+  },
+  {
+    "slug": "upload",
+    "title": "Upload",
+    "component": "GlossyUpload",
+    "file": "icons/upload.json"
+  },
+  {
+    "slug": "uploadfile",
+    "title": "Upload file",
+    "component": "GlossyUploadfile",
+    "file": "icons/uploadfile.json"
+  },
+  {
+    "slug": "upscale",
+    "title": "Upscale",
+    "component": "GlossyUpscale",
+    "file": "icons/upscale.json"
+  },
+  {
+    "slug": "uptime",
+    "title": "Uptime",
+    "component": "GlossyUptime",
+    "file": "icons/uptime.json"
+  },
+  {
+    "slug": "usbstick",
+    "title": "USB stick",
+    "component": "GlossyUsbstick",
+    "file": "icons/usbstick.json"
+  },
+  {
+    "slug": "user",
+    "title": "Profile",
+    "component": "GlossyUser",
+    "file": "icons/user.json"
+  },
+  {
+    "slug": "usercheck",
+    "title": "User check",
+    "component": "GlossyUsercheck",
+    "file": "icons/usercheck.json"
+  },
+  {
+    "slug": "usercircle",
+    "title": "User circle",
+    "component": "GlossyUsercircle",
+    "file": "icons/usercircle.json"
+  },
+  {
+    "slug": "usersettings",
+    "title": "User settings",
+    "component": "GlossyUsersettings",
+    "file": "icons/usersettings.json"
+  },
+  {
+    "slug": "utilityknife",
+    "title": "Utility knife",
+    "component": "GlossyUtilityknife",
+    "file": "icons/utilityknife.json"
+  },
+  {
+    "slug": "variable",
+    "title": "Variable",
+    "component": "GlossyVariable",
+    "file": "icons/variable.json"
+  },
+  {
+    "slug": "vectordatabase",
+    "title": "Vector database",
+    "component": "GlossyVectordatabase",
+    "file": "icons/vectordatabase.json"
+  },
+  {
+    "slug": "verified",
+    "title": "Verified",
+    "component": "GlossyVerified",
+    "file": "icons/verified.json"
+  },
+  {
+    "slug": "video",
+    "title": "Video",
+    "component": "GlossyVideo",
+    "file": "icons/video.json"
+  },
+  {
+    "slug": "videocall",
+    "title": "Video call",
+    "component": "GlossyVideocall",
+    "file": "icons/videocall.json"
+  },
+  {
+    "slug": "videofile",
+    "title": "Video file",
+    "component": "GlossyVideofile",
+    "file": "icons/videofile.json"
+  },
+  {
+    "slug": "videogeneration",
+    "title": "Video generation",
+    "component": "GlossyVideogeneration",
+    "file": "icons/videogeneration.json"
+  },
+  {
+    "slug": "views",
+    "title": "Views",
+    "component": "GlossyViews",
+    "file": "icons/views.json"
+  },
+  {
+    "slug": "vision",
+    "title": "Vision",
+    "component": "GlossyVision",
+    "file": "icons/vision.json"
+  },
+  {
+    "slug": "voiceclone",
+    "title": "Voice clone",
+    "component": "GlossyVoiceclone",
+    "file": "icons/voiceclone.json"
+  },
+  {
+    "slug": "voicemode",
+    "title": "Voice mode",
+    "component": "GlossyVoicemode",
+    "file": "icons/voicemode.json"
+  },
+  {
+    "slug": "volume",
+    "title": "Volume",
+    "component": "GlossyVolume",
+    "file": "icons/volume.json"
+  },
+  {
+    "slug": "volumeup",
+    "title": "Volume up",
+    "component": "GlossyVolumeup",
+    "file": "icons/volumeup.json"
+  },
+  {
+    "slug": "vpn",
+    "title": "VPN",
+    "component": "GlossyVpn",
+    "file": "icons/vpn.json"
+  },
+  {
+    "slug": "vrheadset",
+    "title": "VR headset",
+    "component": "GlossyVrheadset",
+    "file": "icons/vrheadset.json"
+  },
+  {
+    "slug": "waiting",
+    "title": "Waiting",
+    "component": "GlossyWaiting",
+    "file": "icons/waiting.json"
+  },
+  {
+    "slug": "wallet",
+    "title": "Wallet",
+    "component": "GlossyWallet",
+    "file": "icons/wallet.json"
+  },
+  {
+    "slug": "warehouse",
+    "title": "Data warehouse",
+    "component": "GlossyWarehouse",
+    "file": "icons/warehouse.json"
+  },
+  {
+    "slug": "warning",
+    "title": "Warning",
+    "component": "GlossyWarning",
+    "file": "icons/warning.json"
+  },
+  {
+    "slug": "water",
+    "title": "Water",
+    "component": "GlossyWater",
+    "file": "icons/water.json"
+  },
+  {
+    "slug": "wave",
+    "title": "Wave",
+    "component": "GlossyWave",
+    "file": "icons/wave.json"
+  },
+  {
+    "slug": "waveform",
+    "title": "Voice waveform",
+    "component": "GlossyWaveform",
+    "file": "icons/waveform.json"
+  },
+  {
+    "slug": "weather",
+    "title": "Weather",
+    "component": "GlossyWeather",
+    "file": "icons/weather.json"
+  },
+  {
+    "slug": "webcam",
+    "title": "Webcam",
+    "component": "GlossyWebcam",
+    "file": "icons/webcam.json"
+  },
+  {
+    "slug": "webhook",
+    "title": "Webhook",
+    "component": "GlossyWebhook",
+    "file": "icons/webhook.json"
+  },
+  {
+    "slug": "websearch",
+    "title": "Web search",
+    "component": "GlossyWebsearch",
+    "file": "icons/websearch.json"
+  },
+  {
+    "slug": "websocket",
+    "title": "WebSocket",
+    "component": "GlossyWebsocket",
+    "file": "icons/websocket.json"
+  },
+  {
+    "slug": "wifi",
+    "title": "Wi-Fi",
+    "component": "GlossyWifi",
+    "file": "icons/wifi.json"
+  },
+  {
+    "slug": "wifioff",
+    "title": "Wi-Fi off",
+    "component": "GlossyWifioff",
+    "file": "icons/wifioff.json"
+  },
+  {
+    "slug": "wind",
+    "title": "Wind",
+    "component": "GlossyWind",
+    "file": "icons/wind.json"
+  },
+  {
+    "slug": "worddocument",
+    "title": "Word document",
+    "component": "GlossyWorddocument",
+    "file": "icons/worddocument.json"
+  },
+  {
+    "slug": "work",
+    "title": "Work",
+    "component": "GlossyWork",
+    "file": "icons/work.json"
+  },
+  {
+    "slug": "workflow",
+    "title": "Workflow",
+    "component": "GlossyWorkflow",
+    "file": "icons/workflow.json"
+  },
+  {
+    "slug": "workspace",
+    "title": "Workspace",
+    "component": "GlossyWorkspace",
+    "file": "icons/workspace.json"
+  },
+  {
+    "slug": "wrap",
+    "title": "Wrap text",
+    "component": "GlossyWrap",
+    "file": "icons/wrap.json"
+  },
+  {
+    "slug": "wrench",
+    "title": "Wrench",
+    "component": "GlossyWrench",
+    "file": "icons/wrench.json"
+  },
+  {
+    "slug": "zip",
+    "title": "Zip file",
+    "component": "GlossyZip",
+    "file": "icons/zip.json"
+  },
+  {
+    "slug": "zoomin",
+    "title": "Zoom in",
+    "component": "GlossyZoomin",
+    "file": "icons/zoomin.json"
+  },
+  {
+    "slug": "zoomout",
+    "title": "Zoom out",
+    "component": "GlossyZoomout",
+    "file": "icons/zoomout.json"
+  }
+]

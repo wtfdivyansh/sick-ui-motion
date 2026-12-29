@@ -1,0 +1,14 @@
+import type { Act } from "../act";
+
+export const set67: Record<string, Act> = {
+  laundry: { fx: "bits 14 8,8 gem 6", tracks: { cloth: "@c 0|2 r90 cut|4 r180 cut|6 r270 cut|8 r90 cut|10 r180 cut|12 r270 cut|14 cut|20", dial: "0|2 !|4|14 !|16|20", light: "0|2 gold|12 gold|14 leaf !|16|20", all: "0|4 x-1|5 x1|6 x-1|7 x1|8 x-1|9 x1|10 x-1|11 x1|12 x-1|13|20" } },
+  art: { fx: "dust 4 4,8 ruby 2 | dust 8 6,6 gold 2 | dust 12 9,6 leaf 2", tracks: { "stick tip": "0|2 x-3 y1|4 x-4 y1|6 x-2 y-1|8 x-2 y-1|10 x1 y-1|12 y0|14 y-1|16|20", tip: "0|4 ruby !|6 ruby|8 gold !|10 gold|12 leaf !|14 leaf|16 ruby|20", p1: "0|4 !|6|20", p2: "0|8 !|10|20", p3: "0|12 !|14|20" } },
+  study: { fx: "windup 2 8,15 | dust 12 8,14 6", tracks: { "cap top knob": "0|2 y1|4 y-2|6 y-4|8 y-4|10 y-1|12 y1|14|20", cord: "@13,7 0|2 y1|4 y-2 r-20|6 y-4 r-40|8 y-4 r-60|10 y-1 r-60|12 y1|14 r-20|16|20", top: "0|6 g|10|20" } },
+  camp: { fx: "dust 8 8,14 8 | twinkle 14 9,2 ruby 2", tracks: { tent: "0|2 b-.15|4 b-.45|6 b-.8|8 y1|10|20", gap: "0|2 s0|10 !|12 gold l1|16 gold|18 coal|20", "flag pole": "0|2 s0|10 y2|12 y-1|14|20", flag: "@l 0|14 a.5|16|20" } },
+  party: { fx: "boom 10 11,7 gem 5 | bits 10 11,7 gold 6", tracks: { "skin knot": "0|2 y-1|4 y-1|6 y-2|8 y-1|10 x-1 y-1|12 y-1|16|24", cord: "0|2 y-1 x1|4 y-1|6 y-2 x1|8 y-1|10 x-1 y-1|12 y-1|16|24", "back backCord": "0|4 y-1|6 y-1|8 y-2|10 s0|20 y2|22 y1|24", back: "@b 0|8 !|10|20 w.5 h.5 cut|22 w.7 h.7 cut|24 cut" } },
+  savings: { fx: "bits 6 7,4 gold 5 | twinkle 14 7,1 gold 3", tracks: { coin: "0|2 y-2|4 y2|6 y4 s0|12 y-3|14|20", "body snout ear eye holes slot": "0|2 y1|4|6 y1|8 y-1|10|20", body: "0|6 !|8|20", eye: "@c 0|6 h.5 cut|10 cut|20", slot: "0|6 gold !|8 gold|10 coal|20" } },
+  news: { fx: "windright 2 0,8", tracks: { "sheet head photo sun text foot": "@l 0|2 w.7 cut|4 w.3 cut|6 w.1 cut|8 w.5 cut|10 w1 cut|18", roll: "0|6 l1|8|18", "head+ photo+ sun+ text+ foot+": "0|10 s0|11|18", photo: "0|10 !|12|18", text: "@t 0|10 b.4 cut|12 b.7 cut|14 b1 cut|18", foot: "@l 0|10 a.3 cut|12 a.6 cut|14 a1 cut|18" } },
+  print: { fx: "dust 16 8,15 5", tracks: { feed: "0|2 s0|18 y2|20 y-1|22|24", page: "0|2 s0|4 b-.2 cut|6 b-.2|8 b-.5 cut|10 b-.5|12 b-.8 cut|14 b-.8|16 b1 cut y1|18|24", light: "0|2 gold|4 gold !|6 gold|8 gold !|10 gold|12 gold !|14 gold|16 leaf !|18 leaf|24", body: "0|4 x-1|5 x1|6|8 x-1|9 x1|10|12 x-1|13 x1|14|24" } },
+  alarm: { fx: "ring 4 8,8 gold 10 | ring 10 8,8 gold 10", tracks: { all: "0|4 x-1 y-1|5 x1 y-1|6 x-1 y-1|7 x1 y-1|8 x-1|9 x1|10 x-1 y-1|11 x1 y-1|12 x-1 y-1|13 x1 y-1|14|20", hammer: "0|4 x-2|5 x2|6 x-2|7 x2|8 x-2|9 x2|10 x-2|11 x2|12 x-2|13 x2|14|20", hands: "0|2 !|4|20", "bellL bellR": "0|4 !|5|7 !|8|10 !|11|13 !|14|20" } },
+  premium: { fx: "dust 6 8,14 7 | twinkle 10 3,3 ruby 2 | twinkle 12 8,3 ruby 2 | twinkle 14 13,3 ruby 2", tracks: { all: "0|2 y-3|4 y-4|6 y1|8|22", crown: "0|6 l1|8|16 g|22", gem: "0|8 !|10|22", gems: "0|10 !|12|22" } },
+};

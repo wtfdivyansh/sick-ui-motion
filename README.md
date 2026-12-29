@@ -1,0 +1,84 @@
+# Sick UI Motion
+
+**900 animated icons in ten styles and 258 canvas loaders.** Copy one component into your project, install a React package, or export the artwork as SVG or HTML. MIT licensed.
+
+<p>
+  <img src="assets/extra.svg" width="8%" alt="Camera, extra premium" />
+  <img src="assets/premium.svg" width="8%" alt="Microphone, premium" />
+  <img src="assets/sticker.svg" width="8%" alt="Heart, sticker" />
+  <img src="assets/twotone.svg" width="8%" alt="Pencil, two tone" />
+  <img src="assets/jelly.svg" width="8%" alt="Bike, jelly" />
+  <img src="assets/toy.svg" width="8%" alt="Lamp, toy" />
+  <img src="assets/glossy.svg" width="8%" alt="Bell, glossy" />
+  <img src="assets/sketch.svg" width="8%" alt="Clock, sketch" />
+  <img src="assets/scribble.svg" width="8%" alt="Mail, scribble" />
+  <img src="assets/pixel.svg" width="8%" alt="Star, pixel" />
+</p>
+
+[Browse all icons](packages/icons/CATALOG.md) · [Browse all loaders](packages/loaders/CATALOG.md) · [React example](examples/save-button.tsx) · [Sick UI](https://sickui.com)
+
+![Ten animated loaders including rings, ripples, comets and a pulse](assets/loaders.gif)
+
+## Install one component
+
+In a React project set up for shadcn, run either command. Each adds one editable TSX file under your UI alias. The components use React and browser APIs. They need no account, stylesheets or animation library.
+
+```sh
+npx shadcn@4.23.0 add https://raw.githubusercontent.com/wtfdivyansh/sick-ui-motion/main/registry/icons/heart.json
+npx shadcn@4.23.0 add https://raw.githubusercontent.com/wtfdivyansh/sick-ui-motion/main/registry/loaders/breathe.json
+```
+
+```tsx
+import { GlossyHeart } from "@/components/ui/icons/icon-heart"
+import { BreatheLoader } from "@/components/ui/loaders/loader-breathe"
+```
+
+Use any slug in the catalogs above in place of `heart` or `breathe`. Change `main` to `v0.1.0` for a pinned version.
+
+## Install a React package
+
+Choose either GitHub release archive or install both together. The packages include TypeScript declarations and support React 18 and later. These links install directly from GitHub.
+
+```sh
+npm install https://github.com/wtfdivyansh/sick-ui-motion/releases/download/v0.1.0/sickui-icons-0.1.0.tgz
+npm install https://github.com/wtfdivyansh/sick-ui-motion/releases/download/v0.1.0/sickui-loaders-0.1.0.tgz
+```
+
+```tsx
+import { GlossyHeart } from "@sickui/icons/heart"
+import { BreatheLoader } from "@sickui/loaders/breathe"
+
+export function SaveLabel({ saving }: { saving: boolean }) {
+  return saving
+    ? <span role="status"><BreatheLoader size={20} aria-hidden /> Saving…</span>
+    : <span><GlossyHeart size={20} aria-hidden /> Save</span>
+}
+```
+
+Import by slug for a single item. The package roots also provide named exports. The default collection uses Glossy icons. To use other styles, export your own files below.
+
+## Export custom artwork
+
+Clone this repository with Node.js 22 or later and run `npm ci`. You can export straight from the source without building the packages.
+
+```sh
+npm run export -- icon heart --style jelly --size 48 --out heart.svg
+npm run export -- icon pencil --style sketch --outline --out pencil.tsx
+npm run export -- icon mail --style pixel --still --out mail.html
+npm run export -- loader breathe --duration 1800 --palette midnight --out breathe.tsx
+npm run export -- loader square-ripple --size 72 --out ripple.html
+```
+
+The output extension selects the format. The exporter refuses to overwrite existing files. See [icon options](packages/icons) and [loader options](packages/loaders). For trusted local build scripts, [the export functions](scripts/artwork.ts) expose the full set of settings.
+
+## Accessibility
+
+Icons play on hover or when their parent control receives keyboard focus. Loaders stop travelling when reduced motion is requested. Add `aria-hidden` to decorative artwork. Give meaningful icons an accessible label and announce important loading states in text.
+
+## Development
+
+Run `npm ci` and `npm run check` to generate the registry, build both packages and run the checks. The [contribution guide](CONTRIBUTING.md) explains where to edit artwork. The machine-readable catalogs are [icons.json](registry/icons.json) and [loaders.json](registry/loaders.json).
+
+## License
+
+[MIT](LICENSE). Keep the copyright and permission notice with copies or substantial portions. This license applies to the artwork and source in this repository. [Third-party notices](THIRD_PARTY_NOTICES.md).

@@ -1,0 +1,1550 @@
+[
+  {
+    "slug": "arrow-round",
+    "title": "Arrow round",
+    "component": "ArrowRoundLoader",
+    "file": "loaders/arrow-round.json"
+  },
+  {
+    "slug": "arrowheads",
+    "title": "Arrowheads",
+    "component": "ArrowheadsLoader",
+    "file": "loaders/arrowheads.json"
+  },
+  {
+    "slug": "asterisk-pulse",
+    "title": "Asterisk",
+    "component": "AsteriskPulseLoader",
+    "file": "loaders/asterisk-pulse.json"
+  },
+  {
+    "slug": "atom",
+    "title": "Atom",
+    "component": "AtomLoader",
+    "file": "loaders/atom.json"
+  },
+  {
+    "slug": "big-and-small",
+    "title": "Big and small",
+    "component": "BigAndSmallLoader",
+    "file": "loaders/big-and-small.json"
+  },
+  {
+    "slug": "blinds",
+    "title": "Blinds",
+    "component": "BlindsLoader",
+    "file": "loaders/blinds.json"
+  },
+  {
+    "slug": "blob",
+    "title": "Blob",
+    "component": "BlobLoader",
+    "file": "loaders/blob.json"
+  },
+  {
+    "slug": "block-pass",
+    "title": "Block pass",
+    "component": "BlockPassLoader",
+    "file": "loaders/block-pass.json"
+  },
+  {
+    "slug": "bob",
+    "title": "Bob",
+    "component": "BobLoader",
+    "file": "loaders/bob.json"
+  },
+  {
+    "slug": "bouncing-drop",
+    "title": "Bounce",
+    "component": "BouncingDropLoader",
+    "file": "loaders/bouncing-drop.json"
+  },
+  {
+    "slug": "breath",
+    "title": "Breath",
+    "component": "BreathLoader",
+    "file": "loaders/breath.json"
+  },
+  {
+    "slug": "breathe",
+    "title": "Breathe",
+    "component": "BreatheLoader",
+    "file": "loaders/breathe.json"
+  },
+  {
+    "slug": "brick-wall",
+    "title": "Brick wall",
+    "component": "BrickWallLoader",
+    "file": "loaders/brick-wall.json"
+  },
+  {
+    "slug": "burst",
+    "title": "Burst",
+    "component": "BurstLoader",
+    "file": "loaders/burst.json"
+  },
+  {
+    "slug": "checkers-cross",
+    "title": "Checkers cross",
+    "component": "CheckersCrossLoader",
+    "file": "loaders/checkers-cross.json"
+  },
+  {
+    "slug": "city",
+    "title": "City",
+    "component": "CityLoader",
+    "file": "loaders/city.json"
+  },
+  {
+    "slug": "closing-in",
+    "title": "Closing in",
+    "component": "ClosingInLoader",
+    "file": "loaders/closing-in.json"
+  },
+  {
+    "slug": "clover",
+    "title": "Clover",
+    "component": "CloverLoader",
+    "file": "loaders/clover.json"
+  },
+  {
+    "slug": "clover-leaf",
+    "title": "Clover leaf",
+    "component": "CloverLeafLoader",
+    "file": "loaders/clover-leaf.json"
+  },
+  {
+    "slug": "clovers-swell",
+    "title": "Little clovers",
+    "component": "CloversSwellLoader",
+    "file": "loaders/clovers-swell.json"
+  },
+  {
+    "slug": "cogs-pair",
+    "title": "Little cogs",
+    "component": "CogsPairLoader",
+    "file": "loaders/cogs-pair.json"
+  },
+  {
+    "slug": "comb",
+    "title": "Comb",
+    "component": "CombLoader",
+    "file": "loaders/comb.json"
+  },
+  {
+    "slug": "comet-bands",
+    "title": "Comet bands",
+    "component": "CometBandsLoader",
+    "file": "loaders/comet-bands.json"
+  },
+  {
+    "slug": "coming-into-focus",
+    "title": "Coming into focus",
+    "component": "ComingIntoFocusLoader",
+    "file": "loaders/coming-into-focus.json"
+  },
+  {
+    "slug": "cooling-lap",
+    "title": "Cooling lap",
+    "component": "CoolingLapLoader",
+    "file": "loaders/cooling-lap.json"
+  },
+  {
+    "slug": "corner-dash",
+    "title": "Corner dash",
+    "component": "CornerDashLoader",
+    "file": "loaders/corner-dash.json"
+  },
+  {
+    "slug": "corner-gather",
+    "title": "Corner gather",
+    "component": "CornerGatherLoader",
+    "file": "loaders/corner-gather.json"
+  },
+  {
+    "slug": "corner-walk",
+    "title": "Corner walk",
+    "component": "CornerWalkLoader",
+    "file": "loaders/corner-walk.json"
+  },
+  {
+    "slug": "corners",
+    "title": "Corners",
+    "component": "CornersLoader",
+    "file": "loaders/corners.json"
+  },
+  {
+    "slug": "corners-focus",
+    "title": "Viewfinder",
+    "component": "CornersFocusLoader",
+    "file": "loaders/corners-focus.json"
+  },
+  {
+    "slug": "counter-tilt",
+    "title": "Counter tilt",
+    "component": "CounterTiltLoader",
+    "file": "loaders/counter-tilt.json"
+  },
+  {
+    "slug": "cradle",
+    "title": "Cradle",
+    "component": "CradleLoader",
+    "file": "loaders/cradle.json"
+  },
+  {
+    "slug": "crescent",
+    "title": "Crescent",
+    "component": "CrescentLoader",
+    "file": "loaders/crescent.json"
+  },
+  {
+    "slug": "crescents-lap",
+    "title": "Little moons",
+    "component": "CrescentsLapLoader",
+    "file": "loaders/crescents-lap.json"
+  },
+  {
+    "slug": "cross",
+    "title": "Cross",
+    "component": "CrossLoader",
+    "file": "loaders/cross.json"
+  },
+  {
+    "slug": "cross-boxes",
+    "title": "Crossed boxes",
+    "component": "CrossBoxesLoader",
+    "file": "loaders/cross-boxes.json"
+  },
+  {
+    "slug": "cross-pie",
+    "title": "Little crosses",
+    "component": "CrossPieLoader",
+    "file": "loaders/cross-pie.json"
+  },
+  {
+    "slug": "cross-stitch",
+    "title": "Cross stitch",
+    "component": "CrossStitchLoader",
+    "file": "loaders/cross-stitch.json"
+  },
+  {
+    "slug": "crossed",
+    "title": "Crossed",
+    "component": "CrossedLoader",
+    "file": "loaders/crossed.json"
+  },
+  {
+    "slug": "crossfire",
+    "title": "Crossfire",
+    "component": "CrossfireLoader",
+    "file": "loaders/crossfire.json"
+  },
+  {
+    "slug": "crossing-beams",
+    "title": "Crossing beams",
+    "component": "CrossingBeamsLoader",
+    "file": "loaders/crossing-beams.json"
+  },
+  {
+    "slug": "curls-diamond",
+    "title": "Diamond of curls",
+    "component": "CurlsDiamondLoader",
+    "file": "loaders/curls-diamond.json"
+  },
+  {
+    "slug": "curtain",
+    "title": "Light curtain",
+    "component": "CurtainLoader",
+    "file": "loaders/curtain.json"
+  },
+  {
+    "slug": "cut-the-corner",
+    "title": "Cut the corner",
+    "component": "CutTheCornerLoader",
+    "file": "loaders/cut-the-corner.json"
+  },
+  {
+    "slug": "dense-and-thin",
+    "title": "Dense and thin",
+    "component": "DenseAndThinLoader",
+    "file": "loaders/dense-and-thin.json"
+  },
+  {
+    "slug": "develop",
+    "title": "Develop",
+    "component": "DevelopLoader",
+    "file": "loaders/develop.json"
+  },
+  {
+    "slug": "dial",
+    "title": "Dial",
+    "component": "DialLoader",
+    "file": "loaders/dial.json"
+  },
+  {
+    "slug": "dial-and-comet",
+    "title": "Dial and comet",
+    "component": "DialAndCometLoader",
+    "file": "loaders/dial-and-comet.json"
+  },
+  {
+    "slug": "diamond-board",
+    "title": "Diamond board",
+    "component": "DiamondBoardLoader",
+    "file": "loaders/diamond-board.json"
+  },
+  {
+    "slug": "diamonds",
+    "title": "Diamonds",
+    "component": "DiamondsLoader",
+    "file": "loaders/diamonds.json"
+  },
+  {
+    "slug": "dice",
+    "title": "Dice",
+    "component": "DiceLoader",
+    "file": "loaders/dice.json"
+  },
+  {
+    "slug": "dithered-bands",
+    "title": "Dithered bands",
+    "component": "DitheredBandsLoader",
+    "file": "loaders/dithered-bands.json"
+  },
+  {
+    "slug": "dithered-focus",
+    "title": "Dithered focus",
+    "component": "DitheredFocusLoader",
+    "file": "loaders/dithered-focus.json"
+  },
+  {
+    "slug": "dithered-kaleido",
+    "title": "Dithered kaleido",
+    "component": "DitheredKaleidoLoader",
+    "file": "loaders/dithered-kaleido.json"
+  },
+  {
+    "slug": "dithered-whirl",
+    "title": "Dithered whirl",
+    "component": "DitheredWhirlLoader",
+    "file": "loaders/dithered-whirl.json"
+  },
+  {
+    "slug": "dots-to-ring",
+    "title": "Dots to ring",
+    "component": "DotsToRingLoader",
+    "file": "loaders/dots-to-ring.json"
+  },
+  {
+    "slug": "double-ring",
+    "title": "Double ring",
+    "component": "DoubleRingLoader",
+    "file": "loaders/double-ring.json"
+  },
+  {
+    "slug": "double-wave",
+    "title": "Double wave",
+    "component": "DoubleWaveLoader",
+    "file": "loaders/double-wave.json"
+  },
+  {
+    "slug": "drill",
+    "title": "Drill",
+    "component": "DrillLoader",
+    "file": "loaders/drill.json"
+  },
+  {
+    "slug": "drop-on-the-board",
+    "title": "Drop on the board",
+    "component": "DropOnTheBoardLoader",
+    "file": "loaders/drop-on-the-board.json"
+  },
+  {
+    "slug": "drops-orbit",
+    "title": "Little drops",
+    "component": "DropsOrbitLoader",
+    "file": "loaders/drops-orbit.json"
+  },
+  {
+    "slug": "eclipse",
+    "title": "Eclipse",
+    "component": "EclipseLoader",
+    "file": "loaders/eclipse.json"
+  },
+  {
+    "slug": "eight",
+    "title": "Eight",
+    "component": "EightLoader",
+    "file": "loaders/eight.json"
+  },
+  {
+    "slug": "eight-spokes",
+    "title": "Eight spokes",
+    "component": "EightSpokesLoader",
+    "file": "loaders/eight-spokes.json"
+  },
+  {
+    "slug": "equals-levels",
+    "title": "Level meter",
+    "component": "EqualsLevelsLoader",
+    "file": "loaders/equals-levels.json"
+  },
+  {
+    "slug": "eyes-open",
+    "title": "Little eyes",
+    "component": "EyesOpenLoader",
+    "file": "loaders/eyes-open.json"
+  },
+  {
+    "slug": "falling-line",
+    "title": "Falling line",
+    "component": "FallingLineLoader",
+    "file": "loaders/falling-line.json"
+  },
+  {
+    "slug": "falling-rows",
+    "title": "Falling rows",
+    "component": "FallingRowsLoader",
+    "file": "loaders/falling-rows.json"
+  },
+  {
+    "slug": "fan-out",
+    "title": "Fan out",
+    "component": "FanOutLoader",
+    "file": "loaders/fan-out.json"
+  },
+  {
+    "slug": "five-colour-star",
+    "title": "Five colour star",
+    "component": "FiveColourStarLoader",
+    "file": "loaders/five-colour-star.json"
+  },
+  {
+    "slug": "five-petals",
+    "title": "Five petals",
+    "component": "FivePetalsLoader",
+    "file": "loaders/five-petals.json"
+  },
+  {
+    "slug": "flung-apart",
+    "title": "Flung apart",
+    "component": "FlungApartLoader",
+    "file": "loaders/flung-apart.json"
+  },
+  {
+    "slug": "focus",
+    "title": "Focus",
+    "component": "FocusLoader",
+    "file": "loaders/focus.json"
+  },
+  {
+    "slug": "four-after-each-other",
+    "title": "Four after each other",
+    "component": "FourAfterEachOtherLoader",
+    "file": "loaders/four-after-each-other.json"
+  },
+  {
+    "slug": "four-arms",
+    "title": "Four arms",
+    "component": "FourArmsLoader",
+    "file": "loaders/four-arms.json"
+  },
+  {
+    "slug": "four-arms-out",
+    "title": "Four arms out",
+    "component": "FourArmsOutLoader",
+    "file": "loaders/four-arms-out.json"
+  },
+  {
+    "slug": "four-corner-comets",
+    "title": "Four corner comets",
+    "component": "FourCornerCometsLoader",
+    "file": "loaders/four-corner-comets.json"
+  },
+  {
+    "slug": "four-corners",
+    "title": "Four corners",
+    "component": "FourCornersLoader",
+    "file": "loaders/four-corners.json"
+  },
+  {
+    "slug": "four-corners-in",
+    "title": "Four corners in",
+    "component": "FourCornersInLoader",
+    "file": "loaders/four-corners-in.json"
+  },
+  {
+    "slug": "four-formations",
+    "title": "Four formations",
+    "component": "FourFormationsLoader",
+    "file": "loaders/four-formations.json"
+  },
+  {
+    "slug": "four-lanes",
+    "title": "Four lanes",
+    "component": "FourLanesLoader",
+    "file": "loaders/four-lanes.json"
+  },
+  {
+    "slug": "four-little-spinners",
+    "title": "Four little spinners",
+    "component": "FourLittleSpinnersLoader",
+    "file": "loaders/four-little-spinners.json"
+  },
+  {
+    "slug": "four-moods",
+    "title": "Four moods",
+    "component": "FourMoodsLoader",
+    "file": "loaders/four-moods.json"
+  },
+  {
+    "slug": "four-on-a-plus",
+    "title": "Four on a plus",
+    "component": "FourOnAPlusLoader",
+    "file": "loaders/four-on-a-plus.json"
+  },
+  {
+    "slug": "four-quarters",
+    "title": "Four quarters",
+    "component": "FourQuartersLoader",
+    "file": "loaders/four-quarters.json"
+  },
+  {
+    "slug": "frame-bar",
+    "title": "Little frames",
+    "component": "FrameBarLoader",
+    "file": "loaders/frame-bar.json"
+  },
+  {
+    "slug": "frames-hollow-square",
+    "title": "Square of frames",
+    "component": "FramesHollowSquareLoader",
+    "file": "loaders/frames-hollow-square.json"
+  },
+  {
+    "slug": "from-the-middle",
+    "title": "From the middle",
+    "component": "FromTheMiddleLoader",
+    "file": "loaders/from-the-middle.json"
+  },
+  {
+    "slug": "galaxy",
+    "title": "Galaxy",
+    "component": "GalaxyLoader",
+    "file": "loaders/galaxy.json"
+  },
+  {
+    "slug": "gather",
+    "title": "Gather",
+    "component": "GatherLoader",
+    "file": "loaders/gather.json"
+  },
+  {
+    "slug": "gear",
+    "title": "Gear",
+    "component": "GearLoader",
+    "file": "loaders/gear.json"
+  },
+  {
+    "slug": "grid-drops",
+    "title": "Grid drops",
+    "component": "GridDropsLoader",
+    "file": "loaders/grid-drops.json"
+  },
+  {
+    "slug": "grid-to-rings",
+    "title": "Grid to rings",
+    "component": "GridToRingsLoader",
+    "file": "loaders/grid-to-rings.json"
+  },
+  {
+    "slug": "halftone-ripple",
+    "title": "Halftone ripple",
+    "component": "HalftoneRippleLoader",
+    "file": "loaders/halftone-ripple.json"
+  },
+  {
+    "slug": "halftone-spinner",
+    "title": "Halftone spinner",
+    "component": "HalftoneSpinnerLoader",
+    "file": "loaders/halftone-spinner.json"
+  },
+  {
+    "slug": "halves",
+    "title": "Halves",
+    "component": "HalvesLoader",
+    "file": "loaders/halves.json"
+  },
+  {
+    "slug": "hatch-turn",
+    "title": "Turning strokes",
+    "component": "HatchTurnLoader",
+    "file": "loaders/hatch-turn.json"
+  },
+  {
+    "slug": "head-on",
+    "title": "Head on",
+    "component": "HeadOnLoader",
+    "file": "loaders/head-on.json"
+  },
+  {
+    "slug": "hexagon",
+    "title": "Hexagon",
+    "component": "HexagonLoader",
+    "file": "loaders/hexagon.json"
+  },
+  {
+    "slug": "honeycomb",
+    "title": "Honeycomb",
+    "component": "HoneycombLoader",
+    "file": "loaders/honeycomb.json"
+  },
+  {
+    "slug": "honeycomb-hop",
+    "title": "Honeycomb hop",
+    "component": "HoneycombHopLoader",
+    "file": "loaders/honeycomb-hop.json"
+  },
+  {
+    "slug": "hop",
+    "title": "Hop",
+    "component": "HopLoader",
+    "file": "loaders/hop.json"
+  },
+  {
+    "slug": "hourglass",
+    "title": "Hourglass",
+    "component": "HourglassLoader",
+    "file": "loaders/hourglass.json"
+  },
+  {
+    "slug": "hum",
+    "title": "Hum",
+    "component": "HumLoader",
+    "file": "loaders/hum.json"
+  },
+  {
+    "slug": "in-and-back",
+    "title": "In and back",
+    "component": "InAndBackLoader",
+    "file": "loaders/in-and-back.json"
+  },
+  {
+    "slug": "inner-glow",
+    "title": "Inner glow",
+    "component": "InnerGlowLoader",
+    "file": "loaders/inner-glow.json"
+  },
+  {
+    "slug": "interference",
+    "title": "Interference",
+    "component": "InterferenceLoader",
+    "file": "loaders/interference.json"
+  },
+  {
+    "slug": "iris",
+    "title": "Iris",
+    "component": "IrisLoader",
+    "file": "loaders/iris.json"
+  },
+  {
+    "slug": "joining-hands",
+    "title": "Joining hands",
+    "component": "JoiningHandsLoader",
+    "file": "loaders/joining-hands.json"
+  },
+  {
+    "slug": "kaleido",
+    "title": "Kaleido",
+    "component": "KaleidoLoader",
+    "file": "loaders/kaleido.json"
+  },
+  {
+    "slug": "knights-move",
+    "title": "Knight's move",
+    "component": "KnightsMoveLoader",
+    "file": "loaders/knights-move.json"
+  },
+  {
+    "slug": "lace-star",
+    "title": "Lace star",
+    "component": "LaceStarLoader",
+    "file": "loaders/lace-star.json"
+  },
+  {
+    "slug": "lamp",
+    "title": "Lamp",
+    "component": "LampLoader",
+    "file": "loaders/lamp.json"
+  },
+  {
+    "slug": "leaning-lap",
+    "title": "Leaning lap",
+    "component": "LeaningLapLoader",
+    "file": "loaders/leaning-lap.json"
+  },
+  {
+    "slug": "lens",
+    "title": "Lens",
+    "component": "LensLoader",
+    "file": "loaders/lens.json"
+  },
+  {
+    "slug": "level",
+    "title": "Level",
+    "component": "LevelLoader",
+    "file": "loaders/level.json"
+  },
+  {
+    "slug": "levels",
+    "title": "Levels",
+    "component": "LevelsLoader",
+    "file": "loaders/levels.json"
+  },
+  {
+    "slug": "light-rain",
+    "title": "Light rain",
+    "component": "LightRainLoader",
+    "file": "loaders/light-rain.json"
+  },
+  {
+    "slug": "light-speed",
+    "title": "Light speed",
+    "component": "LightSpeedLoader",
+    "file": "loaders/light-speed.json"
+  },
+  {
+    "slug": "loom",
+    "title": "Loom",
+    "component": "LoomLoader",
+    "file": "loaders/loom.json"
+  },
+  {
+    "slug": "meet-halfway",
+    "title": "Meet halfway",
+    "component": "MeetHalfwayLoader",
+    "file": "loaders/meet-halfway.json"
+  },
+  {
+    "slug": "meeting-waves",
+    "title": "Meeting waves",
+    "component": "MeetingWavesLoader",
+    "file": "loaders/meeting-waves.json"
+  },
+  {
+    "slug": "melting-tiles",
+    "title": "Melting tiles",
+    "component": "MeltingTilesLoader",
+    "file": "loaders/melting-tiles.json"
+  },
+  {
+    "slug": "middle-first",
+    "title": "Middle first",
+    "component": "MiddleFirstLoader",
+    "file": "loaders/middle-first.json"
+  },
+  {
+    "slug": "mirrors",
+    "title": "Mirrors",
+    "component": "MirrorsLoader",
+    "file": "loaders/mirrors.json"
+  },
+  {
+    "slug": "near-and-far",
+    "title": "Near and far",
+    "component": "NearAndFarLoader",
+    "file": "loaders/near-and-far.json"
+  },
+  {
+    "slug": "nested-squares",
+    "title": "Nested squares",
+    "component": "NestedSquaresLoader",
+    "file": "loaders/nested-squares.json"
+  },
+  {
+    "slug": "one-by-one",
+    "title": "One by one",
+    "component": "OneByOneLoader",
+    "file": "loaders/one-by-one.json"
+  },
+  {
+    "slug": "one-makes-four",
+    "title": "One makes four",
+    "component": "OneMakesFourLoader",
+    "file": "loaders/one-makes-four.json"
+  },
+  {
+    "slug": "open-ball",
+    "title": "Open ball",
+    "component": "OpenBallLoader",
+    "file": "loaders/open-ball.json"
+  },
+  {
+    "slug": "opposite",
+    "title": "Opposite",
+    "component": "OppositeLoader",
+    "file": "loaders/opposite.json"
+  },
+  {
+    "slug": "overtake",
+    "title": "Overtake",
+    "component": "OvertakeLoader",
+    "file": "loaders/overtake.json"
+  },
+  {
+    "slug": "packets",
+    "title": "Packets",
+    "component": "PacketsLoader",
+    "file": "loaders/packets.json"
+  },
+  {
+    "slug": "pair-up",
+    "title": "Pair up",
+    "component": "PairUpLoader",
+    "file": "loaders/pair-up.json"
+  },
+  {
+    "slug": "pairs",
+    "title": "Pairs",
+    "component": "PairsLoader",
+    "file": "loaders/pairs.json"
+  },
+  {
+    "slug": "paper-plane",
+    "title": "Paper plane",
+    "component": "PaperPlaneLoader",
+    "file": "loaders/paper-plane.json"
+  },
+  {
+    "slug": "pass",
+    "title": "Pass",
+    "component": "PassLoader",
+    "file": "loaders/pass.json"
+  },
+  {
+    "slug": "pendulum",
+    "title": "Pendulum",
+    "component": "PendulumLoader",
+    "file": "loaders/pendulum.json"
+  },
+  {
+    "slug": "petals",
+    "title": "Petals",
+    "component": "PetalsLoader",
+    "file": "loaders/petals.json"
+  },
+  {
+    "slug": "phases",
+    "title": "Phases",
+    "component": "PhasesLoader",
+    "file": "loaders/phases.json"
+  },
+  {
+    "slug": "phosphor-bands",
+    "title": "Phosphor bands",
+    "component": "PhosphorBandsLoader",
+    "file": "loaders/phosphor-bands.json"
+  },
+  {
+    "slug": "phosphor-bob",
+    "title": "Phosphor bob",
+    "component": "PhosphorBobLoader",
+    "file": "loaders/phosphor-bob.json"
+  },
+  {
+    "slug": "phosphor-double",
+    "title": "Phosphor double",
+    "component": "PhosphorDoubleLoader",
+    "file": "loaders/phosphor-double.json"
+  },
+  {
+    "slug": "phosphor-hop",
+    "title": "Phosphor hop",
+    "component": "PhosphorHopLoader",
+    "file": "loaders/phosphor-hop.json"
+  },
+  {
+    "slug": "phosphor-pass",
+    "title": "Phosphor pass",
+    "component": "PhosphorPassLoader",
+    "file": "loaders/phosphor-pass.json"
+  },
+  {
+    "slug": "phosphor-whirl",
+    "title": "Phosphor whirl",
+    "component": "PhosphorWhirlLoader",
+    "file": "loaders/phosphor-whirl.json"
+  },
+  {
+    "slug": "piano",
+    "title": "Piano",
+    "component": "PianoLoader",
+    "file": "loaders/piano.json"
+  },
+  {
+    "slug": "pie",
+    "title": "Pie",
+    "component": "PieLoader",
+    "file": "loaders/pie.json"
+  },
+  {
+    "slug": "pinball",
+    "title": "Pinball",
+    "component": "PinballLoader",
+    "file": "loaders/pinball.json"
+  },
+  {
+    "slug": "pinch",
+    "title": "Pinch",
+    "component": "PinchLoader",
+    "file": "loaders/pinch.json"
+  },
+  {
+    "slug": "pinwheels-spin",
+    "title": "Little pinwheels",
+    "component": "PinwheelsSpinLoader",
+    "file": "loaders/pinwheels-spin.json"
+  },
+  {
+    "slug": "pixel-loops",
+    "title": "Pixel loops",
+    "component": "PixelLoopsLoader",
+    "file": "loaders/pixel-loops.json"
+  },
+  {
+    "slug": "pixel-whirlpool",
+    "title": "Pixel whirlpool",
+    "component": "PixelWhirlpoolLoader",
+    "file": "loaders/pixel-whirlpool.json"
+  },
+  {
+    "slug": "plaid",
+    "title": "Plaid",
+    "component": "PlaidLoader",
+    "file": "loaders/plaid.json"
+  },
+  {
+    "slug": "plus-and-dot",
+    "title": "Plus and dot",
+    "component": "PlusAndDotLoader",
+    "file": "loaders/plus-and-dot.json"
+  },
+  {
+    "slug": "plus-twist",
+    "title": "Twisting pluses",
+    "component": "PlusTwistLoader",
+    "file": "loaders/plus-twist.json"
+  },
+  {
+    "slug": "printed-eclipse",
+    "title": "Printed eclipse",
+    "component": "PrintedEclipseLoader",
+    "file": "loaders/printed-eclipse.json"
+  },
+  {
+    "slug": "printed-tail",
+    "title": "Printed tail",
+    "component": "PrintedTailLoader",
+    "file": "loaders/printed-tail.json"
+  },
+  {
+    "slug": "propeller",
+    "title": "Propeller",
+    "component": "PropellerLoader",
+    "file": "loaders/propeller.json"
+  },
+  {
+    "slug": "pulse-plus",
+    "title": "Pulse plus",
+    "component": "PulsePlusLoader",
+    "file": "loaders/pulse-plus.json"
+  },
+  {
+    "slug": "pyramid",
+    "title": "Pyramid",
+    "component": "PyramidLoader",
+    "file": "loaders/pyramid.json"
+  },
+  {
+    "slug": "quarter-turns",
+    "title": "Quarter turns",
+    "component": "QuarterTurnsLoader",
+    "file": "loaders/quarter-turns.json"
+  },
+  {
+    "slug": "quarters-swap",
+    "title": "Quarters swap",
+    "component": "QuartersSwapLoader",
+    "file": "loaders/quarters-swap.json"
+  },
+  {
+    "slug": "radar",
+    "title": "Radar",
+    "component": "RadarLoader",
+    "file": "loaders/radar.json"
+  },
+  {
+    "slug": "rain",
+    "title": "Rain",
+    "component": "RainLoader",
+    "file": "loaders/rain.json"
+  },
+  {
+    "slug": "raindrops",
+    "title": "Raindrops",
+    "component": "RaindropsLoader",
+    "file": "loaders/raindrops.json"
+  },
+  {
+    "slug": "raised-wave",
+    "title": "Raised wave",
+    "component": "RaisedWaveLoader",
+    "file": "loaders/raised-wave.json"
+  },
+  {
+    "slug": "relay",
+    "title": "Relay",
+    "component": "RelayLoader",
+    "file": "loaders/relay.json"
+  },
+  {
+    "slug": "reroute",
+    "title": "Reroute",
+    "component": "RerouteLoader",
+    "file": "loaders/reroute.json"
+  },
+  {
+    "slug": "ring-and-drops",
+    "title": "Ring and drops",
+    "component": "RingAndDropsLoader",
+    "file": "loaders/ring-and-drops.json"
+  },
+  {
+    "slug": "ring-breaks",
+    "title": "Ring breaks",
+    "component": "RingBreaksLoader",
+    "file": "loaders/ring-breaks.json"
+  },
+  {
+    "slug": "rise",
+    "title": "Rise",
+    "component": "RiseLoader",
+    "file": "loaders/rise.json"
+  },
+  {
+    "slug": "rising-lines",
+    "title": "Rising lines",
+    "component": "RisingLinesLoader",
+    "file": "loaders/rising-lines.json"
+  },
+  {
+    "slug": "rosette",
+    "title": "Rosette",
+    "component": "RosetteLoader",
+    "file": "loaders/rosette.json"
+  },
+  {
+    "slug": "round-board",
+    "title": "Round board",
+    "component": "RoundBoardLoader",
+    "file": "loaders/round-board.json"
+  },
+  {
+    "slug": "round-the-block",
+    "title": "Round the block",
+    "component": "RoundTheBlockLoader",
+    "file": "loaders/round-the-block.json"
+  },
+  {
+    "slug": "round-the-tower",
+    "title": "Round the tower",
+    "component": "RoundTheTowerLoader",
+    "file": "loaders/round-the-tower.json"
+  },
+  {
+    "slug": "round-window",
+    "title": "Round window",
+    "component": "RoundWindowLoader",
+    "file": "loaders/round-window.json"
+  },
+  {
+    "slug": "rounded-square",
+    "title": "Rounded square",
+    "component": "RoundedSquareLoader",
+    "file": "loaders/rounded-square.json"
+  },
+  {
+    "slug": "rounding-off",
+    "title": "Rounding off",
+    "component": "RoundingOffLoader",
+    "file": "loaders/rounding-off.json"
+  },
+  {
+    "slug": "scales",
+    "title": "Scales",
+    "component": "ScalesLoader",
+    "file": "loaders/scales.json"
+  },
+  {
+    "slug": "shifting-rows",
+    "title": "Shifting rows",
+    "component": "ShiftingRowsLoader",
+    "file": "loaders/shifting-rows.json"
+  },
+  {
+    "slug": "shutter",
+    "title": "Shutter",
+    "component": "ShutterLoader",
+    "file": "loaders/shutter.json"
+  },
+  {
+    "slug": "shuttle-bar",
+    "title": "Shuttle bar",
+    "component": "ShuttleBarLoader",
+    "file": "loaders/shuttle-bar.json"
+  },
+  {
+    "slug": "shuttle-rows",
+    "title": "Shuttle rows",
+    "component": "ShuttleRowsLoader",
+    "file": "loaders/shuttle-rows.json"
+  },
+  {
+    "slug": "signs-change",
+    "title": "Changing signs",
+    "component": "SignsChangeLoader",
+    "file": "loaders/signs-change.json"
+  },
+  {
+    "slug": "six",
+    "title": "Six",
+    "component": "SixLoader",
+    "file": "loaders/six.json"
+  },
+  {
+    "slug": "sliding-puzzle",
+    "title": "Sliding puzzle",
+    "component": "SlidingPuzzleLoader",
+    "file": "loaders/sliding-puzzle.json"
+  },
+  {
+    "slug": "sliding-rows",
+    "title": "Sliding rows",
+    "component": "SlidingRowsLoader",
+    "file": "loaders/sliding-rows.json"
+  },
+  {
+    "slug": "slipped-halves",
+    "title": "Slipped halves",
+    "component": "SlippedHalvesLoader",
+    "file": "loaders/slipped-halves.json"
+  },
+  {
+    "slug": "slosh",
+    "title": "Slosh",
+    "component": "SloshLoader",
+    "file": "loaders/slosh.json"
+  },
+  {
+    "slug": "slot",
+    "title": "Slot",
+    "component": "SlotLoader",
+    "file": "loaders/slot.json"
+  },
+  {
+    "slug": "slots-face",
+    "title": "Open frames",
+    "component": "SlotsFaceLoader",
+    "file": "loaders/slots-face.json"
+  },
+  {
+    "slug": "slow-heat",
+    "title": "Slow heat",
+    "component": "SlowHeatLoader",
+    "file": "loaders/slow-heat.json"
+  },
+  {
+    "slug": "slow-whirlpool",
+    "title": "Slow whirlpool",
+    "component": "SlowWhirlpoolLoader",
+    "file": "loaders/slow-whirlpool.json"
+  },
+  {
+    "slug": "small-and-large",
+    "title": "Small and large",
+    "component": "SmallAndLargeLoader",
+    "file": "loaders/small-and-large.json"
+  },
+  {
+    "slug": "snake",
+    "title": "Snake",
+    "component": "SnakeLoader",
+    "file": "loaders/snake.json"
+  },
+  {
+    "slug": "sparkle-ring",
+    "title": "Ring of sparkles",
+    "component": "SparkleRingLoader",
+    "file": "loaders/sparkle-ring.json"
+  },
+  {
+    "slug": "spiral",
+    "title": "Spiral",
+    "component": "SpiralLoader",
+    "file": "loaders/spiral.json"
+  },
+  {
+    "slug": "spokes-to-ring",
+    "title": "Spokes to ring",
+    "component": "SpokesToRingLoader",
+    "file": "loaders/spokes-to-ring.json"
+  },
+  {
+    "slug": "square-echo",
+    "title": "Square echo",
+    "component": "SquareEchoLoader",
+    "file": "loaders/square-echo.json"
+  },
+  {
+    "slug": "square-ripple",
+    "title": "Square ripple",
+    "component": "SquareRippleLoader",
+    "file": "loaders/square-ripple.json"
+  },
+  {
+    "slug": "squeeze-through",
+    "title": "Squeeze through",
+    "component": "SqueezeThroughLoader",
+    "file": "loaders/squeeze-through.json"
+  },
+  {
+    "slug": "stack",
+    "title": "Stack",
+    "component": "StackLoader",
+    "file": "loaders/stack.json"
+  },
+  {
+    "slug": "stack-up",
+    "title": "Stack up",
+    "component": "StackUpLoader",
+    "file": "loaders/stack-up.json"
+  },
+  {
+    "slug": "star-out",
+    "title": "Star out",
+    "component": "StarOutLoader",
+    "file": "loaders/star-out.json"
+  },
+  {
+    "slug": "string-of-beads",
+    "title": "String of beads",
+    "component": "StringOfBeadsLoader",
+    "file": "loaders/string-of-beads.json"
+  },
+  {
+    "slug": "sunflower",
+    "title": "Sunflower",
+    "component": "SunflowerLoader",
+    "file": "loaders/sunflower.json"
+  },
+  {
+    "slug": "swap-places",
+    "title": "Swap places",
+    "component": "SwapPlacesLoader",
+    "file": "loaders/swap-places.json"
+  },
+  {
+    "slug": "swelling-hands",
+    "title": "Swelling hands",
+    "component": "SwellingHandsLoader",
+    "file": "loaders/swelling-hands.json"
+  },
+  {
+    "slug": "swept-aside",
+    "title": "Swept aside",
+    "component": "SweptAsideLoader",
+    "file": "loaders/swept-aside.json"
+  },
+  {
+    "slug": "tall-wave",
+    "title": "Tall wave",
+    "component": "TallWaveLoader",
+    "file": "loaders/tall-wave.json"
+  },
+  {
+    "slug": "taper",
+    "title": "Taper",
+    "component": "TaperLoader",
+    "file": "loaders/taper.json"
+  },
+  {
+    "slug": "tapered-twins",
+    "title": "Tapered twins",
+    "component": "TaperedTwinsLoader",
+    "file": "loaders/tapered-twins.json"
+  },
+  {
+    "slug": "three-bars",
+    "title": "Three bars",
+    "component": "ThreeBarsLoader",
+    "file": "loaders/three-bars.json"
+  },
+  {
+    "slug": "three-cells",
+    "title": "Three cells",
+    "component": "ThreeCellsLoader",
+    "file": "loaders/three-cells.json"
+  },
+  {
+    "slug": "three-fades",
+    "title": "Three fades",
+    "component": "ThreeFadesLoader",
+    "file": "loaders/three-fades.json"
+  },
+  {
+    "slug": "three-from-one",
+    "title": "Three from one",
+    "component": "ThreeFromOneLoader",
+    "file": "loaders/three-from-one.json"
+  },
+  {
+    "slug": "three-hoops",
+    "title": "Three hoops",
+    "component": "ThreeHoopsLoader",
+    "file": "loaders/three-hoops.json"
+  },
+  {
+    "slug": "three-hops",
+    "title": "Three hops",
+    "component": "ThreeHopsLoader",
+    "file": "loaders/three-hops.json"
+  },
+  {
+    "slug": "three-in-turn",
+    "title": "Three in turn",
+    "component": "ThreeInTurnLoader",
+    "file": "loaders/three-in-turn.json"
+  },
+  {
+    "slug": "three-lanes",
+    "title": "Three lanes",
+    "component": "ThreeLanesLoader",
+    "file": "loaders/three-lanes.json"
+  },
+  {
+    "slug": "three-loops",
+    "title": "Three loops",
+    "component": "ThreeLoopsLoader",
+    "file": "loaders/three-loops.json"
+  },
+  {
+    "slug": "three-plait",
+    "title": "Three plait",
+    "component": "ThreePlaitLoader",
+    "file": "loaders/three-plait.json"
+  },
+  {
+    "slug": "three-rings-of-tiles",
+    "title": "Three rings of tiles",
+    "component": "ThreeRingsOfTilesLoader",
+    "file": "loaders/three-rings-of-tiles.json"
+  },
+  {
+    "slug": "through-the-middle",
+    "title": "Through the middle",
+    "component": "ThroughTheMiddleLoader",
+    "file": "loaders/through-the-middle.json"
+  },
+  {
+    "slug": "tiles-to-dots",
+    "title": "Tiles to dots",
+    "component": "TilesToDotsLoader",
+    "file": "loaders/tiles-to-dots.json"
+  },
+  {
+    "slug": "trade",
+    "title": "Trade",
+    "component": "TradeLoader",
+    "file": "loaders/trade.json"
+  },
+  {
+    "slug": "trade-squares",
+    "title": "Trade squares",
+    "component": "TradeSquaresLoader",
+    "file": "loaders/trade-squares.json"
+  },
+  {
+    "slug": "triangle",
+    "title": "Triangle",
+    "component": "TriangleLoader",
+    "file": "loaders/triangle.json"
+  },
+  {
+    "slug": "triangle-tunnel",
+    "title": "Triangle tunnel",
+    "component": "TriangleTunnelLoader",
+    "file": "loaders/triangle-tunnel.json"
+  },
+  {
+    "slug": "triangles",
+    "title": "Triangles",
+    "component": "TrianglesLoader",
+    "file": "loaders/triangles.json"
+  },
+  {
+    "slug": "triangles-turn-over",
+    "title": "Triangles turn over",
+    "component": "TrianglesTurnOverLoader",
+    "file": "loaders/triangles-turn-over.json"
+  },
+  {
+    "slug": "tube-waves",
+    "title": "Tube waves",
+    "component": "TubeWavesLoader",
+    "file": "loaders/tube-waves.json"
+  },
+  {
+    "slug": "turbine",
+    "title": "Turbine",
+    "component": "TurbineLoader",
+    "file": "loaders/turbine.json"
+  },
+  {
+    "slug": "turn-over",
+    "title": "Turn over",
+    "component": "TurnOverLoader",
+    "file": "loaders/turn-over.json"
+  },
+  {
+    "slug": "turning-cards",
+    "title": "Turning cards",
+    "component": "TurningCardsLoader",
+    "file": "loaders/turning-cards.json"
+  },
+  {
+    "slug": "twins",
+    "title": "Twins",
+    "component": "TwinsLoader",
+    "file": "loaders/twins.json"
+  },
+  {
+    "slug": "twist",
+    "title": "Twist",
+    "component": "TwistLoader",
+    "file": "loaders/twist.json"
+  },
+  {
+    "slug": "two-arms-in",
+    "title": "Two arms in",
+    "component": "TwoArmsInLoader",
+    "file": "loaders/two-arms-in.json"
+  },
+  {
+    "slug": "two-floors",
+    "title": "Two floors",
+    "component": "TwoFloorsLoader",
+    "file": "loaders/two-floors.json"
+  },
+  {
+    "slug": "two-frames",
+    "title": "Two frames",
+    "component": "TwoFramesLoader",
+    "file": "loaders/two-frames.json"
+  },
+  {
+    "slug": "two-hands",
+    "title": "Two hands",
+    "component": "TwoHandsLoader",
+    "file": "loaders/two-hands.json"
+  },
+  {
+    "slug": "two-hoops",
+    "title": "Two hoops",
+    "component": "TwoHoopsLoader",
+    "file": "loaders/two-hoops.json"
+  },
+  {
+    "slug": "two-lanes",
+    "title": "Two lanes",
+    "component": "TwoLanesLoader",
+    "file": "loaders/two-lanes.json"
+  },
+  {
+    "slug": "two-tides",
+    "title": "Two tides",
+    "component": "TwoTidesLoader",
+    "file": "loaders/two-tides.json"
+  },
+  {
+    "slug": "two-way-sweep",
+    "title": "Two way sweep",
+    "component": "TwoWaySweepLoader",
+    "file": "loaders/two-way-sweep.json"
+  },
+  {
+    "slug": "under-the-grid",
+    "title": "Under the grid",
+    "component": "UnderTheGridLoader",
+    "file": "loaders/under-the-grid.json"
+  },
+  {
+    "slug": "unlace",
+    "title": "Unlace",
+    "component": "UnlaceLoader",
+    "file": "loaders/unlace.json"
+  },
+  {
+    "slug": "wandering-drop",
+    "title": "Wandering drop",
+    "component": "WanderingDropLoader",
+    "file": "loaders/wandering-drop.json"
+  },
+  {
+    "slug": "warp",
+    "title": "Warp",
+    "component": "WarpLoader",
+    "file": "loaders/warp.json"
+  },
+  {
+    "slug": "wave-stitch",
+    "title": "Little waves",
+    "component": "WaveStitchLoader",
+    "file": "loaders/wave-stitch.json"
+  },
+  {
+    "slug": "weave",
+    "title": "Weave",
+    "component": "WeaveLoader",
+    "file": "loaders/weave.json"
+  },
+  {
+    "slug": "wet-pinwheel",
+    "title": "Wet pinwheel",
+    "component": "WetPinwheelLoader",
+    "file": "loaders/wet-pinwheel.json"
+  },
+  {
+    "slug": "whirl",
+    "title": "Whirl",
+    "component": "WhirlLoader",
+    "file": "loaders/whirl.json"
+  },
+  {
+    "slug": "wide",
+    "title": "Wide",
+    "component": "WideLoader",
+    "file": "loaders/wide.json"
+  },
+  {
+    "slug": "wind-in",
+    "title": "Wind in",
+    "component": "WindInLoader",
+    "file": "loaders/wind-in.json"
+  },
+  {
+    "slug": "wind-round",
+    "title": "Wind round",
+    "component": "WindRoundLoader",
+    "file": "loaders/wind-round.json"
+  }
+]

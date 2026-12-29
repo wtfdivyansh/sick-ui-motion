@@ -1,0 +1,26 @@
+{
+  "name": "sick-ui-motion",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "generate": "tsx scripts/generate.ts && tsx scripts/catalog.ts && tsx scripts/previews.ts",
+    "build": "npm run generate && tsc -p packages/icons && tsc -p packages/loaders",
+    "export": "tsx scripts/export.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx scripts/test.ts && tsx scripts/check-icon-themes.mts",
+    "check:publish": "tsx scripts/publish-check.ts",
+    "check": "npm run build && npm run typecheck && npm test && npm run check:publish -- icons loaders"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
+  }
+}
