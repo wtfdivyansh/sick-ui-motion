@@ -1,0 +1,1319 @@
+[
+  {
+    "id": "githublogo",
+    "label": "GitHub",
+    "group": "brands",
+    "source": "https://brand.github.com/foundations/logo",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "discordlogo",
+    "label": "Discord",
+    "group": "brands",
+    "source": "https://discord.com/branding",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "xlogo",
+    "label": "X",
+    "group": "brands",
+    "source": "https://about.x.com/en/who-we-are/brand-toolkit",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "linkedinlogo",
+    "label": "LinkedIn",
+    "group": "brands",
+    "source": "https://brand.linkedin.com/linkedin-logo",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "googlelogo",
+    "label": "Google",
+    "group": "brands",
+    "source": "https://about.google/brand-resource-center/guidance/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "youtubelogo",
+    "label": "YouTube",
+    "group": "brands",
+    "source": "https://developers.google.com/youtube/terms/branding-guidelines",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "facebooklogo",
+    "label": "Facebook",
+    "group": "brands",
+    "source": "https://about.meta.com/brand/resources/facebook/logo/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "slacklogo",
+    "label": "Slack",
+    "group": "brands",
+    "source": "https://slack.com/terms-of-service/slack-brand",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "dockerlogo",
+    "label": "Docker",
+    "group": "brands",
+    "source": "https://www.docker.com/legal/trademark-guidelines/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "instagramlogo",
+    "label": "Instagram",
+    "group": "brands",
+    "source": "https://www.meta.com/brand/resources/instagram/instagram-brand/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "telegramlogo",
+    "label": "Telegram",
+    "group": "brands",
+    "source": "https://telegram.org/tour/screenshots",
+    "status": "unverified",
+    "reason": "Illustration and button examples do not establish a license for animated logo packs. The public domain notice concerns screenshots."
+  },
+  {
+    "id": "applelogo",
+    "label": "Apple logo",
+    "group": "brands",
+    "source": "https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "microsoftlogo",
+    "label": "Microsoft",
+    "group": "brands",
+    "source": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "redditlogo",
+    "label": "Reddit",
+    "group": "brands",
+    "source": "https://redditinc.com/policies/trademark-use-policy",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "vercellogo",
+    "label": "Vercel",
+    "group": "brands",
+    "source": "https://vercel.com/geist/brands",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "androidlogo",
+    "label": "Android™ robot",
+    "group": "brands",
+    "source": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+    "status": "included",
+    "slug": "android",
+    "author": "Google",
+    "license": "CC-BY-3.0",
+    "credit": "The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. Android is a trademark of Google LLC. Keep this credit with the creative.",
+    "styles": [
+      "glossy",
+      "premium",
+      "extra",
+      "sticker",
+      "twotone",
+      "jelly",
+      "toy",
+      "sketch",
+      "scribble",
+      "pixel"
+    ]
+  },
+  {
+    "id": "chromelogo",
+    "label": "Chrome",
+    "group": "brands",
+    "source": "https://about.google/brand-resource-center/guidance/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "npmlogo",
+    "label": "npm",
+    "group": "brands",
+    "source": "https://docs.npmjs.com/policies/trademark/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "wechatlogo",
+    "label": "WeChat",
+    "group": "brands",
+    "source": "https://wechat.design/brand/main-brand",
+    "status": "unverified",
+    "reason": "Confirm the WeChat design rules and the right to distribute modified artwork."
+  },
+  {
+    "id": "gitlablogo",
+    "label": "GitLab",
+    "group": "brands",
+    "source": "https://handbook.gitlab.com/handbook/marketing/brand-experience/trademark-guidelines/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "cloudflarelogo",
+    "label": "Cloudflare",
+    "group": "brands",
+    "source": "https://www.cloudflare.com/trademark/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "metalogo",
+    "label": "Meta",
+    "group": "brands",
+    "source": "https://www.meta.com/brand/resources/meta/company-brand/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "nvidialogo",
+    "label": "NVIDIA",
+    "group": "brands",
+    "source": "https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "paypallogo",
+    "label": "PayPal",
+    "group": "brands",
+    "source": "https://www.paypal.com/en/legalhub/paypal/useragreement-full",
+    "status": "unverified",
+    "reason": "Verify a separate grant for the PayPal symbol outside checkout interfaces."
+  },
+  {
+    "id": "awslogo",
+    "label": "AWS",
+    "group": "brands",
+    "source": "https://aws.amazon.com/trademark-guidelines/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "whatsapplogo",
+    "label": "WhatsApp",
+    "group": "brands",
+    "source": "https://www.meta.com/brand/resources/whatsapp/whatsapp-brand/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "azurelogo",
+    "label": "Azure",
+    "group": "brands",
+    "source": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "figmalogo",
+    "label": "Figma",
+    "group": "brands",
+    "source": "https://www.figma.com/using-the-figma-brand/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "tiktoklogo",
+    "label": "TikTok",
+    "group": "brands",
+    "source": "https://developers.tiktok.com/docs/en/getting-started-design-guidelines",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "notionlogo",
+    "label": "Notion",
+    "group": "brands",
+    "source": "https://www.notion.com/terms",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "pinterestlogo",
+    "label": "Pinterest",
+    "group": "brands",
+    "source": "https://business.pinterest.com/en-us/brand-guidelines/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "stripelogo",
+    "label": "Stripe",
+    "group": "brands",
+    "source": "https://stripe.com/legal/marks",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "gmaillogo",
+    "label": "Gmail",
+    "group": "brands",
+    "source": "https://about.google/brand-resource-center/guidance/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "spotifylogo",
+    "label": "Spotify",
+    "group": "brands",
+    "source": "https://developer.spotify.com/business/documentation/design",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "twitchlogo",
+    "label": "Twitch",
+    "group": "brands",
+    "source": "https://www.twitch.tv/p/brand/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "dropboxlogo",
+    "label": "Dropbox",
+    "group": "brands",
+    "source": "https://www.dropbox.com/branding",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "atlassianlogo",
+    "label": "Atlassian",
+    "group": "brands",
+    "source": "https://www.atlassian.com/legal/trademark",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "supabaselogo",
+    "label": "Supabase",
+    "group": "brands",
+    "source": "https://supabase.com/brand",
+    "status": "unverified",
+    "reason": "A downloadable brand kit alone does not establish a license to redistribute adaptations."
+  },
+  {
+    "id": "hubspotlogo",
+    "label": "HubSpot",
+    "group": "brands",
+    "source": "https://legal.hubspot.com/tm-usage-guidelines",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "mediumlogo",
+    "label": "Medium",
+    "group": "brands",
+    "source": "https://help.medium.com/hc/en-us/articles/213690137-Trademark-Policy",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "amazonlogo",
+    "label": "Amazon",
+    "group": "brands",
+    "source": "https://affiliate-program.amazon.com/help/operating/amazonmarks/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "shopifylogo",
+    "label": "Shopify",
+    "group": "brands",
+    "source": "https://www.shopify.com/brand-assets",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "linearlogo",
+    "label": "Linear",
+    "group": "brands",
+    "source": "https://linear.app/brand",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "zoomlogo",
+    "label": "Zoom",
+    "group": "brands",
+    "source": "https://www.zoom.com/en/about/media-kit/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "mastercardlogo",
+    "label": "Mastercard",
+    "group": "brands",
+    "source": "https://www.mastercard.com/brandcenter/us/en/brand-requirements/mastercard.html",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "canvalogo",
+    "label": "Canva",
+    "group": "brands",
+    "source": "https://www.canva.com/policies/terms-of-use/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "visalogo",
+    "label": "Visa",
+    "group": "brands",
+    "source": "https://corporate.visa.com/en/about-visa/brand.html",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "salesforcelogo",
+    "label": "Salesforce",
+    "group": "brands",
+    "source": "https://www.salesforce.com/company/legal/intellectual-property/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "adobelogo",
+    "label": "Adobe",
+    "group": "brands",
+    "source": "https://www.adobe.com/legal/permissions/trademarks.html",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "netflixlogo",
+    "label": "Netflix",
+    "group": "brands",
+    "source": "https://brand.netflix.com/en/terms/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "openailogo",
+    "label": "OpenAI",
+    "group": "brands",
+    "source": "https://openai.com/brand/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "claudelogo",
+    "label": "Claude",
+    "group": "brands",
+    "source": "https://www.anthropic.com/legal",
+    "status": "unverified",
+    "reason": "Confirm Claude artwork rights separately from access to the service."
+  },
+  {
+    "id": "geminilogo",
+    "label": "Gemini",
+    "group": "brands",
+    "source": "https://about.google/brand-resource-center/guidance/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "deepseeklogo",
+    "label": "DeepSeek",
+    "group": "brands",
+    "source": "https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "groklogo",
+    "label": "Grok",
+    "group": "brands",
+    "source": "https://x.ai/legal/brand-guidelines",
+    "status": "unverified",
+    "reason": "The usage terms require the supplied logo and limit grants to others."
+  },
+  {
+    "id": "perplexitylogo",
+    "label": "Perplexity",
+    "group": "brands",
+    "source": "https://www.perplexity.ai/en-GB/hub/legal/terms-of-service",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "mistrallogo",
+    "label": "Mistral",
+    "group": "brands",
+    "source": "https://mistral.ai/brand/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "huggingfacelogo",
+    "label": "Hugging Face",
+    "group": "brands",
+    "source": "https://huggingface.co/brand",
+    "status": "unverified",
+    "reason": "Verify the right to redistribute a modified version of the Hugging Face mark."
+  },
+  {
+    "id": "midjourneylogo",
+    "label": "Midjourney",
+    "group": "brands",
+    "source": "https://docs.midjourney.com/hc/en-us/articles/32084281102349-Midjourney-Trademark-Policy",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "elevenlabslogo",
+    "label": "ElevenLabs",
+    "group": "brands",
+    "source": "https://elevenlabs.io/brand",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "jiralogo",
+    "label": "Jira",
+    "group": "apps",
+    "source": "https://www.atlassian.com/legal/trademark",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "trellologo",
+    "label": "Trello",
+    "group": "apps",
+    "source": "https://support.atlassian.com/trello/docs/trellos-trademark/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "asanalogo",
+    "label": "Asana",
+    "group": "apps",
+    "source": "https://asana.com/brand",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "airtablelogo",
+    "label": "Airtable",
+    "group": "apps",
+    "source": "https://www.airtable.com/company/trademark-guidelines",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "clickuplogo",
+    "label": "ClickUp",
+    "group": "apps",
+    "source": "https://clickup.com/brand/trademark-guidelines",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "mirologo",
+    "label": "Miro",
+    "group": "apps",
+    "source": "https://miro.com/legal/terms-of-service/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "framerlogo",
+    "label": "Framer",
+    "group": "apps",
+    "source": "https://www.framer.com/legal/trademark-guidelines",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "webflowlogo",
+    "label": "Webflow",
+    "group": "apps",
+    "source": "https://webflow.com/legal/trademark-usage-policy",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "drivelogo",
+    "label": "Google Drive",
+    "group": "apps",
+    "source": "https://developers.google.com/workspace/drive/api/guides/branding",
+    "status": "unverified",
+    "reason": "The API branding guidance addresses integration uses. Confirm distribution as a standalone asset."
+  },
+  {
+    "id": "gcalendarlogo",
+    "label": "Google Calendar",
+    "group": "apps",
+    "source": "https://about.google/brand-resource-center/guidance/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "gmeetlogo",
+    "label": "Google Meet",
+    "group": "apps",
+    "source": "https://about.google/brand-resource-center/guidance/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "teamslogo",
+    "label": "Microsoft Teams",
+    "group": "apps",
+    "source": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "loomlogo",
+    "label": "Loom",
+    "group": "apps",
+    "source": "https://www.atlassian.com/legal/trademark",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "intercomlogo",
+    "label": "Intercom",
+    "group": "apps",
+    "source": "https://www.intercom.com/legal/trademark-usage",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "mailchimplogo",
+    "label": "Mailchimp",
+    "group": "apps",
+    "source": "https://mailchimp.com/about/brand-assets/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "vscodelogo",
+    "label": "VS Code",
+    "group": "apps",
+    "source": "https://code.visualstudio.com/brand",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "cursorlogo",
+    "label": "Cursor editor",
+    "group": "apps",
+    "source": "https://cursor.com/en-US/brand",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "postmanlogo",
+    "label": "Postman",
+    "group": "apps",
+    "source": "https://www.postman.com/legal/logo-usage/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "raycastlogo",
+    "label": "Raycast",
+    "group": "apps",
+    "source": "https://www.raycast.com/press",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "obsidianlogo",
+    "label": "Obsidian",
+    "group": "apps",
+    "source": "https://obsidian.md/brand",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "sentrylogo",
+    "label": "Sentry",
+    "group": "apps",
+    "source": "https://sentry.io/branding/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "datadoglogo",
+    "label": "Datadog",
+    "group": "apps",
+    "source": "https://www.datadoghq.com/about/resources/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "firebaselogo",
+    "label": "Firebase",
+    "group": "apps",
+    "source": "https://firebase.google.com/brand-guidelines",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "mongodblogo",
+    "label": "MongoDB",
+    "group": "apps",
+    "source": "https://www.mongodb.com/company/newsroom/brand-resources",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "postgreslogo",
+    "label": "PostgreSQL",
+    "group": "apps",
+    "source": "https://www.postgresql.org/about/policies/trademarks/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "redislogo",
+    "label": "Redis",
+    "group": "apps",
+    "source": "https://redis.io/legal/trademark-policy/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "kuberneteslogo",
+    "label": "Kubernetes",
+    "group": "apps",
+    "source": "https://www.cncf.io/brand-guidelines/",
+    "status": "unverified",
+    "reason": "Check both CNCF brand guidance and Linux Foundation trademark terms for derivative icon packs."
+  },
+  {
+    "id": "n8nlogo",
+    "label": "n8n",
+    "group": "apps",
+    "source": "https://n8n.io/press/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "netlifylogo",
+    "label": "Netlify",
+    "group": "apps",
+    "source": "https://www.netlify.com/about/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "wordpresslogo",
+    "label": "WordPress",
+    "group": "apps",
+    "source": "https://wordpressfoundation.org/trademark-policy/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "bitcoinlogo",
+    "label": "Bitcoin",
+    "group": "chains",
+    "source": "https://bitcointalk.org/index.php?topic=1631.0",
+    "status": "unverified",
+    "reason": "The design thread leaves uncertainty about rights in the underlying symbol. Verify the asset chain."
+  },
+  {
+    "id": "ethereumlogo",
+    "label": "Ethereum",
+    "group": "chains",
+    "source": "https://ethereum.org/terms-of-use/",
+    "status": "unverified",
+    "reason": "The site content license has a separate trademark permission requirement."
+  },
+  {
+    "id": "solanalogo",
+    "label": "Solana",
+    "group": "chains",
+    "source": "https://solana.com/branding",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "tetherlogo",
+    "label": "Tether",
+    "group": "chains",
+    "source": "https://tether.to/en/media/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "bnblogo",
+    "label": "BNB Chain",
+    "group": "chains",
+    "source": "https://www.bnbchain.org/en/brand-guidelines",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "xrplogo",
+    "label": "XRP",
+    "group": "chains",
+    "source": "https://github.com/xrpsymbol/xrpsymbol.github.io",
+    "status": "unverified",
+    "reason": "The community design repository alone does not establish a redistribution grant for this rendering."
+  },
+  {
+    "id": "usdclogo",
+    "label": "USD Coin",
+    "group": "chains",
+    "source": "https://www.circle.com/brand",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "cardanologo",
+    "label": "Cardano",
+    "group": "chains",
+    "source": "https://cardanofoundation.org/policy/trademark-policy",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "dogecoinlogo",
+    "label": "Dogecoin",
+    "group": "chains",
+    "source": "https://dogecoin.com/trademarks/",
+    "status": "unverified",
+    "reason": "Fan art guidance does not resolve redistribution as a reusable logo library."
+  },
+  {
+    "id": "tronlogo",
+    "label": "TRON",
+    "group": "chains",
+    "source": "https://www.tron.network/static/doc/Brand-guidelines.pdf",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "avalanchelogo",
+    "label": "Avalanche",
+    "group": "chains",
+    "source": "https://support.avax.network/en/articles/18596086-avalanche-logos",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "polkadotlogo",
+    "label": "Polkadot",
+    "group": "chains",
+    "source": "https://polkadot.com/brand/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "chainlinklogo",
+    "label": "Chainlink",
+    "group": "chains",
+    "source": "https://chain.link/brand-assets",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "polygonlogo",
+    "label": "Polygon",
+    "group": "chains",
+    "source": "https://polygon.technology/brand-guidelines",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "litecoinlogo",
+    "label": "Litecoin",
+    "group": "chains",
+    "source": "https://download.litecoin.org/branding/v2/",
+    "status": "unverified",
+    "reason": "Downloadable files found. Verify adaptation terms for the specific artwork."
+  },
+  {
+    "id": "tonlogo",
+    "label": "TON",
+    "group": "chains",
+    "source": "https://www.ton.org/media",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "suilogo",
+    "label": "Sui",
+    "group": "chains",
+    "source": "https://www.sui.io/blog/trademark-usage-reporting",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "nearlogo",
+    "label": "NEAR",
+    "group": "chains",
+    "source": "https://www.near.org/terms-of-use",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "arbitrumlogo",
+    "label": "Arbitrum",
+    "group": "chains",
+    "source": "https://arbitrum.io/brand-kit",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "optimismlogo",
+    "label": "Optimism",
+    "group": "chains",
+    "source": "https://optimism.io/brand",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "baselogo",
+    "label": "Base",
+    "group": "chains",
+    "source": "https://bds.base.org/docs/brand/logos",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "uniswaplogo",
+    "label": "Uniswap",
+    "group": "chains",
+    "source": "https://support.uniswap.org/hc/en-us/articles/30934762216973-Uniswap-Labs-Trademark-Guidelines",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "aavelogo",
+    "label": "Aave",
+    "group": "chains",
+    "source": "https://aave.com/brand",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "hyperliquidlogo",
+    "label": "Hyperliquid",
+    "group": "chains",
+    "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/brand-kit",
+    "status": "unverified",
+    "reason": "The owner identifies both static and moving marks. Confirm rights for these animations."
+  },
+  {
+    "id": "metamasklogo",
+    "label": "MetaMask",
+    "group": "chains",
+    "source": "https://github.com/MetaMask/brand-resources",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "phantomlogo",
+    "label": "Phantom",
+    "group": "chains",
+    "source": "https://phantom.com/terms",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "walletconnectlogo",
+    "label": "WalletConnect",
+    "group": "chains",
+    "source": "https://walletconnect.com/brand",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "coinbaselogo",
+    "label": "Coinbase",
+    "group": "chains",
+    "source": "https://www.coinbase.com/press",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "opensealogo",
+    "label": "OpenSea",
+    "group": "chains",
+    "source": "https://docs.opensea.io/docs/logos",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "ledgerlogo",
+    "label": "Ledger",
+    "group": "chains",
+    "source": "https://brand.ledger.com/brand-design/logo",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "reactlogo",
+    "label": "React",
+    "group": "stack",
+    "source": "https://opensource.fb.com/legal/trademark/",
+    "status": "unverified",
+    "reason": "Verify permission for a modified mark separately from the React code license."
+  },
+  {
+    "id": "typescriptlogo",
+    "label": "TypeScript",
+    "group": "stack",
+    "source": "https://www.typescriptlang.org/branding/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "javascriptlogo",
+    "label": "JavaScript",
+    "group": "stack",
+    "source": "https://github.com/voodootikigod/logo.js",
+    "status": "included",
+    "slug": "javascript",
+    "author": "Christopher Williams",
+    "license": "MIT",
+    "credit": "The JS community logo. Use for identification without implying endorsement.",
+    "styles": [
+      "glossy",
+      "premium",
+      "extra",
+      "sticker",
+      "twotone",
+      "jelly",
+      "toy",
+      "sketch",
+      "scribble",
+      "pixel"
+    ]
+  },
+  {
+    "id": "motionlogo",
+    "label": "Framer Motion",
+    "group": "stack",
+    "source": "https://motion.dev/",
+    "status": "unverified",
+    "reason": "Verify the Motion artwork license independently of the animation library."
+  },
+  {
+    "id": "nextlogo",
+    "label": "Next.js",
+    "group": "stack",
+    "source": "https://vercel.com/geist/brands",
+    "status": "unverified",
+    "reason": "Confirm terms for the Next.js mark specifically."
+  },
+  {
+    "id": "tailwindlogo",
+    "label": "Tailwind CSS",
+    "group": "stack",
+    "source": "https://tailwindcss.com/brand",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "vuelogo",
+    "label": "Vue.js",
+    "group": "stack",
+    "source": "https://github.com/vuejs/art",
+    "status": "unverified",
+    "reason": "The artwork has noncommercial and share-alike terms plus conditions on logo use."
+  },
+  {
+    "id": "sveltelogo",
+    "label": "Svelte",
+    "group": "stack",
+    "source": "https://github.com/sveltejs/branding",
+    "status": "unverified",
+    "reason": "The branding repository supplies artwork. Confirm modification and redistribution rights."
+  },
+  {
+    "id": "angularlogo",
+    "label": "Angular",
+    "group": "stack",
+    "source": "https://v18.angular.dev/press-kit/",
+    "status": "included",
+    "slug": "angular",
+    "author": "Angular team at Google",
+    "license": "CC-BY-4.0",
+    "credit": "Community adaptations of the modern shield. See https://angular.dev/press-kit for brand guidance.",
+    "styles": [
+      "glossy",
+      "premium",
+      "extra",
+      "sticker",
+      "twotone",
+      "jelly",
+      "toy",
+      "sketch",
+      "scribble",
+      "pixel"
+    ]
+  },
+  {
+    "id": "astrologo",
+    "label": "Astro",
+    "group": "stack",
+    "source": "https://astro.build/press/",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "htmllogo",
+    "label": "HTML5",
+    "group": "stack",
+    "source": "https://www.w3.org/html/logo/faq.html",
+    "status": "included",
+    "slug": "html5",
+    "author": "W3C",
+    "license": "CC-BY-3.0",
+    "credit": "HTML5 Logo by W3C. Original artwork at https://www.w3.org/html/logo/",
+    "styles": [
+      "glossy",
+      "premium",
+      "extra",
+      "sticker",
+      "twotone",
+      "jelly",
+      "toy",
+      "sketch",
+      "scribble",
+      "pixel"
+    ]
+  },
+  {
+    "id": "csslogo",
+    "label": "CSS",
+    "group": "stack",
+    "source": "https://github.com/CSS-Next/logo.css",
+    "status": "included",
+    "slug": "css",
+    "author": "CSS-Next Community Group and Javi Aguilar",
+    "license": "CC0-1.0",
+    "credit": "Original purple mark. Maintain clear space and legibility. The only motion is uniform scaling.",
+    "styles": [
+      "original"
+    ]
+  },
+  {
+    "id": "nodelogo",
+    "label": "Node.js",
+    "group": "stack",
+    "source": "https://nodejs.org/en/about/branding/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "bunlogo",
+    "label": "Bun",
+    "group": "stack",
+    "source": "https://bun.com/press-kit",
+    "status": "restricted",
+    "reason": "Retain the supplied design. Check with the owner before applying motion or style effects."
+  },
+  {
+    "id": "vitelogo",
+    "label": "Vite",
+    "group": "stack",
+    "source": "https://github.com/voidzero-dev/community-design-resources/blob/main/LICENSE",
+    "status": "unverified",
+    "reason": "The design resources have noncommercial and share-alike terms."
+  },
+  {
+    "id": "gitlogo",
+    "label": "Git",
+    "group": "stack",
+    "source": "https://git-scm.com/community/logos",
+    "status": "included",
+    "slug": "git",
+    "author": "Jason Long",
+    "license": "CC-BY-3.0",
+    "credit": "Git and the Git logo are trademarks of Software Freedom Conservancy, Inc. Use only to identify Git. See https://git-scm.com/about/trademark",
+    "styles": [
+      "glossy",
+      "premium",
+      "extra",
+      "sticker",
+      "twotone",
+      "jelly",
+      "toy",
+      "sketch",
+      "scribble",
+      "pixel"
+    ]
+  },
+  {
+    "id": "pythonlogo",
+    "label": "Python",
+    "group": "stack",
+    "source": "https://www.python.org/psf/trademarks/",
+    "status": "unverified",
+    "reason": "The policy requires approval for commercial derived logos and restricts changes to shape."
+  },
+  {
+    "id": "rustlogo",
+    "label": "Rust",
+    "group": "stack",
+    "source": "https://rustfoundation.org/policy/rust-trademark-policy/",
+    "status": "unverified",
+    "reason": "The artwork license permits adaptations. Confirm trademark treatment of a downloadable commercial-use collection."
+  },
+  {
+    "id": "gologo",
+    "label": "Go",
+    "group": "stack",
+    "source": "https://go.dev/brand",
+    "status": "unverified",
+    "reason": "The Go logo is subject to separate trademark terms. The gopher license covers a different design."
+  },
+  {
+    "id": "swiftlogo",
+    "label": "Swift",
+    "group": "stack",
+    "source": "https://www.apple.com/legal/intellectual-property/trademark/appletmlist.html",
+    "status": "unverified",
+    "reason": "Confirm permission for the Swift bird separately from the programming language code."
+  },
+  {
+    "id": "kotlinlogo",
+    "label": "Kotlin",
+    "group": "stack",
+    "source": "https://kotlinlang.org/foundation/guidelines.html",
+    "status": "unverified",
+    "reason": "Clarify use of the official logo rather than a community variant."
+  },
+  {
+    "id": "flutterlogo",
+    "label": "Flutter",
+    "group": "stack",
+    "source": "https://flutter.dev/brand",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "graphqllogo",
+    "label": "GraphQL",
+    "group": "stack",
+    "source": "https://graphql.org/brand/",
+    "status": "unverified",
+    "reason": "The foundation applies separate trademark and commercial-use rules."
+  },
+  {
+    "id": "threelogo",
+    "label": "Three.js",
+    "group": "stack",
+    "source": "https://discourse.threejs.org/t/the-use-of-three-js-logo-commercially/63123",
+    "status": "unverified",
+    "reason": "Community discussion is insufficient evidence of permission from the designer."
+  },
+  {
+    "id": "shadcnlogo",
+    "label": "shadcn/ui",
+    "group": "stack",
+    "source": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+    "status": "unverified",
+    "reason": "The source code license alone does not establish rights to adapt the mark."
+  },
+  {
+    "id": "storybooklogo",
+    "label": "Storybook",
+    "group": "stack",
+    "source": "https://github.com/storybookjs/brand",
+    "status": "included",
+    "slug": "storybook",
+    "author": "Storybooks",
+    "license": "MIT",
+    "credit": "Based on the Storybook brand repository.",
+    "styles": [
+      "glossy",
+      "premium",
+      "extra",
+      "sticker",
+      "twotone",
+      "jelly",
+      "toy",
+      "sketch",
+      "scribble",
+      "pixel"
+    ]
+  },
+  {
+    "id": "eslintlogo",
+    "label": "ESLint",
+    "group": "stack",
+    "source": "https://eslint.org/branding/",
+    "status": "unverified",
+    "reason": "No clear permission verified for both modification and redistribution in an icon library."
+  },
+  {
+    "id": "prettierlogo",
+    "label": "Prettier",
+    "group": "stack",
+    "source": "https://github.com/prettier/prettier-logo/blob/master/LICENSE",
+    "status": "included",
+    "slug": "prettier",
+    "author": "James Long",
+    "license": "MIT",
+    "credit": "Based on the Prettier logo repository.",
+    "styles": [
+      "glossy",
+      "premium",
+      "extra",
+      "sticker",
+      "twotone",
+      "jelly",
+      "toy",
+      "sketch",
+      "scribble",
+      "pixel"
+    ]
+  },
+  {
+    "id": "electronlogo",
+    "label": "Electron",
+    "group": "stack",
+    "source": "https://www.electronjs.org/",
+    "status": "unverified",
+    "reason": "Confirm rights under the OpenJS trademark policy separately from the Electron software license."
+  },
+  {
+    "id": "reduxlogo",
+    "label": "Redux",
+    "group": "stack",
+    "source": "https://github.com/reduxjs/redux/blob/master/logo/README.md",
+    "status": "included",
+    "slug": "redux",
+    "author": "Matthew Johnston",
+    "license": "CC0-1.0",
+    "credit": "The official mark rotates as one unit. Use the original logo to identify Redux.",
+    "styles": [
+      "original"
+    ]
+  }
+]

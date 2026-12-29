@@ -2,11 +2,16 @@ import { strict as assert } from "node:assert";
 import { readFileSync, readdirSync } from "node:fs";
 import { galleryIcons } from "../packages/icons/src/gallery";
 import { loaders } from "../packages/loaders/src/gallery";
+import { brands } from "./brands";
 import { license } from "./artwork";
 
 const requested = process.argv.slice(2);
 const catalogs = { icons: galleryIcons, loaders };
 const found = new Set<string>();
+if (!requested.length || requested.includes("--all") || requested.includes("brands")) {
+  await brands();
+  found.add("brands");
+}
 for (const kind of ["icons", "loaders"] as const) {
   const slugs = Object.keys(catalogs[kind]).sort();
   assert.deepEqual(readdirSync("registry/" + kind).sort(), slugs.map(slug => slug + ".json").sort());

@@ -6,14 +6,15 @@
   "engines": { "node": ">=22" },
   "workspaces": ["packages/*"],
   "scripts": {
-    "generate": "tsx scripts/generate.ts && tsx scripts/catalog.ts && tsx scripts/previews.ts",
+    "generate": "tsx scripts/generate.ts && tsx scripts/catalog.ts && tsx scripts/previews.ts && npm run generate:brands",
+    "generate:brands": "tsx scripts/brands.ts --write",
     "build": "npm run generate && npm run package",
     "package": "tsx scripts/package-icons.ts && tsx scripts/package-loaders.ts",
     "export": "tsx scripts/export.ts",
     "typecheck": "tsc --noEmit",
     "test": "tsx scripts/test.ts && tsx scripts/check-icon-themes.mts",
     "check:publish": "tsx scripts/publish-check.ts",
-    "check": "npm run build && npm run typecheck && npm test && npm run check:publish -- icons loaders"
+    "check": "npm run build && npm run typecheck && npm test && npm run check:publish -- icons loaders brands"
   },
   "devDependencies": {
     "@types/node": "20.19.43",

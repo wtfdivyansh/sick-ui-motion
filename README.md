@@ -17,6 +17,8 @@
 
 [Browse all icons](packages/icons/CATALOG.md) · [Browse all loaders](packages/loaders/CATALOG.md) · [React example](examples/save-button.tsx) · [Sick UI](https://sickui.com)
 
+[Brand artwork](brands/README.md) is available separately in this repository. Each mark has its own credits and usage terms.
+
 ![Ten animated loaders including rings, ripples, comets and a pulse](assets/loaders.gif)
 
 ## Install one component
@@ -132,4 +134,4 @@ Run `npm ci` and `npm run check` to generate the registry, build both packages a
 
 ## License
 
-[MIT](LICENSE). Keep the copyright and permission notice with copies or substantial portions. This license applies to the artwork and source in this repository. [Third-party notices](THIRD_PARTY_NOTICES.md).
+[MIT](LICENSE). Keep the copyright and permission notice with copies or substantial portions. This license covers original Sick UI work. For third-party marks, see the [artwork licenses](brands/AVAILABLE.md). [Third-party notices](THIRD_PARTY_NOTICES.md).

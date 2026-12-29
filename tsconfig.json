@@ -8,5 +8,5 @@
     "skipLibCheck": true,
     "esModuleInterop": true
   },
-  "include": ["packages/*/src", "scripts", "examples"]
+  "include": ["packages/*/src", "scripts", "examples", "brands/art"]
 }
