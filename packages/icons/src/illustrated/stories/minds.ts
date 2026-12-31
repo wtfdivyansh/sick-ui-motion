@@ -1,4 +1,4 @@
-import { box, burst, dot, group, line, pearl } from "../parts";
+import { burst, dot, line, pearl } from "../parts";
 import { dent, eased, jelly, knock, ramp, spring, type Score } from "../score";
 import { during, type Spot } from "./media";
 import { tiny, zest } from "./post";
@@ -174,25 +174,6 @@ export const minds: Record<string, Score> = {
         "0": { pivot: [50, 50], at: (ms) => ({ turn: z * swing(ms) }) },
         "1": { pivot: [46, 18], at: (ms) => ({ turn: z * grip(ms), y: 1.5 * z * knock(ms, hit, 3.2, 0.27) }) },
         a: { pivot: [9, 24], at: (ms) => ({ x: -4, y: 6, wide: tiny(1.4 * dent(ms, hit - 20, hit + 240)), turn: 45 * ramp(ms, hit, hit + 240), seen: during(ms, hit - 20, hit + 240) }) },
-      };
-    },
-  },
-  // The cover opens, something bright gets out, and it shuts
-  knowledge: {
-    ms: 1500,
-    cast: (p) => [behind(0, group("translate(0)", box(p.paper, 13, 9, 40, 46, 4), line("M27 19H46M27 27H46M27 35H40", p.paper.line, 3))), burst(35, 30, 9, p.gold)],
-    tracks: (how) => {
-      const z = zest[how], shut = 950;
-      const open = (ms: number) => ramp(ms, 0, 270, eased.over) - ramp(ms, 780, shut, eased.in);
-      const thud = (ms: number) => knock(ms, shut, 3.2, 0.27);
-      const cover = { pivot: [10, 57] as Spot, at: (ms: number) => ({ wide: 1 - 0.66 * open(ms) + 0.06 * z * thud(ms), tall: 1 - 0.06 * z * thud(ms), skew: -15 * open(ms) }) };
-      return {
-        "0": cover,
-        "1": cover,
-        "2": cover,
-        "3": { pivot: [10, 57], at: (ms) => ({ ...cover.at(ms), y: 3 * z * thud(ms) }) },
-        a: { pivot: [10, 57], at: (ms) => ({ wide: 1, seen: during(ms, 5, shut + 10) }) },
-        b: { pivot: [35, 30], at: (ms) => { const t = ramp(ms, 170, 760, eased.out); return { x: 7 * t + 2.5 * Math.sin(t * 7), y: -27 * t + 6, turn: 180 * t, wide: tiny(Math.min(1, t * 3) * (1 - ramp(ms, 640, 760, eased.in))), seen: during(ms, 170, 760) }; } },
       };
     },
   },

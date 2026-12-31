@@ -1,7 +1,7 @@
 import { inTone } from "../illustrated/drawing";
 import { box, dot, form, group, line, path, pearl, rect, tube } from "../illustrated/parts";
 import { told } from "../illustrated/told";
-import { box as slab, d, disc, pane, s, x } from "../pixel/art/kit";
+import { box as slab, d, disc, pane, s } from "../pixel/art/kit";
 import type { FreshSet } from "./kind";
 
 export const aiThree: FreshSet = {
@@ -18,13 +18,6 @@ export const aiThree: FreshSet = {
     score: told(1500, { "3": "@32,28 0 | 120 y-6 s0 in | 760 y-10 s0 | 900 y1 s1 in | 1060 bounce", "1": "@32,57 0 | 120 y12 s0 in | 600 y14 s0 | 760 y-1 s1 out | 920 bounce", "2": "@32,28 0 | 160 z.9 | 860 z.9 | 1060 bounce", "4 5": "@32,29 0 | 400 | 440 h.1 | 500 | 1060 | 1100 h.1 | 1160", "a": "@32,20 140 y-4 s0 | 220 s1 | 380 y0 | 470 s1 | 540 y-7 s0", "b": "@32,20 460 y-8 s0 | 540 s1 | 620 y0 | 700 s1 | 770 y-7 s0" }, (p) => [path("M19 26C18 12 27 10 32 10C37 10 46 12 45 26C39 18 25 18 19 26Z", p.green.base, p.green.line, 2.4), path("M19 25L23 12L28 16L32 9L36 16L41 12L45 25C39 19 25 19 19 25Z", p.sky.base, p.sky.line, 2.4)]),
     art: { frame: slab("amethyst", 0, 0, 16, 16), body: s("sapphire", 3, 11, "..######../.########./##########/##########"), face: disc("gold", 5, 4, 7), hair: s("pink", 4, 2, "..#####../.#######./#########/##.....##/#.......#"), eyes: d("clay", 6, 8, "1..1".replace("1..1", "1...1")) },
     act: { fx: "twinkle 14 12,3 gold 4", tracks: { hair: "0|2 leaf !|4 leaf|7 sapphire !|9 sapphire|12 !|14|20", body: "0|4 ruby !|6 ruby|9 leaf !|11 leaf|14 !|16|20", eyes: "0|16 s0|17|20" } },
-  },
-  lipsync: {
-    label: "Lip sync",
-    draw: (p) => [path("M10 28Q32 22 54 28Q50 50 32 50Q14 50 10 28Z", p.slate.line), path("M18 30H46V36Q32 39 18 36Z", p.paper.light), path("M20 45Q32 36 44 45Q38 50 32 50Q26 50 20 45Z", p.rose.base), form(p.red, "M4 29Q14 13 24 12Q29 12 32 16Q35 12 40 12Q50 13 60 29Q46 25 32 27Q18 25 4 29Z", "M16 20Q20 16 25 16.5"), form(p.red, "M4 29Q12 60 32 60Q52 60 60 29Q50 47 32 47Q14 47 4 29Z", "M22 53Q30 55.6 38 54")],
-    score: told(1500, { "4": "@32,29 0 | 120 y-11 h.62 | 260 y-1 | 380 y-9 h.7 | 500 y1 h1.05 | 640 y-12 h.58 | 800 y-4 h.85 | 920 y-11 h.62 | 1080 y1 h1.04 | 1260 bounce", "3": "@32,29 0 | 120 y3 | 260 y0 h1.06 | 380 y2 | 500 y-1 h1.05 | 640 y3 | 800 y1 | 920 y3 | 1080 y0 h1.05 | 1260", "0 1 2": "@32,28 0 | 120 h.5 | 260 h.95 | 380 h.55 | 500 h1.04 | 640 h.46 | 800 h.8 | 920 h.5 | 1080 h1.03 | 1260" }),
-    art: { dark: pane("coal", 3, 6, 10, 6, 1), teeth: pane("paper", 4, 6, 8, 2, 5), up: s("ruby", 1, 3, "...###..###.../.############./##############/###........###"), low: s("ruby", 1, 9, "##..........##/###........###/.############./..##########../....######....") },
-    act: { fx: "", tracks: { low: "0|2 y-3|4|6 y-2|8|10 y-3|12 y-1|14 y-3|16|20", dark: "@t 0|2 b.5 cut|4 b1 cut|6 b.7 cut|8 b1 cut|10 b.5 cut|12 b.8 cut|14 b.5 cut|16 b1 cut|20", up: "0|2 y1|4|10 y1|12|14 y1|16|20", teeth: "0|2 y1|4|10 y1|12|14 y1|16|20" } },
   },
   styletransfer: {
     label: "Style transfer",

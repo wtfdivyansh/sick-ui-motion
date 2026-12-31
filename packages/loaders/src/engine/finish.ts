@@ -1,5 +1,5 @@
 import { clamp, floor, hypot, max, min, mix, round, smooth, sqrt, wide } from "./maths";
-import { type Draw, type Finish, type G, blank, blend, css, layer, units, unlit, shine } from "./paint";
+import { type Draw, type Finish, type G, keepSurface, blank, blend, css, layer, units, unlit, shine } from "./paint";
 import { type Outline, dot } from "./shapes";
 
 const ORDER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
@@ -25,7 +25,7 @@ function mask(side: number, n: number, form: "dot" | "pixel" | "tile" | "round")
         }
       }
     g.fill();
-    masks.set(key, (c = g.canvas));
+    keepSurface(masks, key, (c = g.canvas), side);
   }
   return c;
 }

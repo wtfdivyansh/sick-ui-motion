@@ -1,6 +1,6 @@
 import { type Comet } from "./comet";
 import { TAU, abs, ceil, clamp, exp, hypot, max, min, mix, smooth, sqrt, wide } from "./maths";
-import { type Draw, type G, blank, blend, css, shine } from "./paint";
+import { type Draw, type G, keepSurface, blank, blend, css, shine } from "./paint";
 
 /** Distances and colours are worked out on a coarse grid. Pixels are then filled in between, and only those near an edge cost anything. */
 const FIELD = 26,
@@ -12,7 +12,7 @@ const plate = (side: number) => {
   let it = plates.get(side);
   if (!it) {
     const g = blank(side);
-    plates.set(side, (it = { g, data: g.createImageData(side, side), sum: new Float32Array(side * side) }));
+    keepSurface(plates, side, (it = { g, data: g.createImageData(side, side), sum: new Float32Array(side * side) }), side);
   }
   return it;
 };

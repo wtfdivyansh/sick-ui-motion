@@ -252,17 +252,13 @@ export const bandedBall = (finish: Finish, glow = 0) =>
         const flat = x * x + y * y;
         if (flat > 1) return 0;
         const z = sqrt(1 - flat),
-          X = 0.95534 * x + 0.29552 * y,
-          T = -0.29552 * x + 0.95534 * y,
-          Y = 0.93937 * T - 0.3429 * z,
-          Z = 0.3429 * T + 0.93937 * z;
-        const high = ((Math.asin(clamp(Y, -1, 1)) / TAU) * 2 + 0.5) * 5;
+          high = ((Math.asin(clamp(y, -1, 1)) / TAU) * 2 + 0.5) * 5;
         if (abs(high - round(high)) < 0.13 && high > 0.5 && high < 4.5) return 0;
         const b = min(4, floor(high)),
           p = k - b * 0.04,
           by = floor(p) + 0.2 * part(p) + 0.8 * rush3(part(p));
         return (
-          (part((atan2(X, Z) / TAU) * 3 + (b % 2 ? -2 : 2) * by + b * 0.5) < 0.45 ? 1 : 0.22) *
+          (part((atan2(x, z) / TAU) * 3 + (b % 2 ? -2 : 2) * by + b * 0.5) < 0.45 ? 1 : 0.22) *
           min(1, 0.3 + 0.85 * max(0, z * 0.555 - x * 0.48 - y * 0.68))
         );
       },

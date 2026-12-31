@@ -267,17 +267,6 @@ export const brands: Record<string, Sprite> = {
     const swim = (t: number): Key => warp(p.whale, (x, y) => [x, y + Math.round(2.4 * Math.max(0, (x - 6) / 9) ** 1.4 * Math.sin(t - x / 6) + 0.6 * Math.sin(t))]);
     return tl(65, { whale: [swim(1), swim(2.2), swim(3.4), swim(4.6), swim(5.8), swim(7), swim(8.2), swim(9.4), 0, 0, 0] });
   }),
-  groklogo: sprite({ tile: box("coal", 0, 0, 16, 16, 2), a: d("paper", 6, 2, "........5/.......5./......55./.....55../....5.5../...5..5../..5...5../.....55../...555.../.555...."), b: d("paper", 3, 4, "...5555/..55.../.55..../.5...../.5...../.5...../.55..../..5..../.5...../5......") }, (p) => {
-    const order = (k: "a" | "b", x: number, y: number) => { const a = (Math.atan2(y - 7.5, x - 7.5) * 180) / Math.PI; return k === "b" ? (Math.hypot(x - 7.5, y - 7.5) > 6.6 ? 0 : (a - 130 + 360) % 360) : Math.hypot(x - 7.5, y - 7.5) > 6.6 && x > y ? 200 : (140 - a + 360) % 360; };
-    const part = (k: "a" | "b", from: number, to: number): Key => warp(p[k], (x, y) => { const n = order(k, x, y); return n >= from && n <= to ? [x, y] : [-9, -9]; });
-    return tl(55, { b: [part("b", 60, 400), part("b", 130, 400), null, null, part("b", 0, 20), part("b", 0, 80), part("b", 0, 140), 0, 0, 0, 0, 0, 0], a: [0, part("a", 50, 400), part("a", 110, 400), part("a", 180, 400), null, null, null, part("a", 0, 50), part("a", 0, 110), part("a", 0, 180), [1, -1], 0, 0] });
-  }),
-  perplexitylogo: sprite({ book: d("gem", 1, 0, "..3...33...3../..33..33..33../..3.3.33.3.3../..3..3333..3../33333333333333/3....3333....3/3...3.33.3...3/3..3..33..3..3/3.3...33...3.3/3.3...33...3.3/3333..33..3333/..3...33...3../..3..3333..3../..3.3.33.3.3../..33..33..33../..3...33...3..") }, (p) => {
-    const has = (x: number, y: number) => (p.book.g[y]?.[Math.round(x) - 1] ?? ".") !== ".";
-    /** The left side always, the right one `under` wide, and a page that is `leaf` of the way out, below 0 on the left. */
-    const show = (under: number, leaf: number): Key => cells((x, y) => { const u = x - 8; return (u <= 0 && has(x, y)) || (u > 0 && under > 0 && has(8 + u / under, y) && u / under < 8) || (u * leaf > 0 && has(8 + Math.abs(u / leaf), y) && Math.abs(u / leaf) < 8) ? "3" : "."; });
-    return tl(55, { book: [show(0, 0.8), show(0, 0.45), show(0.3, -0.2), show(0.7, -0.6), 0, show(0, 0.8), show(0, 0.45), show(0.3, -0.2), show(0.7, -0.6), 0, 0, 0] });
-  }),
   mistrallogo: sprite({ a: d("gold", 1, 3, "..55......55../..55......55.."), b: d("gold", 1, 5, "..3333..3333../..3333..3333.."), c: d("copper", 1, 7, "..4444444444../..4444444444.."), e: d("copper", 1, 9, "..22..22..22../..22..22..22.."), f: d("ruby", 1, 11, "333333..333333/333333..333333") }, () => {
     const gust = (late: number): Key[] => [...Array(late).fill(0), [1, 0], [2, 0], [1, 0], [-1, 0], 0, 0, 0, 0, 0].slice(0, 11) as Key[];
     return tl(55, { a: gust(0), b: gust(1), c: gust(2), e: gust(3), f: gust(4) });

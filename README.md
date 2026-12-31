@@ -1,6 +1,6 @@
 # Sick UI Motion
 
-**900 animated icons and 150 logos in ten styles, and 258 canvas loaders.** Copy one component into your project, install a React package, or export the artwork as SVG or HTML. The icons and loaders are MIT licensed. The logos belong to their owners.
+**898 animated icons and 148 logos in ten styles, and 258 canvas loaders.** Copy one component into your project, install a React package, or export the artwork as SVG or HTML. The icons and loaders are MIT licensed. The logos belong to their owners.
 
 <p>
   <img src="assets/extra.svg" width="8%" alt="Camera, extra premium" />

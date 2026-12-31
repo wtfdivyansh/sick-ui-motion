@@ -26,7 +26,7 @@ import {
   waves,
   balloon,
 } from "./parts";
-import { book, bulb, globe, type Motifs } from "./essentials";
+import { bulb, globe, type Motifs } from "./essentials";
 import type { Inks } from "./ink";
 
 function processor(p: Inks) {
@@ -76,7 +76,6 @@ export const intelligence: Motifs = {
     rotate(-45, box(p.gold, 26, 6, 12, 52), box(p.slate, 15, 10, 34, 14)),
     tilt(32, 32, 14, [tube(p.blue, "M14 50L44 20", 12), form(p.blue, "M49 7L39 18L46 25L57 15Q59 37 38 31L32 23Q31 5 49 7Z")]),
   ],
-  knowledge: book,
   context: (p) => [
     group("translate(0)", box(p.paper, 7, 9, 21, 34, 3.5), line("M12.5 16.5H22M12.5 23H22M12.5 29.5H18", p.paper.line, 2.6)),
     group("translate(0)", box(p.sky, 36, 12, 22, 30, 3.5), dot(43, 19, 2.8, p.gold.base), form(p.green, "M38 34L44.5 24.5L49 30L52 27L56 34Z")),

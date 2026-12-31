@@ -17,7 +17,7 @@ hang-up hard-hat health-check hot-reload human-in-loop image-file image-generati
 knowledge-graph last-page lib-ai lib-all lib-arrow lib-buttons lib-check lib-chevron lib-choices lib-close lib-code lib-components lib-content lib-copy
 lib-cube lib-customize lib-display lib-feedback lib-fields lib-filter lib-grid lib-inputs lib-install lib-lock lib-micro lib-minus lib-mute
 lib-navigation lib-numbers lib-panel lib-pause lib-play lib-plus lib-preview lib-pro lib-search lib-sidebar lib-sound lib-stop lib-theme lib-up-down
-lib-widgets lip-sync load-arcs load-balancer load-bars load-dots load-infinity load-progress load-pulse load-round load-spokes load-squares load-swap
+lib-widgets load-arcs load-balancer load-bars load-dots load-infinity load-progress load-pulse load-round load-spokes load-squares load-swap
 local-model long-press magic-wand mcp-server memory-card merge-queue mic-off mixture-of-experts model-arena model-picker model-routing more-vertical
 move-to-folder multi-cursor mute-chat nearby-share neural-network new-folder new-message next-step no-results nut-bolt open-book open-issue open-mail
 open-package open-panel package-check paint-brush paint-bucket paint-roller passing-tests pause-circle permission-request pin-off play-circle

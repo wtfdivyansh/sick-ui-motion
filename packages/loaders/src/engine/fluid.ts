@@ -1,6 +1,6 @@
 import { type Point } from "./comet";
 import { PI, TAU, abs, ceil, clamp, cos, exp, floor, hypot, max, min, mix, sin, smooth, sqrt } from "./maths";
-import { type Draw, type Env, type G, css, tint, shine } from "./paint";
+import { type Draw, type Env, type G, keepSurface, css, tint, shine } from "./paint";
 
 /** A drop, or with a second end a drop pulled long. h is its colour in the palette, v how strong its light is. */
 export type Bit = {
@@ -43,7 +43,7 @@ const plate = (side: number) => {
     const c = document.createElement("canvas");
     c.width = c.height = side;
     const s = c.getContext("2d", { willReadFrequently: true })!;
-    plates.set(side, (it = { s, data: s.createImageData(side, side) }));
+    keepSurface(plates, side, (it = { s, data: s.createImageData(side, side) }), side);
   }
   return it;
 };

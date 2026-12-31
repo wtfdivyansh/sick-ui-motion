@@ -1,4 +1,6 @@
-import { clamp, dent, eased, jelly, knock, ramp, spring, type Score } from "../score";
+import { marks } from "../brand-paths";
+import { path } from "../parts";
+import { clamp, dent, eased, knock, ramp, spring, type Score, type Track } from "../score";
 import { type Spot } from "./media";
 import { tiny, zest } from "./post";
 
@@ -6,13 +8,17 @@ const mid: Spot = [32, 32];
 
 /** The biggest names in AI. */
 export const brandSix: Record<string, Score> = {
-  // The knot is wound tighter, and comes loose again
+  // A thought runs round the knot, and each loop swells as it goes through
   openailogo: {
-    ms: 1400,
+    ms: 1300,
     tracks: (how) => {
-      const z = zest[how], let_ = 420;
-      const wind = (ms: number) => ramp(ms, 20, let_ - 40, eased.soft) - spring(ms, let_, 2, 0.26);
-      return { "1": { pivot: mid, at: (ms) => ({ wide: 1 - 0.1 * z * wind(ms) }), bend: (x, y, ms) => { const dx = x - 32, dy = y - 32, a = 1.15 * z * wind(ms) * (1 - Math.min(1, Math.hypot(dx, dy) / 23)), c = Math.cos(a), s = Math.sin(a); return [32 + dx * c - dy * s, 32 + dx * s + dy * c]; } } };
+      const z = zest[how];
+      const at = (ms: number) => -Math.PI / 2 + 2 * Math.PI * ramp(ms, 60, 900, eased.soft), on = (ms: number) => ramp(ms, 40, 260) * (1 - ramp(ms, 770, 980));
+      return { "1": { pivot: mid, at: (ms) => ({ wide: 1 - 0.07 * z * on(ms) + 0.06 * z * knock(ms, 870, 2.8, 0.34) }), bend: (x, y, ms) => {
+        const dx = x - 32, dy = y - 32, far = clamp((Math.hypot(dx, dy) - 6) / 9), away = Math.atan2(dy, dx) - at(ms), near = Math.atan2(Math.sin(away), Math.cos(away));
+        const by = 1 + z * on(ms) * far * (0.26 * Math.exp(-((near / 0.7) ** 2)) - 0.03);
+        return [32 + dx * by, 32 + dy * by];
+      } } };
     },
   },
   // The rays are drawn in, and burst out one by one
@@ -32,13 +38,19 @@ export const brandSix: Record<string, Score> = {
       } } };
     },
   },
-  // The star rounds up into a ball, and shoots its four points out again
+  // Gemini are the twins: the star comes apart in two, they go once round each other, and are one again
   geminilogo: {
-    ms: 1300,
+    ms: 1650,
+    cast: () => [path(marks.gemini[0], "#3186ff")],
     tracks: (how) => {
-      const z = zest[how], out = 380;
-      const ball = (ms: number) => ramp(ms, 20, 250) - spring(ms, out, 2.4, 0.3);
-      return { "0": { pivot: mid, at: (ms) => ({ y: -4 * z * dent(ms, 180, out + 120), ...jelly(0.1 * z * (dent(ms, 0, 160) + dent(ms, out - 90, out + 40))) }), bend: (x, y, ms) => { const dx = x - 32, dy = y - 32, r = Math.hypot(dx, dy) || 1, to = (r + (15 - r) * ball(ms)) / r; return [32 + dx * to, 32 + dy * to]; } } };
+      const z = zest[how], meet = 1060;
+      const apart = (ms: number) => spring(ms, 130, 2.2, 0.62) * (1 - ramp(ms, meet - 190, meet, eased.in));
+      const round = (ms: number) => -0.75 * Math.PI + 2 * Math.PI * ramp(ms, 130, meet, eased.soft);
+      const twin = (side: number): Track => ({ pivot: mid, at: (ms) => {
+        const far = apart(ms), a = round(ms), size = 1 - 0.5 * far + 0.07 * side * far * Math.sin(a) + z * (-0.07 * dent(ms, 0, 170) + 0.2 * knock(ms, meet, 2.5, 0.32));
+        return { x: side * 15.5 * far * Math.cos(a), y: side * 15.5 * far * Math.sin(a), wide: size, ...(side < 0 && { seen: ms > 130 && ms < meet ? 1 : 0 }) };
+      } });
+      return { "0": twin(1), a: twin(-1) };
     },
   },
   // Two bars, and they speak

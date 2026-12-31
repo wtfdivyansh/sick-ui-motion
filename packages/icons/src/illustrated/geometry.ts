@@ -97,9 +97,9 @@ export function reach(drawing: Shape[], least: number) {
 }
 
 /** Every point passed on the way along a path, finely spaced. A new subpath carries straight on from the last. */
-function trackOf(d: string): [number, number][] {
+function trackOf(d: string, starts?: number[]): [number, number][] {
   const track: [number, number][] = [];
-  const steps: Record<string, number> = { M: 2, L: 2, T: 2, H: 1, V: 1, Q: 4, S: 4, C: 6 };
+  const steps: Record<string, number> = { M: 2, L: 2, T: 2, H: 1, V: 1, Q: 4, S: 4, C: 6, A: 7 };
   let x = 0, y = 0, start = [0, 0], hint: [number, number, string] = [0, 0, ""];
   for (const [, letter, rest] of d.matchAll(/([a-z])([^a-z]*)/gi)) {
     const kind = letter.toUpperCase(), rel = letter !== kind, step = steps[kind];
@@ -112,6 +112,13 @@ function trackOf(d: string): [number, number][] {
     const n = (rest.match(/-?\d*\.?\d+/g) ?? []).map(Number);
     for (let i = 0; i + step <= n.length; i += step) {
       const [ox, oy] = rel ? [x, y] : [0, 0], fx = x, fy = y;
+      if (kind === "A") {
+        const arc = n.slice(i, i + step);
+        [x, y] = [arc[5] + ox, arc[6] + oy];
+        track.push(...alongArc(fx, fy, arc, x, y), [x, y]);
+        hint = [0, 0, kind];
+        continue;
+      }
       const at = n.slice(i, i + step).map((v, j) => v + (kind === "V" ? oy : kind === "H" ? ox : j % 2 ? oy : ox));
       const mirror = (after: string): [number, number] => (after.includes(hint[2]) && hint[2] ? [2 * x - hint[0], 2 * y - hint[1]] : [x, y]);
       let curve: number[] = [];
@@ -121,6 +128,7 @@ function trackOf(d: string): [number, number][] {
       else if (kind === "S") curve = [...mirror("CS"), ...at];
       if (kind === "M" && i === 0) {
         start = at;
+        starts?.push(track.length);
         track.push([at[0], at[1]]);
         [x, y] = at;
         hint = [0, 0, ""];
@@ -142,6 +150,24 @@ function trackOf(d: string): [number, number][] {
     }
   }
   return track;
+}
+
+/** The points along each piece of a shape, placed where its groups put it. */
+export function piecesOf({ tag, attrs }: Shape, m: Matrix): [number, number][][] {
+  const n = (key: string) => Number(attrs[key] ?? 0);
+  let pieces: [number, number][][] = [];
+  if (tag === "path") {
+    const starts: number[] = [], track = trackOf(String(attrs.d), starts);
+    pieces = starts.map((from, i) => track.slice(from, starts[i + 1]).filter((_, k, all) => k % 4 === 0 || k === all.length - 1));
+  } else if (tag === "ellipse") {
+    pieces = [Array.from({ length: 33 }, (_, i) => [n("cx") + n("rx") * Math.cos((i * Math.PI) / 16), n("cy") + n("ry") * Math.sin((i * Math.PI) / 16)])];
+  } else if (tag === "rect") {
+    const [x, y, w, h] = [n("x"), n("y"), n("width"), n("height")], r = Math.min(n("rx"), w / 2, h / 2);
+    const corner = (cx: number, cy: number, from: number) => Array.from({ length: 5 }, (_, i): [number, number] => { const a = ((from + i / 4) * Math.PI) / 2; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; });
+    const round = [...corner(x + w - r, y + h - r, 0), ...corner(x + r, y + h - r, 1), ...corner(x + r, y + r, 2), ...corner(x + w - r, y + r, 3)];
+    pieces = [[...round, round[0]]];
+  }
+  return pieces.map((piece) => piece.map(([x, y]) => [m[0] * x + m[2] * y + m[4], m[1] * x + m[3] * y + m[5]]));
 }
 
 /** Points round an outline, the same number for the same path however it is bent. `each` has to go into 24, or the corners are cut off. */

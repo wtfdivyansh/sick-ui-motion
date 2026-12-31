@@ -409,7 +409,6 @@ Search this page by name. Each link opens the shadcn item for that component. [I
 | [Keyboard](../../registry/icons/keyboard.json) | `keyboard` | `KeyboardIcon` |
 | [Keychain](../../registry/icons/keychain.json) | `keychain` | `KeychainIcon` |
 | [Kill switch](../../registry/icons/killswitch.json) | `killswitch` | `KillSwitchIcon` |
-| [Knowledge](../../registry/icons/knowledge.json) | `knowledge` | `KnowledgeIcon` |
 | [Knowledge graph](../../registry/icons/knowledgegraph.json) | `knowledgegraph` | `KnowledgeGraphIcon` |
 | [Data labelling](../../registry/icons/labelling.json) | `labelling` | `LabellingIcon` |
 | [Ladder](../../registry/icons/ladder.json) | `ladder` | `LadderIcon` |
@@ -468,7 +467,6 @@ Search this page by name. Each link opens the shadcn item for that component. [I
 | [Thumbs up](../../registry/icons/like.json) | `like` | `LikeIcon` |
 | [Link](../../registry/icons/link.json) | `link` | `LinkIcon` |
 | [Linter](../../registry/icons/linter.json) | `linter` | `LinterIcon` |
-| [Lip sync](../../registry/icons/lipsync.json) | `lipsync` | `LipSyncIcon` |
 | [List](../../registry/icons/list.json) | `list` | `ListIcon` |
 | [Listen](../../registry/icons/listen.json) | `listen` | `ListenIcon` |
 | [Double spinner](../../registry/icons/loadarcs.json) | `loadarcs` | `LoadArcsIcon` |

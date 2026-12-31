@@ -6,8 +6,6 @@ export const dark = (colour = "#000000") => rect(4, 4, 56, 56, 13, colour);
 const white = "#ffffff";
 const moby = "#54b4e8";
 const fine = (d: string, colour: string) => ({ ...path(d, colour), solid: true });
-/** For a mark that is mostly holes: the holes are left to `evenodd`, so a sticker can fill them by going without it. */
-const sheeted = (shape: ReturnType<typeof fine>) => ({ ...shape, whole: true, attrs: { ...shape.attrs, fillRule: "evenodd" } });
 
 /** Lines that would run into each other in the outline look are drawn with a finer pen there. 0 leaves a shape out. */
 const fineLined = (pen: number, shape: ReturnType<typeof path>) => ({ ...shape, pen });
@@ -71,8 +69,6 @@ export const brands = {
   claudelogo: icon("Claude", "spring", () => [fineLined(0.55, path(marks.claude[0], "#d97757"))]),
   geminilogo: icon("Gemini", "spring", () => [path(marks.gemini[0], "#3186ff")]),
   deepseeklogo: icon("DeepSeek", "sway", () => [path(marks.deepseek[0], "#4d6bfe")]),
-  groklogo: icon("Grok", "spring", () => [dark(), path(marks.grok[0], white), path(marks.grok[1], white)]),
-  perplexitylogo: icon("Perplexity", "nod", () => [sheeted(fine(marks.perplexity[0], "#20b8cd"))]),
   mistrallogo: icon("Mistral", "sway", () => ["#ffd800", "#ffaf00", "#ff8205", "#fa500f", "#e10500"].map((colour, i) => path(marks.mistral[i], colour))),
   huggingfacelogo: icon("Hugging Face", "nod", () => [path(marks.huggingface[0], "#ff9d0b"), fineLined(0, path(marks.huggingface[3], "#ffd21e")), fineLined(0.6, path(marks.huggingface[1], "#ffd21e")), fineLined(0.6, path(marks.huggingface[2], "#ffd21e")), fine(marks.huggingface[4], "#3a3b45"), path(marks.huggingface[5], "#ff9d0b"), path(marks.huggingface[6], "#ff9d0b"), group("translate(0)", fine(marks.huggingface[8], "#3a3b45"), fine(marks.huggingface[7], "#3a3b45"))]),
   midjourneylogo: icon("Midjourney", "sway", () => [dark(white), fine(marks.midjourney[0], "#000000"), fine(marks.midjourney[1], "#000000"), fine(marks.midjourney[2], "#000000")]),

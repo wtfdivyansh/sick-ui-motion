@@ -58,7 +58,6 @@ Search this page by name. Each link opens the shadcn item for that component. [I
 | [Go](../../registry/logos/go.json) | `go` | `GoLogo` |
 | [Google](../../registry/logos/google.json) | `google` | `GoogleLogo` |
 | [GraphQL](../../registry/logos/graphql.json) | `graphql` | `GraphQLLogo` |
-| [Grok](../../registry/logos/grok.json) | `grok` | `GrokLogo` |
 | [HTML5](../../registry/logos/html.json) | `html` | `HTML5Logo` |
 | [HubSpot](../../registry/logos/hubspot.json) | `hubspot` | `HubSpotLogo` |
 | [Hugging Face](../../registry/logos/huggingface.json) | `huggingface` | `HuggingFaceLogo` |
@@ -99,7 +98,6 @@ Search this page by name. Each link opens the shadcn item for that component. [I
 | [OpenSea](../../registry/logos/opensea.json) | `opensea` | `OpenSeaLogo` |
 | [Optimism](../../registry/logos/optimism.json) | `optimism` | `OptimismLogo` |
 | [PayPal](../../registry/logos/paypal.json) | `paypal` | `PayPalLogo` |
-| [Perplexity](../../registry/logos/perplexity.json) | `perplexity` | `PerplexityLogo` |
 | [Phantom](../../registry/logos/phantom.json) | `phantom` | `PhantomLogo` |
 | [Pinterest](../../registry/logos/pinterest.json) | `pinterest` | `PinterestLogo` |
 | [Polkadot](../../registry/logos/polkadot.json) | `polkadot` | `PolkadotLogo` |

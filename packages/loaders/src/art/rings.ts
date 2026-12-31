@@ -1,4 +1,5 @@
 import { PI, TAU, clamp, cools, cos, exp, floor, go, max, min, mix, part, pulse, rush, sin, smooth, there } from "../engine/maths";
+import { oppositeDots, oppositeLight } from "../engine/opposite";
 import { type Loader, blend, css, smear } from "../engine/paint";
 import { dot } from "../engine/shapes";
 import { bead, hoop, onHoop } from "../engine/space";
@@ -40,17 +41,12 @@ export const opposite: Loader = {
   beats: 1,
   still: 0.2,
   make: () => (g, k, e) => {
-    for (const [many, r, way] of [
-      [12, 0.84, 1],
-      [7, 0.46, -1],
-    ])
-      for (let i = 0; i < many; i++) {
-        const [x, y] = go(r, i / many);
-        g.beginPath();
-        dot(g, x, y, 0.085);
-        g.fillStyle = css(e.one, 1.3 * mix(0.16, 1, (1 - part(k - (way * i) / many)) ** 1.8));
-        g.fill();
-      }
+    for (const { cx, cy, offset } of oppositeDots) {
+      g.beginPath();
+      dot(g, cx, cy, 0.085);
+      g.fillStyle = css(e.one, oppositeLight(part(k - offset)));
+      g.fill();
+    }
   },
 };
 
@@ -63,15 +59,15 @@ export const twoHoops: Loader = {
     smear(
       (g, k, e) => {
         const a = pulse(k, 0.8) * PI;
-        hoop(g, e, 0.8, 0.78, a, 0.0833);
-        hoop(g, e, 0.46, -0.78, -a, 0.0833);
+        hoop(g, e, 0.8, 0, a, 0.0833);
+        hoop(g, e, 0.46, TAU / 4, -a, 0.0833);
       },
       0.06,
       5,
     ),
 };
 
-/** Light runs round a leaning ring, large in front, small behind */
+/** Light runs round a ring that lies back, large in front, small behind */
 export const leaningLap: Loader = {
   beat: 1.25,
   beats: 1,
@@ -79,7 +75,11 @@ export const leaningLap: Loader = {
   make: () =>
     smear(
       (g, k, e) => {
-        for (let i = 0; i < 12; i++) bead(g, e, onHoop(0.82, i / 12, -0.42, -1.02), 0.105, min(1, 1.3 * mix(0.16, 1, (1 - part(k - i / 12)) ** (1.6 * cools()))));
+        // what is in front comes out larger, so the middle of the ring lies a little low
+        g.save();
+        g.translate(0, -0.14);
+        for (let i = 0; i < 12; i++) bead(g, e, onHoop(0.82, i / 12, 0, 1.02), 0.105, min(1, 1.3 * mix(0.16, 1, (1 - part(k - i / 12)) ** (1.6 * cools()))));
+        g.restore();
       },
       0,
       1,
@@ -106,7 +106,7 @@ export const twist: Loader = {
   },
 };
 
-/** Nested rings tumble on three axes and settle flat */
+/** Nested rings tumble one after another and settle flat */
 export const threeHoops: Loader = {
   beat: 1.6,
   beats: 2,
@@ -114,7 +114,7 @@ export const threeHoops: Loader = {
   make: () =>
     smear(
       (g, k, e) => {
-        for (let n = 0; n < 3; n++) hoop(g, e, 0.84 - n * 0.27, (n * TAU) / 6 + 0.3, (n === 1 ? -1 : 1) * pulse(k - n * 0.09, 0.82) * PI, 0.0833);
+        for (let n = 0; n < 3; n++) hoop(g, e, 0.84 - n * 0.27, n === 1 ? TAU / 4 : 0, (n === 1 ? -1 : 1) * pulse(k - n * 0.09, 0.82) * PI, 0.0833);
       },
       0.045,
       5,
@@ -130,7 +130,7 @@ export const unlace: Loader = {
     smear(
       (g, k, e) => {
         const a = pulse(k, 0.8) * PI;
-        for (let i = 0; i < 12; i++) bead(g, e, onHoop(0.78, (i + 0.5) / 12, i % 2 ? (TAU * 3) / 8 : TAU / 8, i % 2 ? -a : a), 0.115);
+        for (let i = 0; i < 12; i++) bead(g, e, onHoop(0.78, (i + 0.5) / 12, i % 2 ? TAU / 4 : 0, i % 2 ? -a : a), 0.115);
       },
       0.08,
       6,

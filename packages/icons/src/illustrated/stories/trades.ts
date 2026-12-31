@@ -7,7 +7,7 @@ import { type Spot } from "./media";
 import { behind } from "./props";
 import { tiny, zest } from "./post";
 
-const white = "#ffffff", mid: Spot = [32, 32], cyan = "#61dafb", teal = "#20b8cd";
+const white = "#ffffff", mid: Spot = [32, 32], cyan = "#61dafb";
 /** Too small, or too much inside a tile, to be outlined. */
 const filled = (shape: Shape): Shape => ({ ...shape, solid: true });
 const both = (...shapes: Shape[]) => group("translate(0)", ...shapes);
@@ -82,45 +82,6 @@ export const trades: Record<string, Score> = {
       const reader = (ms: number): ReturnType<Track["at"]> => { const n = spring(ms, 110, 3, 0.62) - ramp(ms, back - 90, back + 50, eased.in); return { y: 14 * (1 - n), x: 1.8 * z * dent(ms, tap - 10, tap + 120), turn: z * 5 * knock(ms, tap, 4, 0.25), wide: tiny(n), seen: ms > 110 && ms < back + 50 ? 1 : 0 }; };
       const beep = (from: number): Track => ({ pivot: [44.5, 20], at: (ms) => ({ wide: 0.6 + 0.4 * ramp(ms, from, from + 120, eased.out), seen: during(ms, from, from + 170, 60) }) });
       return { "0": coin, "1": coin, a: { pivot: [44.5, 58], at: reader }, b: { pivot: [44.5, 58], at: (ms) => ({ ...reader(ms), seen: ms > tap + 30 && ms < back + 50 ? 1 : 0 }) }, c: beep(tap + 60), d: beep(tap + 140) };
-    },
-  },
-  // The slash is an axis: the ring is flicked, and turns once round it like a coin
-  groklogo: {
-    ms: 1700,
-    tracks: (how) => {
-      const z = zest[how], half = Math.SQRT1_2;
-      const spin: Track = {
-        pivot: mid,
-        at: (ms) => { const p = z * (0.07 * dent(ms, 0, 200) - 0.07 * dent(ms, 160, 700)); return { wide: 1 - p, tall: 1 - p }; },
-        bend: (x, y, ms) => {
-          const face = Math.cos(2 * Math.PI * ramp(ms, 80, 1480, (t) => 1 - (1 - t * t * (3 - 2 * t)) ** 1.7)), across = Math.abs(face) < 0.2 ? (face < 0 ? -0.2 : 0.2) : face;
-          const along = (x - y) * half, off = (x + y - 64) * half * across;
-          return [32 + (along + off) * half, 32 + (off - along) * half];
-        },
-      };
-      return { "1": spin, "2": spin };
-    },
-  },
-  // Shut, it is the cursor of a search box. A question is typed, and the answer opens out of it
-  perplexitylogo: {
-    ms: 1500,
-    cast: () => [path("M14 20H50A9 9 0 0 1 59 29V35A9 9 0 0 1 50 44H14A9 9 0 0 1 5 35V29A9 9 0 0 1 14 20Z", "none", teal, 3), line("M14 32H25", teal, 3.6), line("M31 32H43", teal, 3.6)],
-    tracks: (how) => {
-      const z = zest[how], open = 880;
-      const shut = (ms: number) => ramp(ms, 40, 200, eased.in) - ramp(ms, open, open + 170, eased.out);
-      const small = (ms: number) => ramp(ms, 120, 250) - spring(ms, open, 2.9, 0.44);
-      const typed = (ms: number) => ramp(ms, 340, 480, eased.even) * 0.45 + ramp(ms, 540, 690, eased.even) * 0.55;
-      const field = (ms: number) => spring(ms, 150, 3.2, 0.46) - ramp(ms, open - 130, open, eased.in);
-      const word = (from: number, to: number): Track => ({ pivot: mid, at: (ms) => ({ drawn: Math.max(0.01, ramp(ms, from, to, eased.even)), seen: ms > from ? 1 - ramp(ms, open - 150, open - 80) : 0 }) });
-      return {
-        "0": {
-          pivot: mid,
-          at: (ms) => ({ x: -19 * (ramp(ms, 190, 320) - ramp(ms, open - 140, open - 10)) + 32 * typed(ms) * (1 - ramp(ms, open - 140, open - 10)), tall: 1 - 0.76 * small(ms), wide: 1 + 0.05 * z * dent(ms, open + 120, open + 330) }),
-          bend: (x, y, ms) => { const out = Math.abs(x - 32) - 1.35; return out <= 0 ? [x, y] : [32 + Math.sign(x - 32) * (1.35 + out * (1 - shut(ms))), y]; },
-        },
-        a: { pivot: mid, at: (ms) => ({ wide: tiny(field(ms)), tall: tiny((0.4 + 0.6 * field(ms)) * (1 - 0.1 * z * dent(ms, 690, 800))), seen: ms > 150 && ms < open ? 1 : 0 }) },
-        b: word(340, 480), c: word(540, 690),
-      };
     },
   },
   // A few squares of colour, and out of them comes the picture: a boat at sea. Then the drawing again

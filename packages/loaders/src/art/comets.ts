@@ -316,7 +316,7 @@ export const cornerDash: Loader = {
     }),
 };
 
-/** Two leaning orbits that cross */
+/** Two orbits that cross, one flat and one upright */
 export const crossed: Loader = {
   beat: 1.7,
   beats: 1,
@@ -328,7 +328,7 @@ export const crossed: Loader = {
       path: (n, u) => {
         const a = (u + n / 4) * TAU,
           z = sin(a);
-        return [...spin([0.88 * cos(a), 0.34 * z], n ? -PI / 4 : PI / 4), 1 + 0.22 * z];
+        return [...spin([0.88 * cos(a), 0.34 * z], n ? TAU / 4 : 0), 1 + 0.22 * z];
       },
     }),
 };

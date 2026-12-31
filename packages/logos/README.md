@@ -1,6 +1,6 @@
 # Sick UI Logos
 
-150 animated company, AI, web3 and developer logos for React, in ten styles. [Catalog](https://github.com/wtfdivyansh/sick-ui-motion/blob/main/packages/logos/CATALOG.md) · [GitHub](https://github.com/wtfdivyansh/sick-ui-motion)
+148 animated company, AI, web3 and developer logos for React, in ten styles. [Catalog](https://github.com/wtfdivyansh/sick-ui-motion/blob/main/packages/logos/CATALOG.md) · [GitHub](https://github.com/wtfdivyansh/sick-ui-motion)
 
 ```sh
 npm install sickui-logos

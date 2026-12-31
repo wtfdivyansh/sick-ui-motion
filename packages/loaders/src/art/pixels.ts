@@ -96,14 +96,16 @@ export const slowHeat: Loader = {
 };
 
 /** Four square arms wind outwards */
+const DRILL_STEPS = 14;
 export const drill: Loader = {
+  steps: DRILL_STEPS,
   beat: 1.5,
   beats: 1,
   still: 0.1,
   make: () =>
     sprite(
       21,
-      14,
+      DRILL_STEPS,
       (k) => (x, y) => {
         const r = max(abs(x), abs(y)),
           a = round01(x, y);

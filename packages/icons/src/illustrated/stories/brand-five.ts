@@ -57,14 +57,19 @@ export const brandFive: Record<string, Score> = {
       return { "1": letter(19, 0), "2": letter(28.5, 1), "3": letter(41, 2), "4": letter(55, 3) };
     },
   },
-  // Drifts one way and the other, and everything in it comes after
+  // The cloud bunches up, and puffs out again one billow after the other, with the name riding on it
   salesforcelogo: {
     ms: 1500,
     tracks: (how) => {
       const z = zest[how];
-      const go = (ms: number) => z * (-4.5 * ramp(ms, 0, 260) + 9 * ramp(ms, 330, 650) - 4.5 * ramp(ms, 720, 960));
-      const speed = (ms: number) => (go(ms + 20) - go(ms - 20)) * (ms > 20 ? 1 : 0);
-      return { "0": { pivot: [32, 48], at: (ms) => ({ x: go(ms), skew: 7 * speed(ms - 60) - 6 * z * knock(ms, 960, 2.8, 0.28), wide: 1 + 0.05 * Math.abs(speed(ms)), tall: 1 - 0.05 * Math.abs(speed(ms)) + 0.05 * z * knock(ms, 960, 2.8, 0.28) }) }, "1": { pivot: mid, at: (ms) => ({ x: go(ms - 90), y: -1.4 * z * (dent(ms, 60, 400) + dent(ms, 420, 780)) }) } };
+      const small = (ms: number, on: number) => ramp(ms, 0, 220) - spring(ms, on, 2.7, 0.36);
+      // the billows go off round the cloud, from the low left one on
+      const turn = (x: number, y: number) => ((Math.atan2(y - 31, x - 34) / (2 * Math.PI) + 1.62) % 1) * 5;
+      const on = (x: number, y: number) => { const at = turn(x, y), step = Math.floor(at), part = at - step; return 250 + 95 * (step + (part > 0.8 ? (part - 0.8) / 0.2 : 0)) * (at > 4.6 ? (5 - at) / 0.4 : 1); };
+      return {
+        "0": { pivot: mid, at: () => ({}), bend: (x, y, ms) => { const by = 1 - 0.34 * z * small(ms, on(x, y)); return [34 + (x - 34) * by, 31 + (y - 31) * by]; } },
+        "1": { pivot: [34, 31], at: (ms) => ({ wide: 1 - 0.34 * z * small(ms, 500), y: -3 * z * hop(ms, 500, 740) }) },
+      };
     },
   },
   // Two curtains close, and the A stands there when they open

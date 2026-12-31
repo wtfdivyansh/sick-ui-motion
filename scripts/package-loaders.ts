@@ -2,7 +2,8 @@ import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "nod
 import { transformSync } from "esbuild";
 import ts from "typescript";
 import { loaderArt } from "../packages/loaders/src/export/bundle";
-import { componentName } from "../packages/loaders/src/export/write";
+import { defaults, needsTrack } from "../packages/loaders/src/export/settings";
+import { componentName, writeLoader } from "../packages/loaders/src/export/write";
 import { loaders } from "../packages/loaders/src/gallery";
 
 // Writes packages/loaders/dist: one file for each loader, and the drawing engine they share.
@@ -33,13 +34,17 @@ for (const file of readdirSync(engine).filter((file) => file.endsWith(".ts")))
 for (const slug of slugs) {
   const entry = loaders[slug];
   const name = componentName(entry);
-  const source = readFileSync(`packages/loaders/generated/${slug}.tsx`, "utf8");
+  // Every loader of the package is a canvas, so a ref is the same thing on all of them. A copied Opposite is an SVG.
+  const source = entry.renderer
+    ? writeLoader({ ...entry, renderer: undefined }, defaults, "react", { ts: `const COLORS: Look["colors"] = ${JSON.stringify(["currentColor"])};`, js: "" })
+    : readFileSync(`packages/loaders/generated/${slug}.tsx`, "utf8");
   const props = source.match(new RegExp(`export type ${name}Props = [^]*?\\n};`))?.[0];
   const body = source.match(new RegExp(`export function ${name}\\(([^]*)\\}: ${name}Props\\) \\{([^]*)\\n\\}\\n$`));
   const colours = source.match(/^const COLORS: Look\["colors"\] = (.*);$/m)?.[1];
   if (!props || !body || !colours || !body[2].includes("<canvas ref={canvas}")) throw new Error("Unexpected source for " + slug);
   const art = loaderArt(entry.id);
   (art.engine.get("play") ?? art.engine.set("play", new Set()).get("play")!).add("play");
+  if (needsTrack(entry)) (art.engine.get("track") ?? art.engine.set("track", new Set()).get("track")!).add("showTrack");
   const code = `"use client";
 import { forwardRef, useEffect, useImperativeHandle, useRef } from "react";
 ${[...art.engine].map(([file, names]) => `import { ${[...names].sort().join(", ")} } from "./engine/${file}.js";`).join("\n")}

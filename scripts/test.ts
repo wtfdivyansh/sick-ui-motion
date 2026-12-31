@@ -76,5 +76,5 @@ for (const style of styleNames) {
     }
   }
 }
-assert.match(loader("breathe", "html"), /<script type="module">/);
+assert.match(loader("breathe", "html"), /<script>/);
 console.log("Styles, formats, animation options and example passed");

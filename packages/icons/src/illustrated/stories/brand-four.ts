@@ -1,7 +1,7 @@
 import { group, rect } from "../parts";
 import { clamp, dent, eased, hop, knock, ramp, spring, type Score, type Track } from "../score";
 import { type Spot } from "./media";
-import { zest } from "./post";
+import { tiny, zest } from "./post";
 
 const mid: Spot = [32, 32];
 
@@ -113,13 +113,17 @@ export const brandFour: Record<string, Score> = {
       } } };
     },
   },
-  // Pages turning, one behind the other
+  // One page after the other goes by: each shape moves up a place and takes on the look of the next
   mediumlogo: {
-    ms: 1350,
-    tracks: (how) => {
-      const z = zest[how];
-      const page = (x: number, from: number) => ({ pivot: [x, 32] as Spot, at: (ms: number) => { const t = ramp(ms, from, from + 420, eased.soft); return { wide: Math.max(0.06, Math.abs(Math.cos(2 * Math.PI * t))), tall: 1 + 0.1 * z * dent(ms, from, from + 420) + 0.05 * z * knock(ms, from + 420, 3, 0.3), x: -2 * z * Math.sin(2 * Math.PI * t) }; } });
-      return { "1": page(22.9, 20), "2": page(41.8, 170), "3": page(50.9, 300) };
+    ms: 1600,
+    tracks: () => {
+      // where they stand, out of sight at both ends, and how wide and high they are there
+      const places = [[8, 0, 9], [22.85, 11.85, 11.94], [41.76, 5.93, 11.23], [50.92, 2.09, 10.06], [55, 0, 9]];
+      const page = (own: number): Track => ({ pivot: [places[own][0], 32], at: (ms) => {
+        const s = (own + 4 * ramp(ms, 40, 1300, eased.soft)) % 4, i = Math.floor(s), t = s - i, [x, wide, tall] = places[i].map((n, k) => n + (places[i + 1][k] - n) * t);
+        return { x: x - places[own][0], wide: tiny(wide / places[own][1]), tall: tall / places[own][2], seen: wide > 0.25 ? 1 : 0 };
+      } });
+      return { "1": page(1), "2": page(2), "3": page(3) };
     },
   },
 };

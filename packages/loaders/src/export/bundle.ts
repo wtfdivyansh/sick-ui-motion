@@ -1,7 +1,9 @@
 import { readdirSync, statSync } from "node:fs";
-import { fileURLToPath } from "node:url";
 import { basename, join } from "node:path";
+import { fileURLToPath } from "node:url";
 import ts from "typescript";
+import { loaders } from "../gallery";
+import { needsTrack } from "./settings";
 import type { LoaderSource } from "./write";
 
 // Cuts out of the engine only what one loader needs. The compiler knows what every name refers to, so the pieces are followed from
@@ -81,14 +83,26 @@ export function loaderSource(id: string): LoaderSource {
     };
     walk(piece.statement);
   };
-  follow(starts.get(id)!);
-  follow(starts.get("play")!);
+  const entry = Object.values(loaders).find((item) => item.id === id);
+  if (!entry) throw new Error(`Unknown loader ${id}`);
+  if (entry.renderer === "opposite") {
+    follow(starts.get("oppositeDrawing")!);
+    follow(starts.get("oppositeCSS")!);
+    follow(starts.get("turnTime")!);
+    follow(starts.get("observeOpposite")!);
+  } else {
+    follow(starts.get(id)!);
+    if (needsTrack(entry)) follow(starts.get("showTrack")!);
+    follow(starts.get("play")!);
+  }
 
   const text = [...pieces.values()]
     .sort((a, b) => order.indexOf(a.file) - order.indexOf(b.file) || a.at - b.at)
     .map(({ statement }) => statement.getFullText().trim().replace(/^export /m, ""));
   const code = [`const { ${[...maths].sort().join(", ")} } = Math;`, ...text].join("\n");
-  const js = ts.transpileModule(code, { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ESNext } }).outputText.replace(/^export \{\};\n?/m, "");
+  // SVG already has its artwork and CSS in the HTML, even before scripts run.
+  const script = entry.renderer === "opposite" ? starts.get("observeOpposite")!.statement.getText().replace(/^export /, "") : code;
+  const js = ts.transpileModule(script, { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ESNext } }).outputText.replace(/^export \{\};\n?/m, "");
   const source = { ts: code, js: js.trim().replace(/^( {4})+/gm, (space) => space.slice(space.length / 2)) };
   done.set(id, { stamp, source });
   return source;

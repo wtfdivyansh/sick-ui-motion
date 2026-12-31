@@ -80,7 +80,7 @@ const candy = split({
 });
 
 // Keep each material's usual hue. Interpolate the in-between tones from its outline, base and lit face.
-function mix(a: string, b: string, amount: number) {
+export function mix(a: string, b: string, amount: number) {
   const channel = (hex: string, start: number) => parseInt(hex.slice(start, start + 2), 16);
   return "#" + [1, 3, 5].map((start) => {
     const from = channel(a, start);

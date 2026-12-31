@@ -53,14 +53,6 @@ export function bubbles(p: Inks) {
     ...[20, 32, 44].map((x, i) => slide(0, -5, [dot(x, 30, 3.7, p.sky.line)], i * 75)),
   ];
 }
-export function book(p: Inks) {
-  return [
-    box(p.violet, 10, 7, 44, 50),
-    rect(15, 43, 38, 10, 3, p.paper.shine, p.violet.line, 2),
-    line("M18 10V41M25 18H45M25 25H39", p.violet.line, 3),
-    slide(0, 6, [form(p.red, "M33 44H43V54L38 51L33 54Z")]),
-  ];
-}
 export function card(p: Inks) {
   return [
     box(p.blue, 6, 13, 52, 38),

@@ -16,13 +16,14 @@ export const kinds = {
   "liquid-comets": { name: "Liquid comets", about: "Comets that run together where they touch." },
   liquid: { name: "Liquid", about: "Drops that swell, merge and part again." },
   shapes: { name: "Shapes", about: "Solid shapes that turn, split and close." },
-  rings: { name: "Rings", about: "Circles of dots and lines, flat and tilted." },
+  rings: { name: "Rings", about: "Circles of dots and lines, flat and turning over." },
   pixels: { name: "Pixels", about: "Lit dots with an afterglow, dither, halftone and cloths of small signs." },
 } as const;
 export type Kind = keyof typeof kinds;
 export const kindKeys = Object.keys(kinds) as Kind[];
 
 type Facts = {
+  renderer?: "opposite";
   name: string;
   about: string;
   /** What it was called while it was a sketch. */
@@ -169,7 +170,7 @@ export const loaders: Record<string, LoaderEntry> = Object.fromEntries([
     fallingLine: { name: "Falling line", about: "A line falls out of place and lands again from above", no: [197], colours: 2, blur: true, path: true },
     shuttleRows: { name: "Shuttle rows", about: "Rows shoot across, one just after another", no: [196], colours: 2, blur: true, path: true },
     cornerDash: { name: "Corner dash", about: "Two dash from corner to corner", no: [195], colours: 2, blur: true, path: true, bounce: true },
-    crossed: { name: "Crossed", about: "Two leaning orbits that cross", no: [184], colours: 2, blur: true, path: true, bounce: true },
+    crossed: { name: "Crossed", about: "Two orbits that cross, one flat and one upright", no: [184], colours: 2, blur: true, path: true, bounce: true },
     threeFades: { name: "Three fades", about: "Three short ones, each fading into the next colour", no: [181], colours: 2, blur: true, path: true, bounce: true },
     twins: { name: "Twins", about: "Two halves of one circle, one in each colour", no: [176], colours: 2, blur: true, path: true, bounce: true },
     triangle: { name: "Triangle", about: "Three soft corners, a little slower in each", no: [123], colours: 2, ink: true, blur: true, path: true, bounce: true },
@@ -258,11 +259,11 @@ export const loaders: Record<string, LoaderEntry> = Object.fromEntries([
   }),
   ...entries("rings", rings, {
     openBall: { name: "Open ball", about: "One flat ring pulls apart into a ball, then claps shut", no: [261], colours: 2, blur: true },
-    opposite: { name: "Opposite", about: "Two rings of dots, two directions", no: [162], colours: 1, ink: true },
+    opposite: { renderer: "opposite", name: "Opposite", about: "Two rings of dots, two directions", no: [162], colours: 1, ink: true },
     twoHoops: { name: "Two hoops", about: "Two rings turn over in opposite directions and land together", no: [68], colours: 2, ink: true, blur: true },
-    leaningLap: { name: "Leaning lap", about: "Light runs round a leaning ring, large in front, small behind", no: [66], colours: 1, blur: true, ink: true },
+    leaningLap: { name: "Leaning lap", about: "Light runs round a ring that lies back, large in front, small behind", no: [66], colours: 1, blur: true, ink: true },
     twist: { name: "Twist", about: "The pulse leaves as one slow arm that turns", no: [53], colours: 1, blur: true, ink: true },
-    threeHoops: { name: "Three hoops", about: "Nested rings tumble on three axes and settle flat", no: [31], colours: 2, ink: true, blur: true },
+    threeHoops: { name: "Three hoops", about: "Nested rings tumble one after another and settle flat", no: [31], colours: 2, ink: true, blur: true },
     unlace: { name: "Unlace", about: "One ring parts into two that cross, and closes again", no: [30], colours: 2, ink: true, blur: true },
     counterTilt: { name: "Counter tilt", about: "Outer ring tips forward, inner ring tips sideways", no: [29], colours: 2, ink: true, blur: true },
   }),

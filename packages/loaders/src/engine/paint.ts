@@ -32,6 +32,8 @@ export type Loader = {
   beats: number;
   /** The moment to show when nothing may move. */
   still: number;
+  /** Only for artwork made of a fixed number of distinct poses per beat. */
+  steps?: number;
   /** It draws its own empty board. For the others that is everywhere they ever light up. */
   board?: true;
   make: (finish?: Finish) => Draw;
@@ -58,6 +60,12 @@ export const tinted = (e: Env, h: number, a = 1) => {
     shade = e.all.length > 1 ? 1 : t < 1 ? mix(1, 0.45, t) : t < 2 ? mix(0.45, 0.72, t - 1) : mix(0.72, 1, t - 2);
   return css(tint(e, h), a * shade);
 };
+/** Keep a few working sizes, without retaining every stop of a size slider. */
+export function keepSurface<K, V>(cache: Map<K, V>, key: K, value: V, side: number) {
+  // Keep only one large layer stack, even on a 3× display.
+  while (cache.size >= (side > 384 ? 1 : 4)) cache.delete(cache.keys().next().value!);
+  cache.set(key, value);
+}
 /** Spare canvases, used again and again. */
 const pools = new Map<number, { all: G[]; used: number }>();
 export function blank(w: number) {
@@ -70,7 +78,7 @@ export const units = (g: G, side: number) => g.setTransform(side / 2, 0, 0, side
 export function layer(g: G, draw: (l: G) => void, alpha = 1, how: GlobalCompositeOperation = "source-over") {
   const side = g.canvas.width;
   let pool = pools.get(side);
-  if (!pool) pools.set(side, (pool = { all: [], used: 0 }));
+  if (!pool) keepSurface(pools, side, (pool = { all: [], used: 0 }), side);
   const l = (pool.all[pool.used++] ??= blank(side));
   l.setTransform(1, 0, 0, 1, 0, 0);
   l.globalAlpha = 1;
@@ -115,10 +123,7 @@ export const smear =
       many = ceil(moments * max(1, wide(e.blur)));
     if (open)
       layer(g, (l) => {
-        layer(l, (m) => {
-          m.globalCompositeOperation = "lighter";
-          for (let i = 1; i <= many; i++) layer(m, (n) => at(n, k - (open * i) / many, e), 1 / many, "lighter");
-        });
+        for (let i = 1; i <= many; i++) layer(l, (m) => at(m, k - (open * i) / many, e), 1 / many, "lighter");
         // Where it is now nothing older shows through.
         layer(l, (m) => at(m, k, { ...e, all: [[0, 0, 0]], one: [0, 0, 0], two: [0, 0, 0] }), 1, "destination-out");
       });
