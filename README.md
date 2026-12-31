@@ -53,48 +53,48 @@ npx shadcn@4.23.0 add @sickui/icons/heart @sickui/loaders/breathe
 
 ## Install a React package
 
-Choose either GitHub release archive or install both together. The packages include TypeScript declarations and support React 18 and later.
-
 ```sh
-npm install https://github.com/wtfdivyansh/sick-ui-motion/releases/download/v0.2.0/sickui-icons-0.2.0.tgz
-npm install https://github.com/wtfdivyansh/sick-ui-motion/releases/download/v0.2.0/sickui-loaders-0.2.0.tgz
+npm install sickui-icons
+npm install sickui-loaders
 ```
+
+Take one or both. They include TypeScript declarations and support React 18 and later.
 
 ### Icons
 
 Pick a style in the import path. Take as many icons from it as you like. Every style has the same names, so you change style by changing one word.
 
 ```tsx
-import { HeartIcon, BellIcon, ArrowUpRightIcon } from "@sickui/icons/sticker"
+import { HeartIcon, BellIcon, ArrowUpRightIcon } from "sickui-icons/sticker"
 
 <HeartIcon size={24} aria-hidden />
 ```
 
 | Import | Style |
 | --- | --- |
-| `@sickui/icons` | Glossy, the default |
-| `@sickui/icons/extra` | Extra premium |
-| `@sickui/icons/premium` | Premium |
-| `@sickui/icons/sticker` | Sticker |
-| `@sickui/icons/twotone` | Two tone |
-| `@sickui/icons/jelly` | Jelly |
-| `@sickui/icons/toy` | Toy |
-| `@sickui/icons/glossy` | Glossy |
-| `@sickui/icons/sketch` | Sketch |
-| `@sickui/icons/scribble` | Scribble |
-| `@sickui/icons/pixel` | Pixel |
+| `sickui-icons` | Glossy, the default |
+| `sickui-icons/extra` | Extra premium |
+| `sickui-icons/premium` | Premium |
+| `sickui-icons/sticker` | Sticker |
+| `sickui-icons/twotone` | Two tone |
+| `sickui-icons/jelly` | Jelly |
+| `sickui-icons/toy` | Toy |
+| `sickui-icons/glossy` | Glossy |
+| `sickui-icons/sketch` | Sketch |
+| `sickui-icons/scribble` | Scribble |
+| `sickui-icons/pixel` | Pixel |
 
 Rename an icon to use two styles of it together.
 
 ```tsx
-import { HeartIcon } from "@sickui/icons/glossy"
-import { HeartIcon as PixelHeart } from "@sickui/icons/pixel"
+import { HeartIcon } from "sickui-icons/glossy"
+import { HeartIcon as PixelHeart } from "sickui-icons/pixel"
 ```
 
 ### Loaders
 
 ```tsx
-import { BreatheLoader, AtomLoader } from "@sickui/loaders"
+import { BreatheLoader, AtomLoader } from "sickui-loaders"
 
 <BreatheLoader size={20} aria-hidden />
 ```
@@ -104,8 +104,8 @@ import { BreatheLoader, AtomLoader } from "@sickui/loaders"
 Bundlers leave out whatever you don't import. If your development server is slow to open a whole style, import from the file of a single item. The slugs are in the [icon](packages/icons/CATALOG.md) and [loader](packages/loaders/CATALOG.md) catalogs.
 
 ```tsx
-import { HeartIcon } from "@sickui/icons/sticker/heart"
-import { BreatheLoader } from "@sickui/loaders/breathe"
+import { HeartIcon } from "sickui-icons/sticker/heart"
+import { BreatheLoader } from "sickui-loaders/breathe"
 ```
 
 ## Export custom artwork

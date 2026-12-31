@@ -1,5 +1,5 @@
 {
-  "name": "@sickui/loaders",
+  "name": "sickui-loaders",
   "version": "0.2.0",
   "description": "258 animated loaders for React",
   "license": "MIT",
@@ -9,6 +9,8 @@
     "url": "git+https://github.com/wtfdivyansh/sick-ui-motion.git",
     "directory": "packages/loaders"
   },
+  "homepage": "https://github.com/wtfdivyansh/sick-ui-motion#readme",
+  "bugs": "https://github.com/wtfdivyansh/sick-ui-motion/issues",
   "files": ["dist"],
   "sideEffects": false,
   "exports": {

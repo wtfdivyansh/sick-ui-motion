@@ -1,7 +1,7 @@
 "use client";
 
-import { HeartIcon } from "@sickui/icons/glossy";
-import { BreatheLoader } from "@sickui/loaders";
+import { HeartIcon } from "sickui-icons/glossy";
+import { BreatheLoader } from "sickui-loaders";
 
 export function SaveButton({ saving, onSave }: { saving: boolean; onSave: () => void }) {
   return (

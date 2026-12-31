@@ -1,16 +1,20 @@
 # Sick UI Icons
 
-Animated SVG icons for React. [Catalog](https://github.com/wtfdivyansh/sick-ui-motion/blob/main/packages/icons/CATALOG.md) · [Install](https://github.com/wtfdivyansh/sick-ui-motion#install-a-react-package)
+Animated SVG icons for React. [Catalog](https://github.com/wtfdivyansh/sick-ui-motion/blob/main/packages/icons/CATALOG.md) · [GitHub](https://github.com/wtfdivyansh/sick-ui-motion)
+
+```sh
+npm install sickui-icons
+```
 
 ```tsx
-import { HeartIcon, BellIcon } from "@sickui/icons/sticker"
+import { HeartIcon, BellIcon } from "sickui-icons/sticker"
 
 export function Favourite() {
   return <button aria-label="Favourite"><HeartIcon size={24} aria-hidden /></button>
 }
 ```
 
-There are ten styles: `extra`, `premium`, `sticker`, `twotone`, `jelly`, `toy`, `glossy`, `sketch`, `scribble` and `pixel`. Each has the same 900 names, so you change style by changing the path. `@sickui/icons` on its own is Glossy. For a single file, use `@sickui/icons/sticker/heart`.
+There are ten styles: `extra`, `premium`, `sticker`, `twotone`, `jelly`, `toy`, `glossy`, `sketch`, `scribble` and `pixel`. Each has the same 900 names, so you change style by changing the path. `sickui-icons` on its own is Glossy. For a single file, use `sickui-icons/sticker/heart`.
 
 The components accept `size` in pixels or any CSS length, a `ref`, and SVG props. They work in server components. Each one ships with its own styles and animation. The types `Icon` and `IconProps` are exported too.
 

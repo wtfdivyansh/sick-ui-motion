@@ -22,13 +22,13 @@ const iconSlugs = Object.keys(galleryIcons).sort();
 const iconNames = iconSlugs.map(iconName);
 assert.equal(new Set(iconNames).size, iconSlugs.length);
 const load = async (path: string): Promise<Record<string, Item>> => import(path);
-const root = await load("@sickui/icons");
+const root = await load("sickui-icons");
 for (const style of styleNames) {
-  const mod = await load("@sickui/icons/" + style);
+  const mod = await load("sickui-icons/" + style);
   assert.deepEqual(names(mod), [...iconNames].sort());
   if (style === "glossy") for (const name of iconNames) assert.equal(root[name], mod[name]);
   for (const slug of iconSlugs) check(mod[iconName(slug)], new RegExp(style === "pixel" ? `<svg [^>]*data-pixel="${slug}"` : `<svg [^>]*data-drawing="${style}-${slug}"`), style + " " + slug);
-  const one = await load("@sickui/icons/" + style + "/arrowupright");
+  const one = await load("sickui-icons/" + style + "/arrowupright");
   assert.equal(one.ArrowUpRightIcon, mod.ArrowUpRightIcon);
 }
 assert.deepEqual(names(root), [...iconNames].sort());
@@ -36,15 +36,15 @@ assert.match(renderToStaticMarkup(createElement(root.HeartIcon, { size: "1em" })
 console.log("Rendered", iconSlugs.length, "icons in", styleNames.length, "styles");
 
 const loaderSlugs = Object.keys(loaders).sort();
-const all = await load("@sickui/loaders");
+const all = await load("sickui-loaders");
 assert.deepEqual(names(all), loaderSlugs.map((slug) => componentName(loaders[slug])).sort());
 for (const slug of loaderSlugs) {
   const name = componentName(loaders[slug]);
-  const one = await load("@sickui/loaders/" + slug);
+  const one = await load("sickui-loaders/" + slug);
   assert.equal(one[name], all[name]);
   check(all[name], /<canvas /, slug);
 }
-await assert.rejects(import("@sickui/loaders/engine/play" as string));
+await assert.rejects(import("sickui-loaders/engine/play" as string));
 console.log("Rendered", loaderSlugs.length, "loaders");
 
 assert.throws(() => icon("../bad"));

@@ -1,5 +1,5 @@
 {
-  "name": "@sickui/icons",
+  "name": "sickui-icons",
   "version": "0.2.0",
   "description": "900 animated icons for React in ten styles",
   "license": "MIT",
@@ -9,6 +9,8 @@
     "url": "git+https://github.com/wtfdivyansh/sick-ui-motion.git",
     "directory": "packages/icons"
   },
+  "homepage": "https://github.com/wtfdivyansh/sick-ui-motion#readme",
+  "bugs": "https://github.com/wtfdivyansh/sick-ui-motion/issues",
   "files": ["dist"],
   "sideEffects": false,
   "exports": {
