@@ -4,7 +4,7 @@ import { allLines, type Drawing, type Motion, type Shape } from "./drawing";
 import { bared, lifted } from "./bare";
 import { plays } from "./plays";
 import { easing, framesFor, splines } from "./frames";
-import { flat } from "./flat";
+import { flat, tintsOf } from "./flat";
 import { inks } from "./ink";
 import { jelly } from "./jelly";
 import { keyframesOf } from "./keyframes";
@@ -54,6 +54,8 @@ function spreadOf(drawing: Shape[]) {
 }
 
 /** How thick the main lines of an icon are on its 64 by 64 grid. 0 when it has none. */
+/** The parts of an icon in Two tone, with what only shows while it plays. */
+export const tintsFor = (art: Drawing) => tintsOf(drawingFor(art, true));
 export const penOf = (art: Drawing, lines: boolean) => (lines ? LINE : usualWidth(drawingFor(art, false)));
 
 /** `edge` is how far the white paper of a sticker reaches past the drawing, on its 64 by 64 grid. */
@@ -107,7 +109,7 @@ export function scene(art: Drawing, palette: PaletteChoice, animated = true, id 
       if (art.skin === "scribble") return onPage(id, shapes, drawn, size, { lines: true, logo: !spreadOf(drawingFor(art, false)).size });
       return art.paper ? onPaper(id, drawn) : drawn;
     }
-    if (art.skin === "twotone") return flat(shapes, palette, id, stroke);
+    if (art.skin === "twotone") return flat(shapes, palette, id, stroke, art.passing);
     if (art.skin === "jelly") return jelly(shapes, colours, id);
     if (art.skin === "toy") return toy(shapes, colours, id);
     if (art.skin === "scribble") return scribble(shapes, colours, id, size);

@@ -261,7 +261,7 @@ export const loaders: Record<string, LoaderEntry> = Object.fromEntries([
     openBall: { name: "Open ball", about: "One flat ring pulls apart into a ball, then claps shut", no: [261], colours: 2, blur: true },
     opposite: { renderer: "opposite", name: "Opposite", about: "Two rings of dots, two directions", no: [162], colours: 1, ink: true },
     twoHoops: { name: "Two hoops", about: "Two rings turn over in opposite directions and land together", no: [68], colours: 2, ink: true, blur: true },
-    leaningLap: { name: "Leaning lap", about: "Light runs round a ring that lies back, large in front, small behind", no: [66], colours: 1, blur: true, ink: true },
+    leaningLap: { name: "Leaning lap", about: "Light runs round a leaning ring that keeps turning about its middle", no: [66], colours: 1, blur: true, ink: true },
     twist: { name: "Twist", about: "The pulse leaves as one slow arm that turns", no: [53], colours: 1, blur: true, ink: true },
     threeHoops: { name: "Three hoops", about: "Nested rings tumble one after another and settle flat", no: [31], colours: 2, ink: true, blur: true },
     unlace: { name: "Unlace", about: "One ring parts into two that cross, and closes again", no: [30], colours: 2, ink: true, blur: true },

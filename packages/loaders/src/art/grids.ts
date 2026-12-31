@@ -1380,7 +1380,7 @@ export const windIn: Loader = {
             gone = since - 28;
           return [since < 0 ? 0 : gone < 0 ? (since < 3 ? 1 : 0.72) : ([0.5, 0.3, 0.14][gone] ?? 0), 0];
         },
-        { step: 0.439, size: 0.122, glow: 0 },
+        { step: 0.439, size: 0.122 },
       );
     })(),
 };
@@ -1411,7 +1411,7 @@ export const stack: Loader = {
         }
         return [v, 0];
       },
-      { step: 0.439, size: 0.122, glow: 0 },
+      { step: 0.439, size: 0.122 },
     ),
 };
 

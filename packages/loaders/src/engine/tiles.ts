@@ -1,5 +1,5 @@
 import { TAU, abs, clamp, floor, go, hypot, max, min, mix, round01, smooth, tan01, wide } from "./maths";
-import { type Draw, type G, blank, blend, css, shine, units, unlit } from "./paint";
+import { type Draw, type G, blend, css, unlit } from "./paint";
 import { dot } from "./shapes";
 
 /** One tile of a mosaic, of any outline. */
@@ -112,15 +112,11 @@ export const mosaic =
       if (size < 0.02) continue;
       if (v < 0.99 && !e.onlyLit) lay(g, c, size, turn, e.round, unlit(e, tone, 1 - v));
       if (v < 0.02) continue;
-      const colour = blend(e.one, e.two, b > a ? 1 : 0),
-        glow = (v - 0.55) * 0.34 * shine(colour);
-      if (glow > 0.01) lay(g, c, size * 1.22, turn, e.round, css(colour, glow));
+      const colour = blend(e.one, e.two, b > a ? 1 : 0);
       lay(g, c, size, turn, e.round, css(colour, v));
     }
   };
 
-const HAZE = 20;
-let haze: G | undefined;
 /** Lamps of any outline: strong ones in the first colour, those that cool in the second. `at` can also give each colour its own strength. Only what is lit shows. */
 export const lattice =
   (cells: readonly Cell[], at: (k: number) => (c: Cell) => number | readonly [number, number], glow = 0.03): Draw =>
@@ -143,23 +139,10 @@ export const lattice =
         const v = clamp(max(a, b));
         return [v, two ? smooth(-0.25, 0.25, b - a) : smooth(0.95, 0.35, v)] as const;
       });
-    const paint = (l: G, size: number) =>
-      cells.forEach((c, i) => {
-        const [v, h] = on[i];
-        if (v > 0.03) lay(l, c, size, 0, e.round, css(blend(e.one, e.two, h), v));
-      });
-    // The light around the lamps is the same picture, very small and blown up again.
-    const s = (haze ??= blank(HAZE));
-    s.setTransform(1, 0, 0, 1, 0, 0);
-    s.clearRect(0, 0, HAZE, HAZE);
-    units(s, HAZE);
-    paint(s, 1.3);
-    g.save();
-    g.globalAlpha *= 0.3 * max(shine(e.one), shine(e.two));
-    g.imageSmoothingEnabled = true;
-    g.drawImage(s.canvas, -1, -1, 2, 2);
-    g.restore();
-    paint(g, 1);
+    cells.forEach((c, i) => {
+      const [v, h] = on[i];
+      if (v > 0.03) lay(g, c, 1, 0, e.round, css(blend(e.one, e.two, h), v));
+    });
   };
 
 /** Only what lies inside a circle. */

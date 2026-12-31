@@ -49,6 +49,8 @@ export type Drawing = {
   /** Paint it in another material: the drawing is then given names in place of colours. */
   skin?: import("./skin").Skin;
   gesture?: import("./parts").Gesture;
+  /** Two tone: the tints of what is only there while it plays, see `passing.ts`. */
+  passing?: string;
   draw: (ink: Inks, glossy?: boolean) => Shape[];
   /** The same without any movement. Working out how an icon moves takes far longer than drawing it. */
   rest?: (ink: Inks) => Shape[];

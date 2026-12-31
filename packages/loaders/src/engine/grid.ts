@@ -1,5 +1,5 @@
 import { TAU, abs, clamp, floor, go, hypot, max, smooth, wide } from "./maths";
-import { type Draw, type G, blend, css, tint, unlit, shine } from "./paint";
+import { type Draw, type G, blend, css, tint, unlit } from "./paint";
 import { dot, poly, softly } from "./shapes";
 
 const tile = (g: G, x: number, y: number, r: number, soft: boolean) => {
@@ -27,12 +27,6 @@ export const lights =
         }
         if (v > 0.02) {
           const c = blend(e.one, e.two, b > a ? 1 : 0);
-          if (v > 0.55) {
-            g.beginPath();
-            tile(g, x, y, r * size * 1.42, e.round);
-            g.fillStyle = css(c, (v - 0.55) * 0.34 * shine(c));
-            g.fill();
-          }
           g.beginPath();
           tile(g, x, y, r * size, e.round);
           g.fillStyle = css(c, v);
@@ -128,11 +122,6 @@ export const plot =
       }
       if (v > 0.02) {
         const c = blend(e.one, e.two, b > a ? 1 : 0);
-        if (v > 0.55) {
-          path(R * 1.4);
-          g.fillStyle = css(c, (v - 0.55) * 0.34 * shine(c));
-          g.fill();
-        }
         path(R);
         g.fillStyle = css(c, v);
         g.fill();
@@ -178,34 +167,22 @@ export const glide =
 
 /** A small dot matrix: every lamp stands still and the light goes through it. `lit` gives the strength of both colours. */
 export const matrix =
-  (lit: (x: number, y: number, k: number) => readonly [number, number], { step = 0.405, size = 0.113, glow = 0.42 } = {}): Draw =>
+  (lit: (x: number, y: number, k: number) => readonly [number, number], { step = 0.405, size = 0.113 } = {}): Draw =>
   (g, k, e) => {
-    for (const top of [false, true])
-      for (let y = -2; y <= 2; y++)
-        for (let x = -2; x <= 2; x++) {
-          const [p, q] = lit(x, y, k),
-            v = clamp(max(p, q)),
-            c = blend(e.two, e.one, v ? smooth(-0.2, 0.2, p - q) : 0.5),
-            X = x * step,
-            Y = y * step;
-          if (!top) {
-            if (!glow || v < 0.06) continue;
-            const light = g.createRadialGradient(X, Y, size * 0.8, X, Y, size * 2.6);
-            light.addColorStop(0, css(c, v * glow * 0.8 * shine(c)));
-            light.addColorStop(0.4, css(c, v * glow * 0.26 * shine(c)));
-            light.addColorStop(1, css(c, 0));
-            g.fillStyle = light;
-            g.fillRect(X - size * 2.6, Y - size * 2.6, size * 5.2, size * 5.2);
-            continue;
-          }
-          g.beginPath();
-          if (e.round) dot(g, X, Y, size * 1.1);
-          else g.roundRect(X - size, Y - size, size * 2, size * 2, size * 0.2);
-          g.fillStyle = unlit(e, 0.14, 1 - v);
-          g.fill();
-          g.fillStyle = css(c, v);
-          g.fill();
-        }
+    for (let y = -2; y <= 2; y++)
+      for (let x = -2; x <= 2; x++) {
+        const [p, q] = lit(x, y, k),
+          v = clamp(max(p, q)),
+          X = x * step,
+          Y = y * step;
+        g.beginPath();
+        if (e.round) dot(g, X, Y, size * 1.1);
+        else g.roundRect(X - size, Y - size, size * 2, size * 2, size * 0.2);
+        g.fillStyle = unlit(e, 0.14, 1 - v);
+        g.fill();
+        g.fillStyle = css(blend(e.two, e.one, v ? smooth(-0.2, 0.2, p - q) : 0.5), v);
+        g.fill();
+      }
   };
 /** Where a lamp is on the square ring `h` from the middle, 0 to 1 clockwise from the top left corner, or -1. */
 export const onRing = (x: number, y: number, h: number) => {

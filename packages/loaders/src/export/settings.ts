@@ -24,8 +24,6 @@ export type LoaderSettings = {
   finish?: Finish;
   /** How solid its faint parts are, 0 to 1. At 0.5 it is as it was drawn. Left out, it goes by the size. */
   strength?: number;
-  /** How far the whole loader turns in one round, in degrees. */
-  rotate: number;
 };
 
 export const MIN_SIZE = 8;
@@ -37,7 +35,7 @@ export const durationsOf = ({ loader: { beat } }: LoaderEntry) => {
     step = beat >= 5 ? 100 : own % 50 ? 10 : 50;
   return { own, step, min: Math.max(100, Math.round((own * 0.25) / step) * step), max: Math.round((own * 2) / step) * step };
 };
-export const defaults: LoaderSettings = { size: 64, colours: "text", path: false, grid: false, onlyLit: false, bounce: 0, blur: 1, round: false, rotate: 0 };
+export const defaults: LoaderSettings = { size: 64, colours: "text", path: false, grid: false, onlyLit: false, bounce: 0, blur: 1, round: false };
 export const finishes = { lamps: "Phosphor", dither: "Dither", halftone: "Halftone" } satisfies Partial<Record<Finish, string>>;
 const isFinish = (value: string): value is keyof typeof finishes => Object.hasOwn(finishes, value);
 
@@ -51,7 +49,7 @@ export const needsTrack = (entry: LoaderEntry) => entry.path || (entry.grid && !
 export const hasRest = (entry: LoaderEntry, { path, grid, onlyLit }: Pick<LoaderSettings, "path" | "grid" | "onlyLit">) => !!((entry.rest && !(canHide(entry) && onlyLit)) || (entry.path && path) || (entry.grid && grid));
 
 /** Its name in an install command. Whatever is not as usual is written behind it. */
-export function itemName({ slug, ...entry }: LoaderEntry, { size, colours, path, grid, rest, onlyLit, duration, ease, bounce, blur, round, finish, strength, rotate }: LoaderSettings) {
+export function itemName({ slug, ...entry }: LoaderEntry, { size, colours, path, grid, rest, onlyLit, duration, ease, bounce, blur, round, finish, strength }: LoaderSettings) {
   const parts = [slug, `s${size}`];
   if (Array.isArray(colours)) parts.push(`c${colours.map((colour) => (colour === "currentColor" ? "text" : colour.replace("#", ""))).join("-")}`);
   else if (colours !== defaults.colours) parts.push(colours);
@@ -66,7 +64,6 @@ export function itemName({ slug, ...entry }: LoaderEntry, { size, colours, path,
   if (entry.round && round) parts.push("round");
   if (entry.finish && finish && finish !== entry.finish) parts.push(finish);
   if (strength !== undefined) parts.push(`strong${Math.round(strength * 100)}`);
-  if (rotate) parts.push(`turn${rotate}`);
   return parts.join("_");
 }
 
@@ -76,13 +73,12 @@ export function parseItem(name: string): { entry: LoaderEntry; settings: LoaderS
   if (!Object.hasOwn(loaders, slug)) return null;
   const settings = { ...defaults };
   for (const part of parts) {
-    const [, key, digits] = /^(s|t|b|bounce|strong|turn)(\d{1,5})$/.exec(part) ?? [];
+    const [, key, digits] = /^(s|t|b|bounce|strong)(\d{1,5})$/.exec(part) ?? [];
     if (key === "s") settings.size = Number(digits);
     else if (key === "t") settings.duration = Number(digits);
     else if (key === "b") settings.blur = Number(digits) / 100;
     else if (key === "bounce") settings.bounce = Number(digits) / 100;
     else if (key === "strong") settings.strength = Number(digits) / 100;
-    else if (key === "turn") settings.rotate = Number(digits);
     else if (part === "path") settings.path = true;
     else if (part === "grid") settings.grid = true;
     else if (part === "lit") settings.onlyLit = true;
@@ -97,7 +93,7 @@ export function parseItem(name: string): { entry: LoaderEntry; settings: LoaderS
       settings.ease = [x1, y1, x2, y2];
     } else return null;
   }
-  const { size, duration = 1000, bounce, blur, strength = 0, rotate } = settings;
-  if (size < MIN_SIZE || size > MAX_SIZE || duration < 100 || bounce > 1 || blur > MAX_BLUR || strength > 1 || rotate > 360) return null;
+  const { size, duration = 1000, bounce, blur, strength = 0 } = settings;
+  if (size < MIN_SIZE || size > MAX_SIZE || duration < 100 || bounce > 1 || blur > MAX_BLUR || strength > 1) return null;
   return { entry: loaders[slug], settings };
 }

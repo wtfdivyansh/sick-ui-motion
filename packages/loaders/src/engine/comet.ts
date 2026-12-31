@@ -1,5 +1,5 @@
-import { PI, TAU, atan2, hypot, max, min, mix, round, smooth } from "./maths";
-import { type Draw, type G, blend, css, layer, tint, shine } from "./paint";
+import { PI, atan2, hypot, max, min, mix, round, smooth } from "./maths";
+import { type Draw, type G, blend, css, layer, tint } from "./paint";
 
 export type Point = readonly [x: number, y: number, size?: number];
 export type Comet = {
@@ -174,17 +174,6 @@ export const comet =
           }
         }
       };
-      if (fade > 0.3) {
-        const r = width * big * 2.4,
-          glow = g.createRadialGradient(xs[0], ys[0], 0, xs[0], ys[0], r),
-          c = dye(0);
-        glow.addColorStop(0.25, css(c, 0.24 * fade * shine(c)));
-        glow.addColorStop(1, css(c, 0));
-        g.fillStyle = glow;
-        g.beginPath();
-        g.arc(xs[0], ys[0], r, 0, TAU);
-        g.fill();
-      }
       layer(g, paint);
     }
   };

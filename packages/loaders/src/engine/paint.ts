@@ -1,4 +1,4 @@
-import { ceil, floor, max, mix, mod, round, smooth, wide } from "./maths";
+import { ceil, floor, max, mix, mod, round, wide } from "./maths";
 
 // Plain 2D canvas, no WebGL. Everything is drawn in a square from -1 to 1, x to the right and y down.
 export type G = CanvasRenderingContext2D;
@@ -41,8 +41,6 @@ export type Loader = {
 
 /** A colour as CSS, with how strong it is. */
 export const css = (c: Rgb, a = 1) => `rgba(${c[0]},${c[1]},${c[2]},${a < 0.004 ? 0 : a > 1 ? 1 : a.toFixed(3)})`;
-/** How much a colour glows: bright ones do, black doesn't. It goes by the colour alone, so it looks the same on any page. */
-export const shine = (c: Rgb) => smooth(0.08, 0.4, (c[0] * 0.3 + c[1] * 0.59 + c[2] * 0.11) / 255);
 /** What isn't lit: a pale tone of the text, or a colour of its own. Nothing at all, if only what is lit may show. */
 export const unlit = (e: Env, tone: number, v = 1) => (e.onlyLit ? "transparent" : e.rest ? css(e.rest, v) : css(e.ink, tone * v));
 export const blend = (a: Rgb, b: Rgb, k: number): Rgb => [round(mix(a[0], b[0], k)), round(mix(a[1], b[1], k)), round(mix(a[2], b[2], k))];

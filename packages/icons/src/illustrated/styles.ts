@@ -1,3 +1,4 @@
+import { passing } from "./passing";
 import { bare, perform, reboil, type Manner } from "./acting";
 import { group, type Drawing, type Shape } from "./drawing";
 import type { Inks } from "./ink";
@@ -37,6 +38,7 @@ export function styledDrawing(name: string, base: Drawing, style: Exclude<IconSt
     paper,
     style,
     ...(style !== "sketch" && style !== "glossy" && { skin: style }),
+    ...(style === "twotone" && passing[name] && { passing: passing[name] }),
     rest(ink) {
       const parts = base.draw(coloursOf(ink), !paper), story = stories[name];
       return seated(typeof story === "object" && "tracks" in story ? atRest(parts, story, manner) : parts.map(bare));

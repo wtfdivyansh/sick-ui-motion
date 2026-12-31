@@ -1,6 +1,6 @@
 import { type Point } from "./comet";
-import { PI, TAU, abs, ceil, clamp, cos, exp, floor, hypot, max, min, mix, sin, smooth, sqrt } from "./maths";
-import { type Draw, type Env, type G, keepSurface, css, tint, shine } from "./paint";
+import { PI, abs, ceil, clamp, cos, exp, floor, hypot, max, min, mix, sin, smooth, sqrt } from "./maths";
+import { type Draw, type Env, type G, keepSurface, tint } from "./paint";
 
 /** A drop, or with a second end a drop pulled long. h is its colour in the palette, v how strong its light is. */
 export type Bit = {
@@ -15,7 +15,6 @@ export type Bit = {
   v?: number;
   V?: number;
   /** Pieces of one body share a number: they meet without swelling. */ of?: number;
-  /** Shines a little, if its colour is a bright one. */ glow?: boolean;
 };
 export type Fluid = {
   bits: (k: number, e: Env) => Bit[];
@@ -164,18 +163,6 @@ export const fluid =
         C[2][o] = B / sum;
         C[3][o] = V / sum;
       }
-    for (const b of all)
-        if (b.glow) {
-          const r = b.r * 2.3,
-            l = g.createRadialGradient(b.x, b.y, 0, b.x, b.y, r),
-            c = tint(e, b.h ?? 0);
-          l.addColorStop(0.25, css(c, 0.22 * shine(c)));
-          l.addColorStop(1, css(c, 0));
-          g.fillStyle = l;
-          g.beginPath();
-          g.arc(b.x, b.y, r, 0, TAU);
-          g.fill();
-        }
     const { s, data } = plate(side),
       out = data.data,
       px = N / side,
@@ -313,7 +300,6 @@ export const tail =
           v: v(i),
           V: v(i + 1),
           of: n + 1,
-          glow: i === 0,
         });
       }
       if (beads)

@@ -1,5 +1,5 @@
 import { clamp, floor, hypot, max, min, mix, round, smooth, sqrt, wide } from "./maths";
-import { type Draw, type Finish, type G, keepSurface, blank, blend, css, layer, units, unlit, shine } from "./paint";
+import { type Draw, type Finish, type G, keepSurface, blank, blend, css, layer, units, unlit } from "./paint";
 import { type Outline, dot } from "./shapes";
 
 const ORDER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
@@ -48,9 +48,9 @@ export const on =
       for (let m = 3; m > 0; m--) layer(s, (l) => draw(l, k - (glow * m * wide(e.blur)) / 3, old), min(1, 0.3 + 0.7 * e.blur) * 0.5 * (1 - m / 4) ** 1.3);
     }
     draw(s, k, e);
-    const big = (l: G, from: CanvasImageSource, soft = false) => {
+    const big = (l: G, from: CanvasImageSource) => {
       l.setTransform(1, 0, 0, 1, 0, 0);
-      l.imageSmoothingEnabled = soft;
+      l.imageSmoothingEnabled = false;
       l.drawImage(from, 0, 0, side, side);
     };
     if (finish === "squares") {
@@ -65,10 +65,6 @@ export const on =
       g.restore();
     }
     if (finish === "lamps" || finish === "squares") {
-      g.save();
-      g.globalAlpha = (finish === "lamps" ? 0.34 : 0.16) * shine(e.one);
-      big(g, s.canvas, true);
-      g.restore();
       layer(g, (l) => {
         big(l, s.canvas);
         l.globalCompositeOperation = "destination-in";

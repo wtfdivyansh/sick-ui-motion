@@ -1,6 +1,6 @@
 import { type Comet } from "./comet";
-import { TAU, abs, ceil, clamp, exp, hypot, max, min, mix, smooth, sqrt, wide } from "./maths";
-import { type Draw, type G, keepSurface, blank, blend, css, shine } from "./paint";
+import { abs, ceil, clamp, exp, hypot, max, min, mix, smooth, sqrt, wide } from "./maths";
+import { type Draw, type G, keepSurface, blank } from "./paint";
 
 /** Distances and colours are worked out on a coarse grid. Pixels are then filled in between, and only those near an edge cost anything. */
 const FIELD = 26,
@@ -245,17 +245,6 @@ export const stream =
         h /= all;
         for (let c = 0; c < 3; c++) TINT[c][o] = e.one[c] + (e.two[c] - e.one[c]) * h;
         TINT[3][o] = level;
-      }
-    for (const t of tails) {
-        const r = width * t.big * 2.2,
-          glow = g.createRadialGradient(t.x[0], t.y[0], 0, t.x[0], t.y[0], r),
-          c = blend(e.one, e.two, t.h);
-        glow.addColorStop(0.25, css(c, 0.2 * shine(c)));
-        glow.addColorStop(1, css(c, 0));
-        g.fillStyle = glow;
-        g.beginPath();
-        g.arc(t.x[0], t.y[0], r, 0, TAU);
-        g.fill();
       }
     sum.fill(0);
     press(sum, side, 1, true);

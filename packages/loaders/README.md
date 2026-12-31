@@ -16,7 +16,7 @@ export function Loading() {
 
 Import as many as you like from `sickui-loaders`. They share one small drawing engine. For a single file, use `sickui-loaders/breathe`. The types `Loader` and `LoaderProps` are exported too.
 
-Each loader accepts a `ref`, canvas props, size in pixels, colours and duration in milliseconds. `rotate` turns the whole loader by that many degrees in every round. Other options depend on the artwork. The canvas pauses off screen.
+Each loader accepts a `ref`, canvas props, size in pixels, colours and duration in milliseconds. Other options depend on the artwork. The canvas pauses off screen.
 
 ## Export from the repository
 

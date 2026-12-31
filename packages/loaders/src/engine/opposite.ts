@@ -12,13 +12,9 @@ export const oppositeDots = [[12, 0.84, 1], [7, 0.46, -1]].flatMap(([count, radi
 export const oppositeLight = (age: number) => min(1, 1.3 * mix(0.16, 1, (1 - age) ** 1.8));
 
 export const oppositeCSS = `@keyframes sick-opposite { from { opacity: 0 } to { opacity: 1 } }
-@keyframes sick-turn { to { rotate: 360deg } }
-[data-opposite] { animation: sick-turn 0s linear infinite; }
 [data-opposite] circle { animation-name: sick-opposite; animation-iteration-count: infinite; }
-[data-opposite][data-paused], [data-opposite][data-offscreen], [data-opposite][data-paused] circle, [data-opposite][data-offscreen] circle { animation-play-state: paused; }
-@media (prefers-reduced-motion: reduce) { [data-opposite], [data-opposite] circle { animation: none !important; } }`;
-/** How long a whole turn takes, for one that turns so many degrees in every round. */
-export const turnTime = (duration: number, rotate: number) => (rotate ? (duration * 360) / rotate : 0) + "ms";
+[data-opposite][data-paused] circle, [data-opposite][data-offscreen] circle { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { [data-opposite] circle { animation: none; } }`;
 
 /** Compile the fade once. In the common linear case, every dot uses the same
  * fade with a different delay. A custom curve warps the entire lap together. */

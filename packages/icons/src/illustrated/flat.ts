@@ -321,9 +321,18 @@ export function flatMask(drawing: Shape[], solid = false, pale = solid ? "#fffff
   return lay(drawing);
 }
 
-export function flat(drawing: Shape[], palette: PaletteChoice, id: string, by = 1): Shape[] {
-  const { leaves, all } = plan(drawing);
+/** `passing` has the tints of what is only there while the icon plays, see `passing.ts`. */
+function tinted(drawing: Shape[], passing?: string) {
+  const { leaves, all } = plan(drawing), extras = all.filter((leaf) => leaf.extra);
   settle(all);
+  if (passing?.length === extras.length) extras.forEach((leaf, i) => ([leaf.tint, leaf.step] = [(+passing[i] % 2) as Tint, +passing[i] > 1]));
+  return { leaves, all };
+}
+/** Every part as Two tone paints it, for the script that works out `passing.ts`. */
+export const tintsOf = (drawing: Shape[]) => tinted(drawing).all.map(({ extra, tint, step, twin, shape, hue }) => ({ extra, tint: tint + (step ? 2 : 0), held: !!twin || shape.flat?.tint !== undefined, kind: `${shape.tag} ${hue} ${shape.attrs.fill === "none"}` }));
+
+export function flat(drawing: Shape[], palette: PaletteChoice, id: string, by = 1, passing?: string): Shape[] {
+  const { leaves, all } = tinted(drawing, passing);
   const weight = new Map<Hue, number>();
   for (const { hue, box, extra } of all) if (!extra) weight.set(hue, (weight.get(hue) ?? 0) + area(box) * (hue === "paper" || hue === "slate" ? 0.2 : 1));
   const lead = [...weight].sort((a, b) => b[1] - a[1])[0]?.[0] ?? "blue";

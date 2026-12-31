@@ -28,7 +28,7 @@ function lengthen(it: Trodden, draw: Draw, beats: number, e: Env, now: number) {
   }
   if (remaining <= 0) return;
   it.at = now;
-  // Black doesn't glow, so the path is as wide as what moves along it and no wider.
+  // Only the shape counts here, so one colour does.
   const bare: Env = { ...e, one: NONE, two: NONE, all: e.all.map(() => NONE), onlyLit: true, dark: false, blur: 0 },
     from = performance.now();
   // Four rounds, each in between the ones before, so that the first already gives the shape.

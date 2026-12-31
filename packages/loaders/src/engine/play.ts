@@ -26,8 +26,6 @@ export type Look = {
   finish?: Finish;
   /** How solid its faint parts are, 0 to 1. At 0.5 it is as it was drawn. Left out, it goes by the size: the smaller, the stronger. */
   strength?: number;
-  /** How far the whole loader turns in one round, in degrees. 0 keeps it upright. */
-  rotate?: number;
 };
 /** Drawn smaller than this, small parts blur into each other. So a small loader is this one, shrunk: the same picture with every part in it. */
 const FULL = 64;
@@ -172,8 +170,6 @@ export function play(canvas: HTMLCanvasElement, loader: Loader, track?: PaintTra
     shown = 0,
     pose = -1,
     lane = 0,
-    angle = 0,
-    faced = 0,
     lap: Lap | undefined;
 
   function wake() {
@@ -210,7 +206,7 @@ export function play(canvas: HTMLCanvasElement, loader: Loader, track?: PaintTra
     if (event.propertyName === "color" && event.target instanceof Element && event.target.contains(canvas)) wake();
   }
   function step(gone: number, now: number, even: boolean) {
-    const { size, colors, path, grid, rest: empty, onlyLit, duration = loader.beat * 1000, ease: curve, bounce, blur, round, strength = strengthAt(size), rotate = 0 } = look!,
+    const { size, colors, path, grid, rest: empty, onlyLit, duration = loader.beat * 1000, ease: curve, bounce, blur, round, strength = strengthAt(size) } = look!,
       still = calm.matches,
       frozen = still || duration === Infinity,
       small = size < FULL,
@@ -220,9 +216,6 @@ export function play(canvas: HTMLCanvasElement, loader: Loader, track?: PaintTra
       clock.at = (clock.at + (gone * 1000) / duration) % loader.beats;
       clock.frame = now;
     }
-    // The browser turns the finished picture, so every loader can do it and what was drawn once is still good.
-    angle = still || !rotate ? 0 : (angle + ((gone * 1000) / duration) * rotate) % 360;
-    if (angle !== faced) canvas.style.rotate = (faced = angle) ? `${angle.toFixed(2)}deg` : "";
     // On a 120 Hz screen a small one moves less than half a pixel a frame. Every other one is enough.
     if (small && !frozen && checked > 0 && now - shown < 10) return;
     shown = now;

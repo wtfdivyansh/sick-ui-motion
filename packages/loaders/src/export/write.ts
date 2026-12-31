@@ -1,5 +1,5 @@
 import { coloursOf } from "../colours";
-import { oppositeCSS, oppositeDrawing, turnTime } from "../engine/opposite";
+import { oppositeCSS, oppositeDrawing } from "../engine/opposite";
 import type { LoaderEntry } from "../gallery";
 import { canHide, durationsOf, hasRest, canBlur, needsTrack, type LoaderSettings } from "./settings";
 
@@ -11,9 +11,9 @@ export type Format = keyof typeof formats;
 export const componentName = ({ id }: LoaderEntry) => `${id[0].toUpperCase()}${id.slice(1)}Loader`;
 export const fileName = ({ slug }: LoaderEntry, format: Format) => `${slug}-loader.${format === "react" ? "tsx" : "html"}`;
 
-function lookOf(entry: LoaderEntry, { size, colours, path, grid, rest, onlyLit, duration, ease, bounce, blur, round, finish, strength, rotate }: LoaderSettings) {
+function lookOf(entry: LoaderEntry, { size, colours, path, grid, rest, onlyLit, duration, ease, bounce, blur, round, finish, strength }: LoaderSettings) {
   const colors = `[${coloursOf(entry, colours).map((colour) => `"${colour}"`).join(", ")}]`;
-  return { size, colors, path: !!entry.path && path, grid: !!entry.grid && grid, rest: hasRest(entry, { path, grid, onlyLit }) ? rest : undefined, onlyLit: canHide(entry) && onlyLit, duration: duration ?? durationsOf(entry).own, ease: ease && `[${ease.join(", ")}]`, bounce: entry.bounce ? bounce : 0, blur: canBlur(entry, finish) ? blur : 1, round: !!entry.round && round, finish: entry.finish && (finish ?? entry.finish), strength, rotate };
+  return { size, colors, path: !!entry.path && path, grid: !!entry.grid && grid, rest: hasRest(entry, { path, grid, onlyLit }) ? rest : undefined, onlyLit: canHide(entry) && onlyLit, duration: duration ?? durationsOf(entry).own, ease: ease && `[${ease.join(", ")}]`, bounce: entry.bounce ? bounce : 0, blur: canBlur(entry, finish) ? blur : 1, round: !!entry.round && round, finish: entry.finish && (finish ?? entry.finish), strength };
 }
 
 /** One file that works on its own, with nothing to install. */
@@ -23,7 +23,7 @@ export function writeLoader(entry: LoaderEntry, settings: LoaderSettings, format
 }
 
 function react(entry: LoaderEntry, settings: LoaderSettings, source: string) {
-  const { size, colors, path, grid, rest, onlyLit, duration, ease, bounce, blur, round, finish, strength, rotate } = lookOf(entry, settings);
+  const { size, colors, path, grid, rest, onlyLit, duration, ease, bounce, blur, round, finish, strength } = lookOf(entry, settings);
   const name = componentName(entry);
   const some = entry.colours === 1 ? "One CSS colour" : `Up to ${entry.colours} CSS colours`;
   const props: [name: string, about: string, type: string, value?: string][] = [
@@ -41,7 +41,6 @@ function react(entry: LoaderEntry, settings: LoaderSettings, source: string) {
   if (entry.round) props.push(["round", "Round tiles in place of square ones.", "boolean", String(round)]);
   if (finish) props.push(["finish", "How the dots are printed.", '"lamps" | "dither" | "halftone"', `"${finish}"`]);
   props.push(["strength", "How solid its faint parts are, 0 to 1. At 0.5 it is as it was drawn. Left out, it goes by the size: the smaller, the stronger.", "number", strength === undefined ? undefined : String(strength)]);
-  props.push(["rotate", "How far the whole loader turns in one round, in degrees. 0 keeps it upright.", "number", String(rotate)]);
   const own = props.map(([prop]) => prop);
   const look = [...own, ...(entry.blur ? [] : ["blur: 1"]), ...(entry.round ? [] : ["round: false"])].join(", ");
   return `"use client";
@@ -75,13 +74,13 @@ export function ${name}({ ${props.map(([prop, , , value]) => (value === undefine
 }
 
 function html(entry: LoaderEntry, settings: LoaderSettings, source: string) {
-  const { size, colors, path, grid, rest, onlyLit, duration, ease, bounce, blur, round, finish, strength, rotate } = lookOf(entry, settings);
+  const { size, colors, path, grid, rest, onlyLit, duration, ease, bounce, blur, round, finish, strength } = lookOf(entry, settings);
   return `<!-- ${entry.name}. "currentColor" is the colour of the text around it. -->
 <canvas role="img" aria-label="Loading" style="width: ${size}px; height: ${size}px"></canvas>
 
 <script>
 (() => {
-  const look = { size: ${size}, colors: ${colors}, duration: ${duration}, ${rest ? `rest: "${rest}", ` : ""}${path ? "path: true, " : ""}${grid ? "grid: true, " : ""}${onlyLit ? "onlyLit: true, " : ""}${ease ? `ease: ${ease}, ` : ""}${bounce ? `bounce: ${bounce}, ` : ""}blur: ${blur}, round: ${round}${finish ? `, finish: "${finish}"` : ""}${strength === undefined ? "" : `, strength: ${strength}`}${rotate ? `, rotate: ${rotate}` : ""} };
+  const look = { size: ${size}, colors: ${colors}, duration: ${duration}, ${rest ? `rest: "${rest}", ` : ""}${path ? "path: true, " : ""}${grid ? "grid: true, " : ""}${onlyLit ? "onlyLit: true, " : ""}${ease ? `ease: ${ease}, ` : ""}${bounce ? `bounce: ${bounce}, ` : ""}blur: ${blur}, round: ${round}${finish ? `, finish: "${finish}"` : ""}${strength === undefined ? "" : `, strength: ${strength}`} };
 
 ${source.replace(/^(?=.)/gm, "  ")}
 
@@ -92,12 +91,12 @@ ${source.replace(/^(?=.)/gm, "  ")}
 }
 
 function oppositeExport(entry: LoaderEntry, settings: LoaderSettings, format: Format, source: LoaderSource) {
-  const { size, duration, colors, ease, strength, rotate } = lookOf(entry, settings);
+  const { size, duration, colors, ease, strength } = lookOf(entry, settings);
   const name = componentName(entry);
   if (format === "html") {
     const color = coloursOf(entry, settings.colours)[0] ?? "currentColor";
     const marks = oppositeDrawing(size, duration, strength, settings.ease);
-    return `<svg role="img" aria-label="Loading" data-opposite="" viewBox="-1 -1 2 2" width="${size}" height="${size}" fill="${color}"${rotate ? ` style="animation-duration: ${turnTime(duration, rotate)}"` : ""}>
+    return `<svg role="img" aria-label="Loading" data-opposite="" viewBox="-1 -1 2 2" width="${size}" height="${size}" fill="${color}">
   <style>${oppositeCSS}</style>
 ${marks.map(({ cx, cy, r, opacity, style }) => `  <circle cx="${cx}" cy="${cy}" r="${r}" opacity="${opacity}" style="animation-duration: ${style.animationDuration}; animation-delay: ${style.animationDelay}; animation-timing-function: ${style.animationTimingFunction}" />`).join("\n")}
 </svg>
@@ -121,17 +120,15 @@ export type ${name}Props = ComponentPropsWithoutRef<"svg"> & {
   duration?: number;
   ease?: Curve;
   strength?: number;
-  /** How far the whole loader turns in one round, in degrees. 0 keeps it upright. */
-  rotate?: number;
 };
 
-export function ${name}({ size = ${size}, colors = ${colors}, duration = ${duration}, ease${ease ? " = " + ease : ""}, strength${strength === undefined ? "" : " = " + strength}, rotate = ${rotate}, style, ...props }: ${name}Props) {
+export function ${name}({ size = ${size}, colors = ${colors}, duration = ${duration}, ease${ease ? " = " + ease : ""}, strength${strength === undefined ? "" : " = " + strength}, style, ...props }: ${name}Props) {
   const svg = useRef<SVGSVGElement>(null);
   const dots = useMemo(() => oppositeDrawing(size, duration, strength, ease), [size, duration, strength, ease]);
   useEffect(() => observeOpposite(svg.current!), []);
   return (
     <svg ref={svg} data-opposite="" role="img" aria-label="Loading" viewBox="-1 -1 2 2"
-      fill={colors[0] ?? "currentColor"} {...props} style={{ width: size, height: size, animationDuration: turnTime(duration, rotate), ...style }}>
+      fill={colors[0] ?? "currentColor"} {...props} style={{ width: size, height: size, ...style }}>
       <style>{oppositeCSS}</style>
       {dots.map((mark, i) => <circle key={i} {...mark} />)}
     </svg>

@@ -88,7 +88,6 @@ export function loaderSource(id: string): LoaderSource {
   if (entry.renderer === "opposite") {
     follow(starts.get("oppositeDrawing")!);
     follow(starts.get("oppositeCSS")!);
-    follow(starts.get("turnTime")!);
     follow(starts.get("observeOpposite")!);
   } else {
     follow(starts.get(id)!);

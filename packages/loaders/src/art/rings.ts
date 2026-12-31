@@ -67,16 +67,19 @@ export const twoHoops: Loader = {
     ),
 };
 
-/** Light runs round a ring that lies back, large in front, small behind */
+/** Light runs round a ring that lies back, and the ring itself never stops turning about its middle */
 export const leaningLap: Loader = {
   beat: 1.25,
-  beats: 1,
+  // four laps of the light to one turn of the ring
+  beats: 4,
   still: 0.45,
   make: () =>
     smear(
       (g, k, e) => {
         // what is in front comes out larger, so the middle of the ring lies a little low
         g.save();
+        // level in the still picture
+        g.rotate(((k - 0.45) / 4) * TAU);
         g.translate(0, -0.14);
         for (let i = 0; i < 12; i++) bead(g, e, onHoop(0.82, i / 12, 0, 1.02), 0.105, min(1, 1.3 * mix(0.16, 1, (1 - part(k - i / 12)) ** (1.6 * cools()))));
         g.restore();
