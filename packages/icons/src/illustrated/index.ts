@@ -14,6 +14,7 @@ import { agents } from "./agents";
 import { making } from "./making";
 import { models } from "./models";
 import { asking } from "./asking";
+import { brands } from "./brands";
 import { freshDrawings } from "../fresh";
 import { states } from "./states";
 import { things } from "./things";
@@ -45,7 +46,7 @@ const previous = Object.fromEntries(
   Object.entries(pixelIcons).map(([name, art]) => [name, { label: art.label, draw: motifs[name] }])
 );
 /** What websites and apps reach for most often. */
-export const web = { ...arrows, ...states, ...security, ...network, ...sounds, ...clever, ...papers, ...layout, ...people, ...business, ...talk, ...coding, ...agents, ...making, ...models, ...asking, ...things, ...data, ...freshDrawings };
+export const web = { ...arrows, ...states, ...security, ...network, ...sounds, ...clever, ...papers, ...layout, ...people, ...business, ...talk, ...coding, ...agents, ...making, ...models, ...asking, ...brands, ...things, ...data, ...freshDrawings };
 export const general = { ...organize, ...social, ...editing, ...utilities };
 export const originals: Record<string, Drawing> = { ...actions, ...glass, ...marker, ...sketch, ...studio, ...daily, ...general, ...web };
 export const drawings: Record<string, Drawing> = { ...originals, ...previous };

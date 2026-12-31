@@ -1,28 +1,34 @@
 import { copyFileSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
-import { galleryIcons } from "../packages/icons/src/gallery";
+import { icons, logos } from "../packages/icons/src/gallery";
 import { loaders } from "../packages/loaders/src/gallery";
-import { icon, loader } from "./artwork";
+import { icon, loader, logo } from "./artwork";
+import { logoName, logoSlug, logoTitle } from "./logo-names";
 
-const catalogs = { icons: galleryIcons, loaders };
+const catalogs = {
+  icons: { slugs: Object.keys(icons), title: (slug: string) => icons[slug].label, write: icon, prefix: "icon-" },
+  logos: { slugs: Object.keys(logos).map(logoSlug), title: (slug: string) => logoTitle(slug + "logo"), write: (slug: string) => logo(slug + "logo", logoName(slug + "logo")), prefix: "logo-" },
+  loaders: { slugs: Object.keys(loaders), title: (slug: string) => loaders[slug].name, write: loader, prefix: "loader-" },
+};
 const json = (file: string, data: unknown) => writeFileSync(file, JSON.stringify(data, null, 2) + "\n");
-for (const kind of ["icons", "loaders"] as const) {
+for (const kind of ["icons", "logos", "loaders"] as const) {
+  const { slugs, title: titleOf, write, prefix } = catalogs[kind];
   const base = "packages/" + kind;
   const dir = base + "/generated";
   const registry = "registry/" + kind;
   for (const path of [dir, registry]) rmSync(path, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
   mkdirSync(registry, { recursive: true });
-  copyFileSync("LICENSE", base + "/LICENSE");
+  // the logos have terms of their own
+  if (kind !== "logos") copyFileSync("LICENSE", base + "/LICENSE");
   const index: string[] = [];
   const catalog = [];
-  for (const slug of Object.keys(catalogs[kind]).sort()) {
+  for (const slug of slugs.sort()) {
     if (!/^[a-z0-9-]+$/.test(slug)) throw new Error("Invalid slug " + slug);
-    const isIcon = kind === "icons";
-    const title = isIcon ? galleryIcons[slug].label : loaders[slug].name;
-    const content = isIcon ? icon(slug) : loader(slug);
+    const title = titleOf(slug);
+    const content = write(slug);
     const component = content.match(/export function (\w+)\(/)?.[1];
     if (!component) throw new Error("Missing export for " + slug);
-    const name = (isIcon ? "icon-" : "loader-") + slug;
+    const name = prefix + slug;
     const path = kind + "/" + name + ".tsx";
     writeFileSync(dir + "/" + slug + ".tsx", content);
     index.push('export * from "./' + slug + '.js";');

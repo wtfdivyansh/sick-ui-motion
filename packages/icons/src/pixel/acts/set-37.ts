@@ -3,6 +3,7 @@ import { d, disc, s } from "../art/kit";
 import { sweep } from "./shapes";
 
 export const set37: Record<string, Act> = {
+  elevenlabslogo: { tracks: { a: "@c 0|2 h.5 cut|4 h1.25 cut|6 h.75 cut|8 h.25 cut|10 h1.25 cut|12 h.5 cut|14 h1 cut|16", b: "@c 0|2 h1.25 cut|4 h.5 cut|6 h1.25 cut|8 h.75 cut|10 h.25 cut|12 h1.25 cut|14 h1 cut|16" } },
   clock: { fx: "ring 14 8,8 sapphire 9", tracks: { long: sweep(0, 3, 7, 7, 2, 14, 720, 1), short: sweep(120, 2, 7, 7, 2, 14, 360, 1), "rim face long+ short+ pin": "0|14 x1|15 x-1|16|20" } },
   lightning: { fx: "hit 6 5,13 6 | dust 8 5,15 4", tracks: { a: "@t 0|2 y-2 s0|4 b.5 y-1 cut !|6 b1 y1 cut !|8 l1|10|12 l1|14|18" } },
   wrench: { fx: "bits 8 13,3 gold 4 | hit 14 13,3 gold 4", extra: { _nut: disc("gold", 10, 1, 5) }, tracks: { _nut: "@12.5,3.5 2|6 r30 cut|8|10 r30 cut|12|14 !|16", a: "@12.5,3.5 0|2 x-1 y1|4|6 r20 cut|8 r40 cut|10 r20 cut|12 r40 cut|14|18" } },

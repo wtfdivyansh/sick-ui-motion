@@ -31,6 +31,11 @@ import { set28 } from "./set-28";
 import { set29 } from "./set-29";
 import { set30 } from "./set-30";
 import { set31 } from "./set-31";
+import { set32 } from "./set-32";
+import { set33 } from "./set-33";
+import { set34 } from "./set-34";
+import { set35 } from "./set-35";
+import { set36 } from "./set-36";
 import { set37 } from "./set-37";
 import { set38 } from "./set-38";
 import { set39 } from "./set-39";
@@ -68,4 +73,4 @@ import { set70 } from "./set-70";
 import { set71 } from "./set-71";
 
 /** How every pixel icon moves, by its name in the gallery. */
-export const acts: Record<string, Act> = { ...set01, ...set02, ...set03, ...set04, ...set05, ...set06, ...set07, ...set08, ...set09, ...set10, ...set11, ...set12, ...set13, ...set14, ...set15, ...set16, ...set17, ...set18, ...set19, ...set20, ...set21, ...set22, ...set23, ...set24, ...set25, ...set26, ...set27, ...set28, ...set29, ...set30, ...set31, ...set37, ...set38, ...set39, ...set40, ...set41, ...set42, ...set43, ...set44, ...set45, ...set46, ...set47, ...set48, ...set49, ...set50, ...set51, ...set52, ...set53, ...set54, ...set55, ...set56, ...set57, ...set58, ...set59, ...set60, ...set61, ...set62, ...set63, ...set64, ...set65, ...set66, ...set67, ...set68, ...set69, ...set70, ...set71, ...freshActs };
+export const acts: Record<string, Act> = { ...set01, ...set02, ...set03, ...set04, ...set05, ...set06, ...set07, ...set08, ...set09, ...set10, ...set11, ...set12, ...set13, ...set14, ...set15, ...set16, ...set17, ...set18, ...set19, ...set20, ...set21, ...set22, ...set23, ...set24, ...set25, ...set26, ...set27, ...set28, ...set29, ...set30, ...set31, ...set32, ...set33, ...set34, ...set35, ...set36, ...set37, ...set38, ...set39, ...set40, ...set41, ...set42, ...set43, ...set44, ...set45, ...set46, ...set47, ...set48, ...set49, ...set50, ...set51, ...set52, ...set53, ...set54, ...set55, ...set56, ...set57, ...set58, ...set59, ...set60, ...set61, ...set62, ...set63, ...set64, ...set65, ...set66, ...set67, ...set68, ...set69, ...set70, ...set71, ...freshActs };

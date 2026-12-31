@@ -2,8 +2,9 @@ import { stage, type Staged } from "./act";
 import { loaders } from "../fresh/loaders";
 import { acts } from "./acts";
 import { alone, coloured, draw, shared } from "./draw";
-import { pixelIcons, sprites } from "./icons";
+import { pixelIcons } from "./icons";
 import { apart, paletteFor, type PaletteChoice, type Ramps } from "./palettes";
+import { sprites } from "./sprites";
 import type { Material } from "./types";
 
 const kept = new Map<string, Staged>();

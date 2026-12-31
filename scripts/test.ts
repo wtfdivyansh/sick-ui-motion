@@ -1,12 +1,13 @@
 import assert from "node:assert/strict";
 import { createElement, type ComponentType } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { galleryIcons } from "../packages/icons/src/gallery";
+import { icons, logos } from "../packages/icons/src/gallery";
 import { styleNames } from "../packages/icons/src/illustrated/styles";
 import { loaders } from "../packages/loaders/src/gallery";
 import { componentName } from "../packages/loaders/src/export/write";
 import { icon, loader } from "./artwork";
 import { iconName } from "./icon-names";
+import { logoName, logoSlug } from "./logo-names";
 import { SaveButton } from "../examples/save-button";
 
 type Item = ComponentType<{ size?: number | string; ref?: unknown }>;
@@ -18,7 +19,7 @@ function check(item: Item, tag: RegExp, name: string) {
 }
 
 // Every style has the same names, from its index and from a file for each icon.
-const iconSlugs = Object.keys(galleryIcons).sort();
+const iconSlugs = Object.keys(icons).sort();
 const iconNames = iconSlugs.map(iconName);
 assert.equal(new Set(iconNames).size, iconSlugs.length);
 const load = async (path: string): Promise<Record<string, Item>> => import(path);
@@ -34,6 +35,19 @@ for (const style of styleNames) {
 assert.deepEqual(names(root), [...iconNames].sort());
 assert.match(renderToStaticMarkup(createElement(root.HeartIcon, { size: "1em" })), /width="1em" height="1em"/);
 console.log("Rendered", iconSlugs.length, "icons in", styleNames.length, "styles");
+
+const logoIds = Object.keys(logos).sort();
+const logoNames = logoIds.map(logoName).sort();
+assert.equal(new Set(logoNames).size, logoIds.length);
+assert.deepEqual(names(await load("sickui-logos")), logoNames);
+for (const style of styleNames) {
+  const mod = await load("sickui-logos/" + style);
+  assert.deepEqual(names(mod), logoNames);
+  for (const id of logoIds) check(mod[logoName(id)], new RegExp(style === "pixel" ? `<svg [^>]*data-pixel="${id}"` : `<svg [^>]*data-drawing="${style}-${id}"`), style + " " + id);
+}
+const github = await load("sickui-logos/sticker/" + logoSlug("githublogo"));
+assert.ok(github.GitHubLogo);
+console.log("Rendered", logoIds.length, "logos in", styleNames.length, "styles");
 
 const loaderSlugs = Object.keys(loaders).sort();
 const all = await load("sickui-loaders");

@@ -17,6 +17,11 @@ export function icon(name: string, options: Partial<Omit<IconExport, "name">> = 
   return notice(exportIcon(config), config.format);
 }
 
+const logoTerms = readFileSync(new URL("../packages/logos/LICENSE", import.meta.url), "utf8").trim();
+
+export const logo = (id: string, component: string) =>
+  icon(id).replace(license, logoTerms).replace(/export function \w+/, "export function " + component);
+
 export function loader(slug: string, format: Format = "react", settings: Partial<LoaderSettings> = {}) {
   if (!Object.hasOwn(loaders, slug)) throw new Error("Unknown loader " + slug);
   const entry = loaders[slug];

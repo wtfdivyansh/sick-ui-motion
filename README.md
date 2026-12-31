@@ -1,6 +1,6 @@
 # Sick UI Motion
 
-**900 animated icons in ten styles and 258 canvas loaders.** Copy one component into your project, install a React package, or export the artwork as SVG or HTML. MIT licensed.
+**900 animated icons and 150 logos in ten styles, and 258 canvas loaders.** Copy one component into your project, install a React package, or export the artwork as SVG or HTML. The icons and loaders are MIT licensed. The logos belong to their owners.
 
 <p>
   <img src="assets/extra.svg" width="8%" alt="Camera, extra premium" />
@@ -15,9 +15,9 @@
   <img src="assets/pixel.svg" width="8%" alt="Star, pixel" />
 </p>
 
-[Browse all icons](packages/icons/CATALOG.md) · [Browse all loaders](packages/loaders/CATALOG.md) · [React example](examples/save-button.tsx) · [Sick UI](https://sickui.com)
+[Browse all icons](packages/icons/CATALOG.md) · [Browse all logos](packages/logos/CATALOG.md) · [Browse all loaders](packages/loaders/CATALOG.md) · [React example](examples/save-button.tsx) · [Sick UI](https://sickui.com)
 
-[Brand artwork](brands/README.md) is available separately in this repository. Each mark has its own credits and usage terms.
+The [logos](packages/logos/README.md) are trademarks of their owners, so they come in a package of their own with [separate terms](packages/logos/LICENSE). For nine marks we also keep [reviewed artwork](brands/README.md) with full credits.
 
 ![Ten animated loaders including rings, ripples, comets and a pulse](assets/loaders.gif)
 
@@ -57,10 +57,11 @@ npx shadcn@4.23.0 add @sickui/icons/heart @sickui/loaders/breathe
 
 ```sh
 npm install sickui-icons
+npm install sickui-logos
 npm install sickui-loaders
 ```
 
-Take one or both. They include TypeScript declarations and support React 18 and later.
+Take any of them. They include TypeScript declarations and support React 18 and later.
 
 ### Icons
 
@@ -92,6 +93,16 @@ Rename an icon to use two styles of it together.
 import { HeartIcon } from "sickui-icons/glossy"
 import { HeartIcon as PixelHeart } from "sickui-icons/pixel"
 ```
+
+### Logos
+
+```tsx
+import { GitHubLogo, FigmaLogo } from "sickui-logos"
+
+<GitHubLogo size={24} aria-hidden />
+```
+
+They have the same ten styles, as in `sickui-logos/pixel`. Read the owner's brand rules before you use a logo: some don't allow changes, effects or animation.
 
 ### Loaders
 

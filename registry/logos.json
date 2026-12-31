@@ -1,0 +1,902 @@
+[
+  {
+    "slug": "aave",
+    "title": "Aave",
+    "component": "AaveLogo",
+    "file": "logos/aave.json"
+  },
+  {
+    "slug": "adobe",
+    "title": "Adobe",
+    "component": "AdobeLogo",
+    "file": "logos/adobe.json"
+  },
+  {
+    "slug": "airtable",
+    "title": "Airtable",
+    "component": "AirtableLogo",
+    "file": "logos/airtable.json"
+  },
+  {
+    "slug": "amazon",
+    "title": "Amazon",
+    "component": "AmazonLogo",
+    "file": "logos/amazon.json"
+  },
+  {
+    "slug": "android",
+    "title": "Android",
+    "component": "AndroidLogo",
+    "file": "logos/android.json"
+  },
+  {
+    "slug": "angular",
+    "title": "Angular",
+    "component": "AngularLogo",
+    "file": "logos/angular.json"
+  },
+  {
+    "slug": "apple",
+    "title": "Apple",
+    "component": "AppleLogo",
+    "file": "logos/apple.json"
+  },
+  {
+    "slug": "arbitrum",
+    "title": "Arbitrum",
+    "component": "ArbitrumLogo",
+    "file": "logos/arbitrum.json"
+  },
+  {
+    "slug": "asana",
+    "title": "Asana",
+    "component": "AsanaLogo",
+    "file": "logos/asana.json"
+  },
+  {
+    "slug": "astro",
+    "title": "Astro",
+    "component": "AstroLogo",
+    "file": "logos/astro.json"
+  },
+  {
+    "slug": "atlassian",
+    "title": "Atlassian",
+    "component": "AtlassianLogo",
+    "file": "logos/atlassian.json"
+  },
+  {
+    "slug": "avalanche",
+    "title": "Avalanche",
+    "component": "AvalancheLogo",
+    "file": "logos/avalanche.json"
+  },
+  {
+    "slug": "aws",
+    "title": "AWS",
+    "component": "AWSLogo",
+    "file": "logos/aws.json"
+  },
+  {
+    "slug": "azure",
+    "title": "Azure",
+    "component": "AzureLogo",
+    "file": "logos/azure.json"
+  },
+  {
+    "slug": "base",
+    "title": "Base",
+    "component": "BaseLogo",
+    "file": "logos/base.json"
+  },
+  {
+    "slug": "bitcoin",
+    "title": "Bitcoin",
+    "component": "BitcoinLogo",
+    "file": "logos/bitcoin.json"
+  },
+  {
+    "slug": "bnb",
+    "title": "BNB Chain",
+    "component": "BNBChainLogo",
+    "file": "logos/bnb.json"
+  },
+  {
+    "slug": "bun",
+    "title": "Bun",
+    "component": "BunLogo",
+    "file": "logos/bun.json"
+  },
+  {
+    "slug": "canva",
+    "title": "Canva",
+    "component": "CanvaLogo",
+    "file": "logos/canva.json"
+  },
+  {
+    "slug": "cardano",
+    "title": "Cardano",
+    "component": "CardanoLogo",
+    "file": "logos/cardano.json"
+  },
+  {
+    "slug": "chainlink",
+    "title": "Chainlink",
+    "component": "ChainlinkLogo",
+    "file": "logos/chainlink.json"
+  },
+  {
+    "slug": "chrome",
+    "title": "Chrome",
+    "component": "ChromeLogo",
+    "file": "logos/chrome.json"
+  },
+  {
+    "slug": "claude",
+    "title": "Claude",
+    "component": "ClaudeLogo",
+    "file": "logos/claude.json"
+  },
+  {
+    "slug": "clickup",
+    "title": "ClickUp",
+    "component": "ClickUpLogo",
+    "file": "logos/clickup.json"
+  },
+  {
+    "slug": "cloudflare",
+    "title": "Cloudflare",
+    "component": "CloudflareLogo",
+    "file": "logos/cloudflare.json"
+  },
+  {
+    "slug": "coinbase",
+    "title": "Coinbase",
+    "component": "CoinbaseLogo",
+    "file": "logos/coinbase.json"
+  },
+  {
+    "slug": "css",
+    "title": "CSS",
+    "component": "CSSLogo",
+    "file": "logos/css.json"
+  },
+  {
+    "slug": "cursor",
+    "title": "Cursor",
+    "component": "CursorLogo",
+    "file": "logos/cursor.json"
+  },
+  {
+    "slug": "datadog",
+    "title": "Datadog",
+    "component": "DatadogLogo",
+    "file": "logos/datadog.json"
+  },
+  {
+    "slug": "deepseek",
+    "title": "DeepSeek",
+    "component": "DeepSeekLogo",
+    "file": "logos/deepseek.json"
+  },
+  {
+    "slug": "discord",
+    "title": "Discord",
+    "component": "DiscordLogo",
+    "file": "logos/discord.json"
+  },
+  {
+    "slug": "docker",
+    "title": "Docker",
+    "component": "DockerLogo",
+    "file": "logos/docker.json"
+  },
+  {
+    "slug": "dogecoin",
+    "title": "Dogecoin",
+    "component": "DogecoinLogo",
+    "file": "logos/dogecoin.json"
+  },
+  {
+    "slug": "drive",
+    "title": "Google Drive",
+    "component": "GoogleDriveLogo",
+    "file": "logos/drive.json"
+  },
+  {
+    "slug": "dropbox",
+    "title": "Dropbox",
+    "component": "DropboxLogo",
+    "file": "logos/dropbox.json"
+  },
+  {
+    "slug": "electron",
+    "title": "Electron",
+    "component": "ElectronLogo",
+    "file": "logos/electron.json"
+  },
+  {
+    "slug": "elevenlabs",
+    "title": "ElevenLabs",
+    "component": "ElevenLabsLogo",
+    "file": "logos/elevenlabs.json"
+  },
+  {
+    "slug": "eslint",
+    "title": "ESLint",
+    "component": "ESLintLogo",
+    "file": "logos/eslint.json"
+  },
+  {
+    "slug": "ethereum",
+    "title": "Ethereum",
+    "component": "EthereumLogo",
+    "file": "logos/ethereum.json"
+  },
+  {
+    "slug": "facebook",
+    "title": "Facebook",
+    "component": "FacebookLogo",
+    "file": "logos/facebook.json"
+  },
+  {
+    "slug": "figma",
+    "title": "Figma",
+    "component": "FigmaLogo",
+    "file": "logos/figma.json"
+  },
+  {
+    "slug": "firebase",
+    "title": "Firebase",
+    "component": "FirebaseLogo",
+    "file": "logos/firebase.json"
+  },
+  {
+    "slug": "flutter",
+    "title": "Flutter",
+    "component": "FlutterLogo",
+    "file": "logos/flutter.json"
+  },
+  {
+    "slug": "framer",
+    "title": "Framer",
+    "component": "FramerLogo",
+    "file": "logos/framer.json"
+  },
+  {
+    "slug": "gcalendar",
+    "title": "Google Calendar",
+    "component": "GoogleCalendarLogo",
+    "file": "logos/gcalendar.json"
+  },
+  {
+    "slug": "gemini",
+    "title": "Gemini",
+    "component": "GeminiLogo",
+    "file": "logos/gemini.json"
+  },
+  {
+    "slug": "git",
+    "title": "Git",
+    "component": "GitLogo",
+    "file": "logos/git.json"
+  },
+  {
+    "slug": "github",
+    "title": "GitHub",
+    "component": "GitHubLogo",
+    "file": "logos/github.json"
+  },
+  {
+    "slug": "gitlab",
+    "title": "GitLab",
+    "component": "GitLabLogo",
+    "file": "logos/gitlab.json"
+  },
+  {
+    "slug": "gmail",
+    "title": "Gmail",
+    "component": "GmailLogo",
+    "file": "logos/gmail.json"
+  },
+  {
+    "slug": "gmeet",
+    "title": "Google Meet",
+    "component": "GoogleMeetLogo",
+    "file": "logos/gmeet.json"
+  },
+  {
+    "slug": "go",
+    "title": "Go",
+    "component": "GoLogo",
+    "file": "logos/go.json"
+  },
+  {
+    "slug": "google",
+    "title": "Google",
+    "component": "GoogleLogo",
+    "file": "logos/google.json"
+  },
+  {
+    "slug": "graphql",
+    "title": "GraphQL",
+    "component": "GraphQLLogo",
+    "file": "logos/graphql.json"
+  },
+  {
+    "slug": "grok",
+    "title": "Grok",
+    "component": "GrokLogo",
+    "file": "logos/grok.json"
+  },
+  {
+    "slug": "html",
+    "title": "HTML5",
+    "component": "HTML5Logo",
+    "file": "logos/html.json"
+  },
+  {
+    "slug": "hubspot",
+    "title": "HubSpot",
+    "component": "HubSpotLogo",
+    "file": "logos/hubspot.json"
+  },
+  {
+    "slug": "huggingface",
+    "title": "Hugging Face",
+    "component": "HuggingFaceLogo",
+    "file": "logos/huggingface.json"
+  },
+  {
+    "slug": "hyperliquid",
+    "title": "Hyperliquid",
+    "component": "HyperliquidLogo",
+    "file": "logos/hyperliquid.json"
+  },
+  {
+    "slug": "instagram",
+    "title": "Instagram",
+    "component": "InstagramLogo",
+    "file": "logos/instagram.json"
+  },
+  {
+    "slug": "intercom",
+    "title": "Intercom",
+    "component": "IntercomLogo",
+    "file": "logos/intercom.json"
+  },
+  {
+    "slug": "javascript",
+    "title": "JavaScript",
+    "component": "JavaScriptLogo",
+    "file": "logos/javascript.json"
+  },
+  {
+    "slug": "jira",
+    "title": "Jira",
+    "component": "JiraLogo",
+    "file": "logos/jira.json"
+  },
+  {
+    "slug": "kotlin",
+    "title": "Kotlin",
+    "component": "KotlinLogo",
+    "file": "logos/kotlin.json"
+  },
+  {
+    "slug": "kubernetes",
+    "title": "Kubernetes",
+    "component": "KubernetesLogo",
+    "file": "logos/kubernetes.json"
+  },
+  {
+    "slug": "ledger",
+    "title": "Ledger",
+    "component": "LedgerLogo",
+    "file": "logos/ledger.json"
+  },
+  {
+    "slug": "linear",
+    "title": "Linear",
+    "component": "LinearLogo",
+    "file": "logos/linear.json"
+  },
+  {
+    "slug": "linkedin",
+    "title": "LinkedIn",
+    "component": "LinkedInLogo",
+    "file": "logos/linkedin.json"
+  },
+  {
+    "slug": "litecoin",
+    "title": "Litecoin",
+    "component": "LitecoinLogo",
+    "file": "logos/litecoin.json"
+  },
+  {
+    "slug": "loom",
+    "title": "Loom",
+    "component": "LoomLogo",
+    "file": "logos/loom.json"
+  },
+  {
+    "slug": "mailchimp",
+    "title": "Mailchimp",
+    "component": "MailchimpLogo",
+    "file": "logos/mailchimp.json"
+  },
+  {
+    "slug": "mastercard",
+    "title": "Mastercard",
+    "component": "MastercardLogo",
+    "file": "logos/mastercard.json"
+  },
+  {
+    "slug": "medium",
+    "title": "Medium",
+    "component": "MediumLogo",
+    "file": "logos/medium.json"
+  },
+  {
+    "slug": "meta",
+    "title": "Meta",
+    "component": "MetaLogo",
+    "file": "logos/meta.json"
+  },
+  {
+    "slug": "metamask",
+    "title": "MetaMask",
+    "component": "MetaMaskLogo",
+    "file": "logos/metamask.json"
+  },
+  {
+    "slug": "microsoft",
+    "title": "Microsoft",
+    "component": "MicrosoftLogo",
+    "file": "logos/microsoft.json"
+  },
+  {
+    "slug": "midjourney",
+    "title": "Midjourney",
+    "component": "MidjourneyLogo",
+    "file": "logos/midjourney.json"
+  },
+  {
+    "slug": "miro",
+    "title": "Miro",
+    "component": "MiroLogo",
+    "file": "logos/miro.json"
+  },
+  {
+    "slug": "mistral",
+    "title": "Mistral",
+    "component": "MistralLogo",
+    "file": "logos/mistral.json"
+  },
+  {
+    "slug": "mongodb",
+    "title": "MongoDB",
+    "component": "MongoDBLogo",
+    "file": "logos/mongodb.json"
+  },
+  {
+    "slug": "motion",
+    "title": "Framer Motion",
+    "component": "FramerMotionLogo",
+    "file": "logos/motion.json"
+  },
+  {
+    "slug": "n8n",
+    "title": "n8n",
+    "component": "N8nLogo",
+    "file": "logos/n8n.json"
+  },
+  {
+    "slug": "near",
+    "title": "NEAR",
+    "component": "NEARLogo",
+    "file": "logos/near.json"
+  },
+  {
+    "slug": "netflix",
+    "title": "Netflix",
+    "component": "NetflixLogo",
+    "file": "logos/netflix.json"
+  },
+  {
+    "slug": "netlify",
+    "title": "Netlify",
+    "component": "NetlifyLogo",
+    "file": "logos/netlify.json"
+  },
+  {
+    "slug": "next",
+    "title": "Next.js",
+    "component": "NextJsLogo",
+    "file": "logos/next.json"
+  },
+  {
+    "slug": "node",
+    "title": "Node.js",
+    "component": "NodeJsLogo",
+    "file": "logos/node.json"
+  },
+  {
+    "slug": "notion",
+    "title": "Notion",
+    "component": "NotionLogo",
+    "file": "logos/notion.json"
+  },
+  {
+    "slug": "npm",
+    "title": "npm",
+    "component": "NpmLogo",
+    "file": "logos/npm.json"
+  },
+  {
+    "slug": "nvidia",
+    "title": "NVIDIA",
+    "component": "NVIDIALogo",
+    "file": "logos/nvidia.json"
+  },
+  {
+    "slug": "obsidian",
+    "title": "Obsidian",
+    "component": "ObsidianLogo",
+    "file": "logos/obsidian.json"
+  },
+  {
+    "slug": "openai",
+    "title": "OpenAI",
+    "component": "OpenAILogo",
+    "file": "logos/openai.json"
+  },
+  {
+    "slug": "opensea",
+    "title": "OpenSea",
+    "component": "OpenSeaLogo",
+    "file": "logos/opensea.json"
+  },
+  {
+    "slug": "optimism",
+    "title": "Optimism",
+    "component": "OptimismLogo",
+    "file": "logos/optimism.json"
+  },
+  {
+    "slug": "paypal",
+    "title": "PayPal",
+    "component": "PayPalLogo",
+    "file": "logos/paypal.json"
+  },
+  {
+    "slug": "perplexity",
+    "title": "Perplexity",
+    "component": "PerplexityLogo",
+    "file": "logos/perplexity.json"
+  },
+  {
+    "slug": "phantom",
+    "title": "Phantom",
+    "component": "PhantomLogo",
+    "file": "logos/phantom.json"
+  },
+  {
+    "slug": "pinterest",
+    "title": "Pinterest",
+    "component": "PinterestLogo",
+    "file": "logos/pinterest.json"
+  },
+  {
+    "slug": "polkadot",
+    "title": "Polkadot",
+    "component": "PolkadotLogo",
+    "file": "logos/polkadot.json"
+  },
+  {
+    "slug": "polygon",
+    "title": "Polygon",
+    "component": "PolygonLogo",
+    "file": "logos/polygon.json"
+  },
+  {
+    "slug": "postgres",
+    "title": "PostgreSQL",
+    "component": "PostgreSQLLogo",
+    "file": "logos/postgres.json"
+  },
+  {
+    "slug": "postman",
+    "title": "Postman",
+    "component": "PostmanLogo",
+    "file": "logos/postman.json"
+  },
+  {
+    "slug": "prettier",
+    "title": "Prettier",
+    "component": "PrettierLogo",
+    "file": "logos/prettier.json"
+  },
+  {
+    "slug": "python",
+    "title": "Python",
+    "component": "PythonLogo",
+    "file": "logos/python.json"
+  },
+  {
+    "slug": "raycast",
+    "title": "Raycast",
+    "component": "RaycastLogo",
+    "file": "logos/raycast.json"
+  },
+  {
+    "slug": "react",
+    "title": "React",
+    "component": "ReactLogo",
+    "file": "logos/react.json"
+  },
+  {
+    "slug": "reddit",
+    "title": "Reddit",
+    "component": "RedditLogo",
+    "file": "logos/reddit.json"
+  },
+  {
+    "slug": "redis",
+    "title": "Redis",
+    "component": "RedisLogo",
+    "file": "logos/redis.json"
+  },
+  {
+    "slug": "redux",
+    "title": "Redux",
+    "component": "ReduxLogo",
+    "file": "logos/redux.json"
+  },
+  {
+    "slug": "rust",
+    "title": "Rust",
+    "component": "RustLogo",
+    "file": "logos/rust.json"
+  },
+  {
+    "slug": "salesforce",
+    "title": "Salesforce",
+    "component": "SalesforceLogo",
+    "file": "logos/salesforce.json"
+  },
+  {
+    "slug": "sentry",
+    "title": "Sentry",
+    "component": "SentryLogo",
+    "file": "logos/sentry.json"
+  },
+  {
+    "slug": "shadcn",
+    "title": "shadcn/ui",
+    "component": "ShadcnLogo",
+    "file": "logos/shadcn.json"
+  },
+  {
+    "slug": "shopify",
+    "title": "Shopify",
+    "component": "ShopifyLogo",
+    "file": "logos/shopify.json"
+  },
+  {
+    "slug": "slack",
+    "title": "Slack",
+    "component": "SlackLogo",
+    "file": "logos/slack.json"
+  },
+  {
+    "slug": "solana",
+    "title": "Solana",
+    "component": "SolanaLogo",
+    "file": "logos/solana.json"
+  },
+  {
+    "slug": "spotify",
+    "title": "Spotify",
+    "component": "SpotifyLogo",
+    "file": "logos/spotify.json"
+  },
+  {
+    "slug": "storybook",
+    "title": "Storybook",
+    "component": "StorybookLogo",
+    "file": "logos/storybook.json"
+  },
+  {
+    "slug": "stripe",
+    "title": "Stripe",
+    "component": "StripeLogo",
+    "file": "logos/stripe.json"
+  },
+  {
+    "slug": "sui",
+    "title": "Sui",
+    "component": "SuiLogo",
+    "file": "logos/sui.json"
+  },
+  {
+    "slug": "supabase",
+    "title": "Supabase",
+    "component": "SupabaseLogo",
+    "file": "logos/supabase.json"
+  },
+  {
+    "slug": "svelte",
+    "title": "Svelte",
+    "component": "SvelteLogo",
+    "file": "logos/svelte.json"
+  },
+  {
+    "slug": "swift",
+    "title": "Swift",
+    "component": "SwiftLogo",
+    "file": "logos/swift.json"
+  },
+  {
+    "slug": "tailwind",
+    "title": "Tailwind CSS",
+    "component": "TailwindCSSLogo",
+    "file": "logos/tailwind.json"
+  },
+  {
+    "slug": "teams",
+    "title": "Microsoft Teams",
+    "component": "MicrosoftTeamsLogo",
+    "file": "logos/teams.json"
+  },
+  {
+    "slug": "telegram",
+    "title": "Telegram",
+    "component": "TelegramLogo",
+    "file": "logos/telegram.json"
+  },
+  {
+    "slug": "tether",
+    "title": "Tether",
+    "component": "TetherLogo",
+    "file": "logos/tether.json"
+  },
+  {
+    "slug": "three",
+    "title": "Three.js",
+    "component": "ThreeJsLogo",
+    "file": "logos/three.json"
+  },
+  {
+    "slug": "tiktok",
+    "title": "TikTok",
+    "component": "TikTokLogo",
+    "file": "logos/tiktok.json"
+  },
+  {
+    "slug": "ton",
+    "title": "TON",
+    "component": "TONLogo",
+    "file": "logos/ton.json"
+  },
+  {
+    "slug": "trello",
+    "title": "Trello",
+    "component": "TrelloLogo",
+    "file": "logos/trello.json"
+  },
+  {
+    "slug": "tron",
+    "title": "TRON",
+    "component": "TRONLogo",
+    "file": "logos/tron.json"
+  },
+  {
+    "slug": "twitch",
+    "title": "Twitch",
+    "component": "TwitchLogo",
+    "file": "logos/twitch.json"
+  },
+  {
+    "slug": "typescript",
+    "title": "TypeScript",
+    "component": "TypeScriptLogo",
+    "file": "logos/typescript.json"
+  },
+  {
+    "slug": "uniswap",
+    "title": "Uniswap",
+    "component": "UniswapLogo",
+    "file": "logos/uniswap.json"
+  },
+  {
+    "slug": "usdc",
+    "title": "USD Coin",
+    "component": "USDCoinLogo",
+    "file": "logos/usdc.json"
+  },
+  {
+    "slug": "vercel",
+    "title": "Vercel",
+    "component": "VercelLogo",
+    "file": "logos/vercel.json"
+  },
+  {
+    "slug": "visa",
+    "title": "Visa",
+    "component": "VisaLogo",
+    "file": "logos/visa.json"
+  },
+  {
+    "slug": "vite",
+    "title": "Vite",
+    "component": "ViteLogo",
+    "file": "logos/vite.json"
+  },
+  {
+    "slug": "vscode",
+    "title": "VS Code",
+    "component": "VSCodeLogo",
+    "file": "logos/vscode.json"
+  },
+  {
+    "slug": "vue",
+    "title": "Vue.js",
+    "component": "VueJsLogo",
+    "file": "logos/vue.json"
+  },
+  {
+    "slug": "walletconnect",
+    "title": "WalletConnect",
+    "component": "WalletConnectLogo",
+    "file": "logos/walletconnect.json"
+  },
+  {
+    "slug": "webflow",
+    "title": "Webflow",
+    "component": "WebflowLogo",
+    "file": "logos/webflow.json"
+  },
+  {
+    "slug": "wechat",
+    "title": "WeChat",
+    "component": "WeChatLogo",
+    "file": "logos/wechat.json"
+  },
+  {
+    "slug": "whatsapp",
+    "title": "WhatsApp",
+    "component": "WhatsAppLogo",
+    "file": "logos/whatsapp.json"
+  },
+  {
+    "slug": "wordpress",
+    "title": "WordPress",
+    "component": "WordPressLogo",
+    "file": "logos/wordpress.json"
+  },
+  {
+    "slug": "x",
+    "title": "X",
+    "component": "XLogo",
+    "file": "logos/x.json"
+  },
+  {
+    "slug": "xrp",
+    "title": "XRP",
+    "component": "XRPLogo",
+    "file": "logos/xrp.json"
+  },
+  {
+    "slug": "youtube",
+    "title": "YouTube",
+    "component": "YouTubeLogo",
+    "file": "logos/youtube.json"
+  },
+  {
+    "slug": "zoom",
+    "title": "Zoom",
+    "component": "ZoomLogo",
+    "file": "logos/zoom.json"
+  }
+]

@@ -4,7 +4,7 @@
 
 This collection has 72 animated variants. Android robot, Angular, Git, HTML5, JavaScript, Prettier and Storybook each have ten styles. CSS and Redux keep the original shapes and colours. The CSS mark scales and the Redux mark rotates.
 
-The files are free to download here. Each mark has its own terms. The two Sick UI Motion npm packages and their registries stay separate from this collection.
+The files are free to download here. Each mark has its own terms. The Sick UI Motion npm packages and their registries stay separate from this collection.
 
 ## Use a mark
 
@@ -37,6 +37,6 @@ The [artwork index](AVAILABLE.md) links to each source and license. The [Sick UI
 
 ## Review process
 
-The [catalog](catalog.json) records the decision for each mark. As of December 29, 2026, nine are included. We held back 45 marked **restricted** because the guidance raised concerns about these adaptations or their distribution. For 96 marked **unverified**, we could not confirm permission for both. Both groups have reference entries only. Some references point to general brand resources while we look for artwork-specific terms.
+The [catalog](catalog.json) records the decision for each mark. As of December 29, 2026, nine are included. The [logo package](../packages/logos/README.md) has all 150 marks, including those below that are not in this collection. Here we held back 45 marked **restricted** because the guidance raised concerns about these adaptations or their distribution. For 96 marked **unverified**, we could not confirm permission for both. Both groups have reference entries only. Some references point to general brand resources while we look for artwork-specific terms.
 
 Before adding files, record the source, artist, applicable terms, attribution and permitted styles. Check the specific artwork separately from a project's software license. Add the React source in `art/`, then run `npm run generate:brands` and `npm run check:publish -- brands` from the repository root. The checks compare the files with the catalog and verify the embedded notices. They cannot establish permission.

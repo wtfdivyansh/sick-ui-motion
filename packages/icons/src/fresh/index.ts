@@ -27,9 +27,18 @@ import { libOne } from "./lib-one";
 import { libTwo } from "./lib-two";
 import { libThree } from "./lib-three";
 import { libFour } from "./lib-four";
+import { appsOne } from "./apps-one";
+import { appsTwo } from "./apps-two";
+import { appsThree } from "./apps-three";
+import { chainOne } from "./chain-one";
+import { chainTwo } from "./chain-two";
+import { chainThree } from "./chain-three";
 import { loaders } from "./loaders";
+import { codeOne } from "./code-one";
+import { codeTwo } from "./code-two";
+import { codeThree } from "./code-three";
 
-const sets = { loaders, git: { ...gitOne, ...gitTwo, ...gitThree }, workshop: { ...toolsOne, ...toolsTwo }, hardware: { ...hardwareOne, ...hardwareTwo }, developer: { ...devOne, ...devTwo, ...infraOne, ...infraTwo, ...editorOne }, aimore: { ...aiOne, ...aiTwo, ...aiThree, ...aiFour, ...aiFive }, data: { ...dataOne }, touch: { ...touchOne }, guard: { ...guardOne }, libpack: { ...libOne, ...libTwo, ...libThree, ...libFour } };
+const sets = { loaders, git: { ...gitOne, ...gitTwo, ...gitThree }, workshop: { ...toolsOne, ...toolsTwo }, hardware: { ...hardwareOne, ...hardwareTwo }, developer: { ...devOne, ...devTwo, ...infraOne, ...infraTwo, ...editorOne }, aimore: { ...aiOne, ...aiTwo, ...aiThree, ...aiFour, ...aiFive }, data: { ...dataOne }, touch: { ...touchOne }, guard: { ...guardOne }, libpack: { ...libOne, ...libTwo, ...libThree, ...libFour }, apps: { ...appsOne, ...appsTwo, ...appsThree }, chains: { ...chainOne, ...chainTwo, ...chainThree }, stack: { ...codeOne, ...codeTwo, ...codeThree } };
 
 const each = <T,>(set: FreshSet, make: (icon: Fresh) => T) => Object.fromEntries(Object.entries(set).map(([name, icon]) => [name, make(icon)])) as Record<string, T>;
 const all: FreshSet = Object.assign({}, ...Object.values(sets));

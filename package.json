@@ -14,7 +14,7 @@
     "typecheck": "tsc --noEmit",
     "test": "tsx scripts/test.ts && tsx scripts/check-icon-themes.mts",
     "check:publish": "tsx scripts/publish-check.ts",
-    "check": "npm run build && npm run typecheck && npm test && npm run check:publish -- icons loaders brands"
+    "check": "npm run build && npm run typecheck && npm test && npm run check:publish -- icons logos loaders brands"
   },
   "devDependencies": {
     "@types/node": "20.19.43",
