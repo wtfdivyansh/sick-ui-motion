@@ -1,30 +1,52 @@
 import assert from "node:assert/strict";
 import { createElement, type ComponentType } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { readFileSync } from "node:fs";
 import { galleryIcons } from "../packages/icons/src/gallery";
 import { styleNames } from "../packages/icons/src/illustrated/styles";
 import { loaders } from "../packages/loaders/src/gallery";
+import { componentName } from "../packages/loaders/src/export/write";
 import { icon, loader } from "./artwork";
+import { iconName } from "./icon-names";
 import { SaveButton } from "../examples/save-button";
 
-for (const kind of ["icons", "loaders"]) {
-  const mod = await import("@sickui/" + kind);
-  const rows: { slug: string; component: string }[] = JSON.parse(readFileSync("registry/" + kind + ".json", "utf8"));
-  const keys = Object.keys(kind === "icons" ? galleryIcons : loaders);
-  assert.deepEqual(rows.map(row => row.slug), keys.sort());
-  assert.equal(new Set(rows.map(row => row.component)).size, rows.length);
-  for (const { slug, component } of rows) {
-    const item = await import("@sickui/" + kind + "/" + slug);
-    assert.equal(typeof item[component], "function", slug);
-    assert.equal(item[component], mod[component]);
-    const html = renderToStaticMarkup(createElement(item[component] as ComponentType<{ size: number }>, { size: 40 }));
-    assert.match(html, kind === "icons" ? /<svg / : /<canvas /, slug);
-    assert.match(html, /role="img"/, slug);
-    assert.doesNotMatch(html.replace(/aria-label="[^"]*"/g, ""), /\b(NaN|Infinity)\b/, slug);
-  }
-  console.log("Rendered", rows.length, kind, "in React");
+type Item = ComponentType<{ size?: number | string; ref?: unknown }>;
+const names = (mod: object) => Object.keys(mod).sort();
+function check(item: Item, tag: RegExp, name: string) {
+  const html = renderToStaticMarkup(createElement(item, { size: 40 }));
+  assert.ok(tag.test(html) && html.includes('role="img"'), "Wrong markup in " + name);
+  assert.ok(!/\b(NaN|Infinity)\b/.test(html.replace(/aria-label="[^"]*"/g, "")), "Bad number in " + name);
 }
+
+// Every style has the same names, from its index and from a file for each icon.
+const iconSlugs = Object.keys(galleryIcons).sort();
+const iconNames = iconSlugs.map(iconName);
+assert.equal(new Set(iconNames).size, iconSlugs.length);
+const load = async (path: string): Promise<Record<string, Item>> => import(path);
+const root = await load("@sickui/icons");
+for (const style of styleNames) {
+  const mod = await load("@sickui/icons/" + style);
+  assert.deepEqual(names(mod), [...iconNames].sort());
+  if (style === "glossy") for (const name of iconNames) assert.equal(root[name], mod[name]);
+  for (const slug of iconSlugs) check(mod[iconName(slug)], new RegExp(style === "pixel" ? `<svg [^>]*data-pixel="${slug}"` : `<svg [^>]*data-drawing="${style}-${slug}"`), style + " " + slug);
+  const one = await load("@sickui/icons/" + style + "/arrowupright");
+  assert.equal(one.ArrowUpRightIcon, mod.ArrowUpRightIcon);
+}
+assert.deepEqual(names(root), [...iconNames].sort());
+assert.match(renderToStaticMarkup(createElement(root.HeartIcon, { size: "1em" })), /width="1em" height="1em"/);
+console.log("Rendered", iconSlugs.length, "icons in", styleNames.length, "styles");
+
+const loaderSlugs = Object.keys(loaders).sort();
+const all = await load("@sickui/loaders");
+assert.deepEqual(names(all), loaderSlugs.map((slug) => componentName(loaders[slug])).sort());
+for (const slug of loaderSlugs) {
+  const name = componentName(loaders[slug]);
+  const one = await load("@sickui/loaders/" + slug);
+  assert.equal(one[name], all[name]);
+  check(all[name], /<canvas /, slug);
+}
+await assert.rejects(import("@sickui/loaders/engine/play" as string));
+console.log("Rendered", loaderSlugs.length, "loaders");
+
 assert.throws(() => icon("../bad"));
 assert.throws(() => loader("constructor"));
 for (const saving of [true, false]) {

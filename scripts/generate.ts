@@ -9,7 +9,7 @@ for (const kind of ["icons", "loaders"] as const) {
   const base = "packages/" + kind;
   const dir = base + "/generated";
   const registry = "registry/" + kind;
-  for (const path of [dir, base + "/dist", registry]) rmSync(path, { recursive: true, force: true });
+  for (const path of [dir, registry]) rmSync(path, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
   mkdirSync(registry, { recursive: true });
   copyFileSync("LICENSE", base + "/LICENSE");

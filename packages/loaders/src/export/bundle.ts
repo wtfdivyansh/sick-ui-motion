@@ -93,3 +93,39 @@ export function loaderSource(id: string): LoaderSource {
   done.set(id, { stamp, source });
   return source;
 }
+
+/** The art of one loader on its own, with the names it takes from each file of the engine. The npm package shares the engine this way. */
+export function loaderArt(id: string) {
+  const { checker, order } = open();
+  const engine = new Map<string, Set<string>>();
+  const pieces = new Map<ts.Statement, Piece>();
+  const follow = (statement: ts.Statement) => {
+    if (pieces.has(statement)) return;
+    const file = statement.getSourceFile();
+    pieces.set(statement, { file: file.fileName, at: file.statements.indexOf(statement), statement });
+    const walk = (node: ts.Node) => {
+      if (ts.isIdentifier(node)) {
+        let symbol = ts.isShorthandPropertyAssignment(node.parent) ? checker.getShorthandAssignmentValueSymbol(node.parent) : checker.getSymbolAtLocation(node);
+        if (symbol && symbol.flags & ts.SymbolFlags.Alias) symbol = checker.getAliasedSymbol(symbol);
+        for (const declaration of symbol?.declarations ?? []) {
+          let top: ts.Node = declaration;
+          while (top.parent && !ts.isSourceFile(top.parent)) top = top.parent;
+          if (!top.parent || !ts.isStatement(top) || ts.isImportDeclaration(top)) continue;
+          const from = top.getSourceFile().fileName;
+          if (basename(join(from, "..")) === "engine") {
+            const name = basename(from, ".ts");
+            engine.set(name, (engine.get(name) ?? new Set()).add(symbol!.name));
+          } else if (top !== statement && (ts.isVariableDeclaration(declaration) ? declaration.parent.parent : declaration) === top) follow(top);
+        }
+      }
+      ts.forEachChild(node, walk);
+    };
+    walk(statement);
+  };
+  follow(open().starts.get(id)!.statement);
+  const code = [...pieces.values()]
+    .sort((a, b) => order.indexOf(a.file) - order.indexOf(b.file) || a.at - b.at)
+    .map(({ statement }) => statement.getFullText().trim().replace(/^export /m, ""))
+    .join("\n");
+  return { code, engine };
+}

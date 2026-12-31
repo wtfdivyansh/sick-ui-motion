@@ -2,7 +2,7 @@
 
 Search this page by name. Each link opens the shadcn item for that component. [Installation instructions](../../README.md#install-one-component)
 
-| Name | Slug | React export | Family |
+| Name | Slug | React package export | Family |
 | --- | --- | --- | --- |
 | [Arrow round](../../registry/loaders/arrow-round.json) | `arrow-round` | `ArrowRoundLoader` | Comets |
 | [Arrowheads](../../registry/loaders/arrowheads.json) | `arrowheads` | `ArrowheadsLoader` | Grid |

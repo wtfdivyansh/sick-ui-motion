@@ -3,14 +3,16 @@
 Canvas loading indicators for React. [Catalog](https://github.com/wtfdivyansh/sick-ui-motion/blob/main/packages/loaders/CATALOG.md) · [Install](https://github.com/wtfdivyansh/sick-ui-motion#install-a-react-package)
 
 ```tsx
-import { BreatheLoader } from "@sickui/loaders/breathe"
+import { BreatheLoader } from "@sickui/loaders"
 
 export function Loading() {
   return <BreatheLoader size={32} duration={1800} colors={["currentColor", "#757575"]} />
 }
 ```
 
-Each loader accepts canvas props, size in pixels, colours and duration in milliseconds. Other options depend on the artwork. The canvas pauses off screen.
+Import as many as you like from `@sickui/loaders`. They share one small drawing engine. For a single file, use `@sickui/loaders/breathe`. The types `Loader` and `LoaderProps` are exported too.
+
+Each loader accepts a `ref`, canvas props, size in pixels, colours and duration in milliseconds. Other options depend on the artwork. The canvas pauses off screen.
 
 ## Export from the repository
 

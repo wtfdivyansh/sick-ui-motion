@@ -1,7 +1,7 @@
 {
   "name": "@sickui/loaders",
-  "version": "0.1.0",
-  "description": "Animated Sick UI loaders for React",
+  "version": "0.2.0",
+  "description": "258 animated loaders for React",
   "license": "MIT",
   "type": "module",
   "repository": {
@@ -12,8 +12,11 @@
   "files": ["dist"],
   "sideEffects": false,
   "exports": {
-    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
-    "./*": { "types": "./dist/*.d.ts", "import": "./dist/*.js" }
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./engine/*": null,
+    "./*": { "types": "./dist/*.d.ts", "default": "./dist/*.js" },
+    "./package.json": "./package.json"
   },
-  "peerDependencies": { "react": ">=18" }
+  "peerDependencies": { "react": ">=18" },
+  "keywords": ["react", "loaders", "spinners", "loading", "canvas", "sick-ui"]
 }

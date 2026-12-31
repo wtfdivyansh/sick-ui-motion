@@ -1,7 +1,7 @@
 {
   "name": "@sickui/icons",
-  "version": "0.1.0",
-  "description": "Animated Sick UI icons for React",
+  "version": "0.2.0",
+  "description": "900 animated icons for React in ten styles",
   "license": "MIT",
   "type": "module",
   "repository": {
@@ -12,8 +12,29 @@
   "files": ["dist"],
   "sideEffects": false,
   "exports": {
-    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
-    "./*": { "types": "./dist/*.d.ts", "import": "./dist/*.js" }
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./extra": { "types": "./dist/extra/index.d.ts", "default": "./dist/extra/index.js" },
+    "./extra/*": { "types": "./dist/types/*.d.ts", "default": "./dist/extra/*.js" },
+    "./premium": { "types": "./dist/premium/index.d.ts", "default": "./dist/premium/index.js" },
+    "./premium/*": { "types": "./dist/types/*.d.ts", "default": "./dist/premium/*.js" },
+    "./sticker": { "types": "./dist/sticker/index.d.ts", "default": "./dist/sticker/index.js" },
+    "./sticker/*": { "types": "./dist/types/*.d.ts", "default": "./dist/sticker/*.js" },
+    "./twotone": { "types": "./dist/twotone/index.d.ts", "default": "./dist/twotone/index.js" },
+    "./twotone/*": { "types": "./dist/types/*.d.ts", "default": "./dist/twotone/*.js" },
+    "./jelly": { "types": "./dist/jelly/index.d.ts", "default": "./dist/jelly/index.js" },
+    "./jelly/*": { "types": "./dist/types/*.d.ts", "default": "./dist/jelly/*.js" },
+    "./toy": { "types": "./dist/toy/index.d.ts", "default": "./dist/toy/index.js" },
+    "./toy/*": { "types": "./dist/types/*.d.ts", "default": "./dist/toy/*.js" },
+    "./glossy": { "types": "./dist/glossy/index.d.ts", "default": "./dist/glossy/index.js" },
+    "./glossy/*": { "types": "./dist/types/*.d.ts", "default": "./dist/glossy/*.js" },
+    "./sketch": { "types": "./dist/sketch/index.d.ts", "default": "./dist/sketch/index.js" },
+    "./sketch/*": { "types": "./dist/types/*.d.ts", "default": "./dist/sketch/*.js" },
+    "./scribble": { "types": "./dist/scribble/index.d.ts", "default": "./dist/scribble/index.js" },
+    "./scribble/*": { "types": "./dist/types/*.d.ts", "default": "./dist/scribble/*.js" },
+    "./pixel": { "types": "./dist/pixel/index.d.ts", "default": "./dist/pixel/index.js" },
+    "./pixel/*": { "types": "./dist/types/*.d.ts", "default": "./dist/pixel/*.js" },
+    "./package.json": "./package.json"
   },
-  "peerDependencies": { "react": ">=18" }
+  "peerDependencies": { "react": ">=18" },
+  "keywords": ["react", "icons", "animated", "svg", "sick-ui"]
 }

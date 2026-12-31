@@ -7,7 +7,8 @@
   "workspaces": ["packages/*"],
   "scripts": {
     "generate": "tsx scripts/generate.ts && tsx scripts/catalog.ts && tsx scripts/previews.ts",
-    "build": "npm run generate && tsc -p packages/icons && tsc -p packages/loaders",
+    "build": "npm run generate && npm run package",
+    "package": "tsx scripts/package-icons.ts && tsx scripts/package-loaders.ts",
     "export": "tsx scripts/export.ts",
     "typecheck": "tsc --noEmit",
     "test": "tsx scripts/test.ts && tsx scripts/check-icon-themes.mts",
@@ -20,6 +21,7 @@
     "@types/react-dom": "19.3.0",
     "react": "19.3.0",
     "react-dom": "19.3.0",
+    "esbuild": "0.28.2",
     "tsx": "4.23.15",
     "typescript": "5.9.3"
   }

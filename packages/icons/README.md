@@ -3,14 +3,16 @@
 Animated SVG icons for React. [Catalog](https://github.com/wtfdivyansh/sick-ui-motion/blob/main/packages/icons/CATALOG.md) · [Install](https://github.com/wtfdivyansh/sick-ui-motion#install-a-react-package)
 
 ```tsx
-import { GlossyHeart } from "@sickui/icons/heart"
+import { HeartIcon, BellIcon } from "@sickui/icons/sticker"
 
 export function Favourite() {
-  return <button aria-label="Favourite"><GlossyHeart size={24} aria-hidden /></button>
+  return <button aria-label="Favourite"><HeartIcon size={24} aria-hidden /></button>
 }
 ```
 
-The components accept `size` in pixels and SVG props. Each one ships with its own styles and animation.
+There are ten styles: `extra`, `premium`, `sticker`, `twotone`, `jelly`, `toy`, `glossy`, `sketch`, `scribble` and `pixel`. Each has the same 900 names, so you change style by changing the path. `@sickui/icons` on its own is Glossy. For a single file, use `@sickui/icons/sticker/heart`.
+
+The components accept `size` in pixels or any CSS length, a `ref`, and SVG props. They work in server components. Each one ships with its own styles and animation. The types `Icon` and `IconProps` are exported too.
 
 ## Export from the repository
 

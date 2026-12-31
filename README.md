@@ -35,27 +35,78 @@ import { BreatheLoader } from "@/components/ui/loaders/loader-breathe"
 
 Use any slug in the catalogs above in place of `heart` or `breathe`. Change `main` to `v0.1.0` for a pinned version.
 
-## Install a React package
+### Shorter commands
 
-Choose either GitHub release archive or install both together. The packages include TypeScript declarations and support React 18 and later. These links install directly from GitHub.
+Add the registry to your `components.json` once.
 
-```sh
-npm install https://github.com/wtfdivyansh/sick-ui-motion/releases/download/v0.1.0/sickui-icons-0.1.0.tgz
-npm install https://github.com/wtfdivyansh/sick-ui-motion/releases/download/v0.1.0/sickui-loaders-0.1.0.tgz
-```
-
-```tsx
-import { GlossyHeart } from "@sickui/icons/heart"
-import { BreatheLoader } from "@sickui/loaders/breathe"
-
-export function SaveLabel({ saving }: { saving: boolean }) {
-  return saving
-    ? <span role="status"><BreatheLoader size={20} aria-hidden /> Saving…</span>
-    : <span><GlossyHeart size={20} aria-hidden /> Save</span>
+```json
+{
+  "registries": {
+    "@sickui": "https://raw.githubusercontent.com/wtfdivyansh/sick-ui-motion/main/registry/{name}.json"
+  }
 }
 ```
 
-Import by slug for a single item. The package roots also provide named exports. The default collection uses Glossy icons. To use other styles, export your own files below.
+```sh
+npx shadcn@4.23.0 add @sickui/icons/heart @sickui/loaders/breathe
+```
+
+## Install a React package
+
+Choose either GitHub release archive or install both together. The packages include TypeScript declarations and support React 18 and later.
+
+```sh
+npm install https://github.com/wtfdivyansh/sick-ui-motion/releases/download/v0.2.0/sickui-icons-0.2.0.tgz
+npm install https://github.com/wtfdivyansh/sick-ui-motion/releases/download/v0.2.0/sickui-loaders-0.2.0.tgz
+```
+
+### Icons
+
+Pick a style in the import path. Take as many icons from it as you like. Every style has the same names, so you change style by changing one word.
+
+```tsx
+import { HeartIcon, BellIcon, ArrowUpRightIcon } from "@sickui/icons/sticker"
+
+<HeartIcon size={24} aria-hidden />
+```
+
+| Import | Style |
+| --- | --- |
+| `@sickui/icons` | Glossy, the default |
+| `@sickui/icons/extra` | Extra premium |
+| `@sickui/icons/premium` | Premium |
+| `@sickui/icons/sticker` | Sticker |
+| `@sickui/icons/twotone` | Two tone |
+| `@sickui/icons/jelly` | Jelly |
+| `@sickui/icons/toy` | Toy |
+| `@sickui/icons/glossy` | Glossy |
+| `@sickui/icons/sketch` | Sketch |
+| `@sickui/icons/scribble` | Scribble |
+| `@sickui/icons/pixel` | Pixel |
+
+Rename an icon to use two styles of it together.
+
+```tsx
+import { HeartIcon } from "@sickui/icons/glossy"
+import { HeartIcon as PixelHeart } from "@sickui/icons/pixel"
+```
+
+### Loaders
+
+```tsx
+import { BreatheLoader, AtomLoader } from "@sickui/loaders"
+
+<BreatheLoader size={20} aria-hidden />
+```
+
+### One file at a time
+
+Bundlers leave out whatever you don't import. If your development server is slow to open a whole style, import from the file of a single item. The slugs are in the [icon](packages/icons/CATALOG.md) and [loader](packages/loaders/CATALOG.md) catalogs.
+
+```tsx
+import { HeartIcon } from "@sickui/icons/sticker/heart"
+import { BreatheLoader } from "@sickui/loaders/breathe"
+```
 
 ## Export custom artwork
 
