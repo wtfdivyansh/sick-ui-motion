@@ -1,5 +1,5 @@
-import { line, pearl, tube } from "../parts";
-import { dent, eased, hop, jelly, knock, ramp, rider, spring, type Score } from "../score";
+import { line, star, tube } from "../parts";
+import { dent, eased, hop, jelly, knock, ramp, rider, spring, type Score, type Track } from "../score";
 import { during, type Spot } from "./media";
 import { tiny, zest } from "./post";
 import { behind } from "./props";
@@ -57,24 +57,25 @@ export const webTwenty: Record<string, Score> = {
       return { "0": { pivot: [32, 32], at: (ms) => { const t = roll(ms), over = Math.sin(Math.PI * t); return { turn: 60 * t - 6 * z * (hop(ms, one, one + 130) - hop(ms, two, two + 130)), x: 9 * t, y: -3.4 * over, wide: 1 - 0.05 * z * (dent(ms, one - 10, one + 100) + dent(ms, two - 10, two + 100)) }; } } };
     },
   },
-  // The flaps are down, something is jumping about in there, and out it comes
+  // All four flaps fold shut over it. Something is jumping about in there, they burst open, and out it comes
   openpackage: {
-    ms: 1450,
-    cast: (p) => [behind(1, pearl(32, 27, 9.5, p.red))],
+    ms: 1500,
+    cast: (p) => [behind(3, star(32, 27, 11.5, p.gold))],
     tracks: (how) => {
-      const z = zest[how], burst = 470;
-      const shut = (ms: number) => ramp(ms, 0, 170) - spring(ms, burst, 2.9, 0.3), bump = (ms: number) => dent(ms, 190, 300) + dent(ms, 310, 420);
-      const flap = (x: number, y: number, way: number) => ({ pivot: [x, y] as Spot, at: (ms: number) => ({ wide: 1 - 0.55 * shut(ms), tall: 1 - 0.75 * shut(ms), y: -4 * z * bump(ms), turn: way * 5 * z * knock(ms, burst, 3, 0.3) }) });
-      const body = { pivot: [32, 59] as Spot, at: (ms: number) => ({ y: -2.5 * z * bump(ms), ...jelly(z * (0.08 * dent(ms, burst - 50, burst + 110) + 0.08 * dent(ms, 960, 1100))) }) };
+      const z = zest[how], burst = 560, home = 1080;
+      const shut = (ms: number, late: number) => ramp(ms, 20 + late, 210 + late) - spring(ms, burst, 3.1, 0.42), bump = (ms: number) => dent(ms, 290, 390) + dent(ms, 400, 500);
+      const body: Track = { pivot: [32, 59], at: (ms) => ({ y: -2.8 * z * bump(ms), turn: 2.4 * z * (dent(ms, 290, 390) - dent(ms, 400, 500)), ...jelly(z * (0.09 * dent(ms, burst - 50, burst + 90) - 0.05 * dent(ms, burst + 60, burst + 230) + 0.08 * dent(ms, home - 20, home + 130))) }) };
+      // A flap swings round its fold: out and down, straight up, and over the opening. (a, b) is the end of the fold, (u, v) goes along it
+      const flap = ([a, b]: Spot, [u, v]: Spot, [ox, oy]: Spot, [ix, iy]: Spot, late: number): Track => ({ ...body, bend: (x, y, ms) => {
+        const det = u * oy - v * ox, along = ((x - a) * oy - (y - b) * ox) / det, out = (u * (y - b) - v * (x - a)) / det;
+        const k = shut(ms, late), n = 1 - k, up = -15;
+        return [a + u * along + out * (n * n * ox + 2 * k * n * ((ox + ix) / 2) + k * k * ix), b + v * along + out * (n * n * oy + 2 * k * n * up + k * k * iy)];
+      } });
       return {
-        "0": body,
-        "1": body,
-        "2": body,
-        "3": flap(21, 32, 1),
-        "4": flap(43, 32, -1),
-        "5": flap(21, 22, -1),
-        "6": flap(43, 22, 1),
-        a: { pivot: [32, 27], at: (ms) => ({ y: 14 - 38 * z * hop(ms, burst - 20, 970), wide: 1 + 0.1 * dent(ms, burst, 960), seen: during(ms, burst - 10, 955) }) },
+        "0": body, "3": body, "4": body,
+        "1": flap([10, 27], [22, -10], [-6.5, -8.5], [11.4, 5.2], 0), "2": flap([54, 27], [-22, -10], [6.5, -8.5], [-11.4, 5.2], 0),
+        "5": flap([10, 27], [22, 10], [-6.5, 8.5], [11.4, -5.2], 60), "6": flap([54, 27], [-22, 10], [6.5, 8.5], [-11.4, -5.2], 60),
+        a: { pivot: [32, 27], at: (ms) => ({ y: 17 - 47 * z * hop(ms, burst + 10, home), turn: 72 * ramp(ms, burst, home, eased.even), wide: 0.75 + 0.25 * dent(ms, burst - 60, home + 60), seen: during(ms, burst + 10, home) }) },
       };
     },
   },

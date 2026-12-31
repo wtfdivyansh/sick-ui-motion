@@ -75,15 +75,6 @@ export const brandThree: Record<string, Score> = {
       };
     },
   },
-  // A message pops up out of its own tail, and the receiver swings after it
-  whatsapplogo: {
-    ms: 1350,
-    tracks: (how) => {
-      const z = zest[how], pop = 210;
-      const size = (ms: number) => (ms < pop ? 1 - 0.9 * ramp(ms, 0, pop - 10, eased.in) : 0.1 + 0.9 * spring(ms, pop, 2.4, 0.5));
-      return { all: { pivot: [6, 59], at: (ms) => ({ wide: size(ms), turn: z * (-14 * (1 - Math.min(1, size(ms))) + 4 * knock(ms, pop + 130, 2.6, 0.24)) }) }, "1": { pivot: [32, 32], at: (ms) => ({ turn: 46 * z * -knock(ms, pop + 60, 2.5, 0.2), wide: 1 + 0.12 * z * knock(ms, pop + 160, 2.6, 0.25) }) } };
-    },
-  },
   // It folds up like a stepladder, and is set down open again
   azurelogo: {
     ms: 1300,
@@ -121,14 +112,6 @@ export const brandThree: Record<string, Score> = {
         "2": { at: (ms) => ({ x: 4.4 * z * hit(ms), y: -1.6 * z * side(ms) * hit(ms) }) },
         "3": { pivot: [32, 50], at: (ms) => ({ turn: 6 * z * side(ms) * hit(ms), tall: 1 + 0.08 * z * hit(ms), wide: 1 }) },
       };
-    },
-  },
-  // The letter jumps out of the box, has a look, and drops back in
-  notionlogo: {
-    ms: 1300,
-    tracks: (how) => {
-      const z = zest[how], up = 140, land = 600;
-      return { "0": { pivot: [32, 58], at: (ms) => jelly(z * (0.08 * dent(ms, 0, up + 60) + 0.12 * dent(ms, land - 20, land + 130) - 0.05 * dent(ms, land + 110, land + 290))) }, "1": { pivot: [35.6, 50], at: (ms) => ({ y: -25 * z * hop(ms, up, land), turn: 13 * z * (dent(ms, up, 380) - dent(ms, 350, land)), ...jelly(z * (0.16 * dent(ms, 0, up + 40) + 0.16 * dent(ms, land - 20, land + 130))) }) } };
     },
   },
 };

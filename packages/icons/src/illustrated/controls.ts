@@ -1,3 +1,4 @@
+import { arrow } from "./loops";
 import { group, line, move, outline, path, pearl, pop, slide, tile, tilt, type Drawing } from "./drawing";
 import type { Paint } from "./ink";
 import { tube } from "./parts";
@@ -9,7 +10,7 @@ function curve(p: Paint, flip = false) {
   return [
     group(flip ? "translate(64 0) scale(-1 1)" : "translate(0)",
       move(48, 49, ["rotate(-7deg)", "rotate(3deg)"], [
-        tube(p, "M22 11L9 24L22 37M10 24H39Q55 24 55 40V51", 9.8),
+        arrow(p, "M22 11L9 24L22 37M10 24H39Q55 24 55 40V51", 7.6),
       ])),
   ];
 }

@@ -4,6 +4,7 @@ import { group, icon, path, rect, dot } from "./parts";
 /** Black marks sit on a black tile in white, so that they can be seen on any page. */
 export const dark = (colour = "#000000") => rect(4, 4, 56, 56, 13, colour);
 const white = "#ffffff";
+const moby = "#54b4e8";
 const fine = (d: string, colour: string) => ({ ...path(d, colour), solid: true });
 /** For a mark that is mostly holes: the holes are left to `evenodd`, so a sticker can fill them by going without it. */
 const sheeted = (shape: ReturnType<typeof fine>) => ({ ...shape, whole: true, attrs: { ...shape.attrs, fillRule: "evenodd" } });
@@ -21,17 +22,20 @@ export const brands = {
   youtubelogo: icon("YouTube", "stamp", () => [path(marks.youtube[0], "#ff0000"), path(marks.youtube[1], white)]),
   facebooklogo: icon("Facebook", "nod", () => [path(marks.facebook[0], "#0866ff"), path(marks.facebook[1], white)]),
   slacklogo: icon("Slack", "spring", () => [path(marks.slack[0], "#36c5f0"), path(marks.slack[1], "#2eb67d"), path(marks.slack[2], "#ecb22e"), path(marks.slack[3], "#e01e5a")]),
-  dockerlogo: icon("Docker", "sway", () => [group("translate(0)", path(marks.docker[0], "#6172ff"))]),
+  dockerlogo: icon("Docker", "sway", () => [
+    group("translate(0)", path(marks.docker[0], moby), path(marks.docker[1], white), group("translate(0)", dot(20.2, 40.54, 1.74, white), group("translate(0)", dot(20.2, 40.54, 1.03, moby), dot(20.8, 39.9, 0.46, white)))),
+    ...[[9.26, 26.04], [15.23, 26.04], [21.2, 26.04], [27.17, 26.04], [33.07, 26.04], [15.23, 20.07], [21.2, 20.07], [27.17, 20.07], [27.17, 14.1]].map(([x, y]) => rect(x, y, 5.19, 5.19, 0, moby)),
+  ]),
   instagramlogo: icon("Instagram", "stamp", () => [group("translate(0)", rect(8, 8, 48, 48, 14, white), path(marks.instagram[0], "#ff0069")), path(marks.instagram[1], "#ff0069"), path(marks.instagram[2], "#ff0069")]),
   telegramlogo: icon("Telegram", "sway", () => [dot(32, 32, 28, "#26a5e4"), path(marks.telegram[1], white)]),
   applelogo: icon("Apple logo", "nod", () => [dark(), path(marks.apple[0], white), path(marks.apple[1], white)]),
   microsoftlogo: icon("Microsoft", "spring", () => ["#f25022", "#7fba00", "#00a4ef", "#ffb900"].map((colour, i) => path(marks.microsoft[i], colour))),
-  redditlogo: icon("Reddit", "nod", () => [path(marks.reddit[0], "#ff4500"), path(marks.reddit[1], white), group("translate(0)", path(marks.reddit[2], "#ff4500"), path(marks.reddit[3], "#ff4500")), path(marks.reddit[4], "#ff4500")]),
+  redditlogo: icon("Reddit", "nod", () => [path(marks.reddit[0], "#ff4500"), path(marks.reddit[1], white), group("translate(0)", path(marks.reddit[2], "#ff4500"), path(marks.reddit[3], "#ff4500")), path(marks.reddit[4], "#ff4500"), dot(42.24, 16.13, 4.67, white)]),
   vercellogo: icon("Vercel", "spring", () => [dark(), path(marks.vercel[0], white)]),
   androidlogo: icon("Android", "sway", () => [path(marks.android[0], "#3ddc84"), group("translate(0)", path(marks.android[1], "#202124"), path(marks.android[2], "#202124"))]),
   chromelogo: icon("Chrome", "spring", () => [path(marks.chrome[0], "#ea4335"), path(marks.chrome[1], "#fbbc04"), path(marks.chrome[2], "#34a853"), group("translate(0)", dot(32, 32, 14.1, white), dot(32, 32, 11.1, "#1a73e8"))]),
   npmlogo: icon("npm", "stamp", () => [path(marks.npm[0], "#cb3837"), path(marks.npm[1], white)]),
-  wechatlogo: icon("WeChat", "nod", () => [group("translate(0)", rect(12, 16, 23, 9, 3, white), path(marks.wechat[0], "#07c160")), group("translate(0)", rect(34, 31, 19, 8, 3, white), path(marks.wechat[1], "#07c160"))]),
+  wechatlogo: icon("WeChat", "nod", () => [group("translate(0)", path(marks.wechat[0], "#07c160"), dot(16.98, 20.33, 2.83, white), dot(31.03, 20.33, 2.83, white)), group("translate(0)", path(marks.wechat[1], "#07c160"), dot(37.82, 34.7, 2.36, white), dot(49.53, 34.7, 2.36, white))]),
   gitlablogo: icon("GitLab", "nod", () => [path(marks.gitlab[0], "#e24329"), path(marks.gitlab[1], "#fc6d26"), path(marks.gitlab[3], "#fc6d26"), path(marks.gitlab[2], "#fca326")]),
   cloudflarelogo: icon("Cloudflare", "sway", () => [path(marks.cloudflare[1], "#faae40"), path(marks.cloudflare[0], "#f38020")]),
   metalogo: icon("Meta", "spring", () => [path(marks.meta[0], "#0467df")]),

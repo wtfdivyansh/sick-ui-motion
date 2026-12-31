@@ -36,8 +36,8 @@ export const coding: Record<string, Sprite> = {
     const ball = (px: number, py: number): Key => ({ x: px, y: py, g: ["66", "44"] });
     return tl(60, { x: [null, ball(12, 8), ball(12, 5), ball(9, 3), null, null, null, null], y: [null, ball(2, 6), ball(2, 9), ball(5, 11), null, null, null, null], a: [1, 0, 0, 0, 0, [-1, 0], 0, 0], heada: [0, 0, 0, 0, [-1, 0], [-1, 0], 0, 0], b: [-1, 0, 0, 0, 0, [1, 0], 0, 0], headb: [0, 0, 0, 0, [1, 0], [1, 0], 0, 0] });
   }),
-  repository: sprite({ mark: s("ruby", 4, 10, "###/###/###/###/#.#"), book: box("amethyst", 2, 1, 12, 12), pages: d("paper", 3, 10, "5555555555/4444444444"), spine: d("coal", 5, 2, "1/1/1/1/1/1/1/1"), text: d("paper", 7, 4, "55555/...../555..") }, () =>
-    tl(60, { mark: [1, 2, 2, 2, -2, -1, 1, 0, 0], "book pages spine text": [0, 0, 1, 1, -3, -2, 0, 1, 0] })
+  repository: sprite({ book: s("amethyst", 1, 1, "######......../#######......./##############"), pages: box("amethyst", 1, 4, 14, 11), spine: d("paper", 4, 6, "55/55/5./5./5./55/55"), text: d("paper", 6, 6, "...55/...55/....5/.555.") }, () =>
+    tl(60, { spine: [null, null, 0, 0, 0, 0], text: [null, null, null, null, 0, 0] })
   ),
   function: sprite({ f: s("sapphire", 0, 1, "....###/...####/...##../...##../.######/.######/..##.../..##.../..##.../..##.../.###.../###..../##....."), x: s("amethyst", 8, 8, "##..##/######/.####./.####./######/##..##") }, (p) =>
     tl(60, { x: [[1, 0], [-1, 0], [-4, -1], null, null, squash(p.x, 0.5, 0.5, 0, 0.5), [2, 0], [1, 0], 0, 0], f: [0, 0, 0, [-1, 0], 1, [1, 0], [-1, 0], 0, 0, 0] })

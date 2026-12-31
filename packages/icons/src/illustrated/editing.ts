@@ -1,3 +1,4 @@
+import { arrow } from "./loops";
 import { inTone } from "./drawing";
 import { signed } from "./lines";
 import { pencil, box, dot, form, group, icon, line, move, oval, pearl, rect, rotate, slide, tilt, tube } from "./parts";
@@ -85,7 +86,7 @@ export const editing = {
       ["rotate(-94deg)", "rotate(-90deg)", "rotate(6deg)"],
       [box(p.blue, 20.5, 30, 28, 27), dot(27, 36.5, 2.8, p.paper.shine)]
     ),
-    tilt(32, 32, -35, [tube(p.violet, "M55 25Q51 9 33 9Q20 9 11.5 19M11 7.5V19.5H23", 7)]),
+    tilt(32, 32, -35, [arrow(p.violet, "M55 25Q51 9 33 9Q20 9 11.5 19M11 7.5V19.5H23", 5.8)]),
   ]),
   flip: icon("Flip", "sway", (p) => [
     line("M32 6V12M32 19V25M32 32V38M32 45V51M32 56V58", p.slate.shade, 3),

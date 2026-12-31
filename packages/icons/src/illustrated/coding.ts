@@ -1,4 +1,5 @@
-import { form, gear, group, icon, pearl, tube, box, path, line } from "./parts";
+import { inTone } from "./drawing";
+import { dot, form, gear, group, icon, pearl, tube, box, path, line } from "./parts";
 
 /** Version control, hooks and the rest of a developer's day. */
 export const coding = {
@@ -22,9 +23,12 @@ export const coding = {
     pearl(14, 13.5, 7.8, p.blue),
     pearl(50, 50.5, 7.8, p.violet),
   ]),
+  // the folder a project lives in, with its history on the front: a trunk, and a branch off it
   repository: icon("Repository", "nod", (p) => [
-    form(p.red, "M17 44H29V58Q29 61 26.6 59.2L23 56.4L19.4 59.2Q17 61 17 58Z"),
-    group("translate(0)", box(p.violet, 9, 5, 46, 48, 7), path("M10.4 42.5H53.6V46.5Q53.6 51.6 48.5 51.6H15.5Q10.4 51.6 10.4 46.5Z", p.paper.base), line("M10 42.5H54", p.violet.line, 2.4), line("M19 6.5V41", p.violet.line, 2.4), line("M27 16H45M27 25H39", p.violet.line, 3.4)),
+    form(p.violet, "M5 15Q5 8 12 8H22.5Q25.5 8 27.4 10.3L31 15H51Q58 15 58 22V40H5Z"),
+    box(p.violet, 5, 20, 54, 38, 7.5),
+    // Two tone would set every dot off from its line
+    ...[line("M22 48V30", p.paper.base, 4), line("M22 43Q22 39.5 26 39.5H37Q42 39.5 42 34V30", p.paper.base, 4), dot(22, 49, 4.7, p.paper.base), dot(22, 29.5, 4.7, p.paper.base), dot(42, 29.5, 4.7, p.paper.base)].map((mark) => inTone({ tint: 0, gap: false, join: true }, mark)),
   ]),
   function: icon("Function", "spring", (p) => [
     tube(p.blue, "M36 11Q27.5 5.5 24.5 16.5L17 49Q14.5 60 6.5 54.5", 9),

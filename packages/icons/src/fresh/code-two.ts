@@ -3,6 +3,7 @@ import { dark } from "../illustrated/brands";
 import { code } from "../illustrated/code-paths";
 import type { Shape } from "../illustrated/drawing";
 import { dent, eased, ramp } from "../illustrated/score";
+import { mascots } from "../illustrated/stories/mascots";
 import { zest } from "../illustrated/stories/post";
 import { told } from "../illustrated/told";
 import { box, d, disc, pane, s } from "../pixel/art/kit";
@@ -60,16 +61,12 @@ export const codeTwo: FreshSet = {
     art: { hex: d("leaf", 1, 0, "......33....../....33..33..../..33......33../33..........33/3............3/3............3/3............3/3............3/3............3/3............3/3............3/3............3/33..........33/..33......33../....33..33..../......33......"), j: d("leaf", 5, 5, "..3/..3/..3/..3/..3/33."), s: d("leaf", 9, 5, ".33/3../.3./..3/..3/33.") },
     act: { extra: { req: pane("gold", 7, 0, 2, 2, 6) }, tracks: { req: "1|5 x6 y3|9 x6 y11|13 y14|17 x-6 y11|21 x-6 y3|25", s: "0|24|25 y-1 !|27 y-2|29|32", hex: "0|24 l1|26|32" } },
   },
-  // Fresh from the oven: the bun hops twice, blinks as it lands and opens its mouth
   bunlogo: {
     label: "Bun",
     draw: () => [group("translate(0)", path(code.bun[0], "#fbf0df"), ...[1, 2, 3, 4].map((i) => path(code.bun[i], "#ccbea7")), path(code.bun[5], "#1a1a1a"), path(code.bun[6], "#1a1a1a"), path(code.bun[7], "#b71422"))],
-    score: told(1450, {
-      "0": "@32,56.5 0 | 110 h.82 w1.1 | 300 y-7 h1.07 w.96 out | 460 h.78 w1.13 in | 600 y-5 h1.05 out | 740 h.86 w1.08 in | 960 bounce",
-      "0.5 0.6": "@32,34 0 | 60 | 110 h.12 | 200 | 430 | 470 h.12 | 580 | 710 | 750 h.12 | 860", "0.7": "@32,42.4 0 | 160 | 280 h1.45 w1.08 out | 460 h.7 | 580 h1.4 | 740 h.8 | 900 bounce",
-    }),
+    score: mascots.bunlogo,
     art: { bun: s("bone", 1, 1, "......##....../.....####...../...########.../.############./.############./##############/##############/##############/##############/##############/##############/.############./...########.../.....####....."), folds: d("clay", 6, 1, "..3.3/.3..3/3..3."), eyes: d("coal", 4, 7, "22....22/22....22"), mouth: d("ruby", 7, 10, "33/3.") },
-    act: { fx: "dust 9 8,15 bone 5 | dust 15 8,15 bone 4", tracks: { all: "0|2 h.85 cut|4 y-1|6 y-2|8 y-1|9 h.85 cut|11 y-1|13 y-1|15 h.9 cut|17|26", eyes: "0|2 h.5 cut|4 cut|9 h.5 cut|11 cut|26" } },
+    act: { extra: { _legs: d("clay", 4, 13, "..3..3../..3..3../..33.33.") }, art: { apart: d("clay", 4, 13, ".3....3./3......3/33.....33"), together: d("clay", 4, 13, "...33.../...33.../...3333.") }, tracks: { all: "0|2 h.85 cut|4 cut|24|26 h.85 hold|28 hold|32", "bun folds eyes mouth": "0|4 y-3|6 y-2|8 y-3|10 y-2|12 y-3|14 y-2|16 y-3|18 y-2|20 y-3|22 y-2|24|32", _legs: "4 #apart|6 #apart|7 #together hold|8 #together|9 #apart hold|10 #apart|11 #together hold|12 #together|13 #apart hold|14 #apart|15 #together hold|16 #together|17 #apart hold|18 #apart|19 #together hold|20 #together|22 #apart|23", eyes: "0|6 b.5 hold|22 b.5|24 hold|26 b.5 hold|28 hold|32" } },
   },
   // It strikes: gone in a flash, and down again before you see it move
   vitelogo: {

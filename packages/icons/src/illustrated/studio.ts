@@ -1,5 +1,5 @@
 import { inTone } from "./drawing";
-import { HALF } from "./loops";
+import { HALF, RING, arrow } from "./loops";
 import { bend, ridges } from "./lines";
 import type { Inks } from "./ink";
 import {
@@ -157,7 +157,7 @@ export const studio = {
       32,
       32,
       ...[p.blue, p.sky].map((c, i) =>
-        rotate(i * 180, tube(c, HALF, 7.6))
+        rotate(i * 180, arrow(c, HALF, RING))
       )
     ),
   ]),

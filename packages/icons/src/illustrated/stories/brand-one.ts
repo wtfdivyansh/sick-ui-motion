@@ -1,11 +1,9 @@
-import { dot, group, line } from "../parts";
-import { clamp, dent, eased, hop, jelly, knock, ramp, spring, type Score } from "../score";
+import { group, line } from "../parts";
+import { clamp, dent, eased, hop, jelly, knock, ramp, spring, type Score, type Track } from "../score";
 import { type Spot } from "./media";
 import { tiny, zest } from "./post";
-import { drop } from "./props";
 
 const mid: Spot = [32, 32];
-const blue = { line: "#6172ff", shade: "#6172ff", base: "#6172ff", light: "#6172ff", shine: "#ffffff" };
 
 /** The marks keep their shape: they only move, and come back to exactly where they were. */
 export const brandOne: Record<string, Score> = {
@@ -19,39 +17,6 @@ export const brandOne: Record<string, Score> = {
       const cat = (x: number, y: number, ms: number): Spot => [x + (tilt(ms) * Math.max(0, 50 - y)) / 28, Math.min(59, y + low(ms) - Math.max(0, 50 - y) * 0.1 * dent(ms, 20, 120) * -1)];
       const wag = (ms: number) => 24 * z * Math.sin((ms - 520) / 48) * ramp(ms, 520, 600) * (1 - ramp(ms, 1050, 1230));
       return { "1": { pivot: [32, 32.42], at: (ms) => ({ wide: 1 + 0.05 * z * knock(ms, up + 90, 2.8, 0.3) }) }, "2": { at: () => ({}), bend: cat }, "3": { pivot: [27.6, 45.4], at: (ms) => ({ turn: wag(ms) }), bend: (x, y, ms) => [x, Math.min(59, y + low(ms))] } };
-    },
-  },
-  // Played like the gamepad it looks like: one button, the other, both at once, and it jumps for joy with its eyes shut
-  discordlogo: {
-    ms: 1500,
-    tracks: (how) => {
-      const z = zest[how], left = [90, 470], right = [280], both = 690, up = 800, land = 1090;
-      const press = (list: number[], ms: number) => list.reduce((n, at) => n + dent(ms, at, at + 190), 0) + dent(ms, both, both + 190);
-      const glad = (ms: number) => ramp(ms, up - 40, up + 60) * (1 - ramp(ms, land + 90, land + 210));
-      const eye = (x: number, list: number[]) => ({ pivot: [x, 34.07] as Spot, at: (ms: number) => ({ tall: 1 - 0.5 * press(list, ms) - 0.72 * glad(ms), wide: 1 + 0.1 * press(list, ms) + 0.16 * glad(ms), y: 1.8 * press(list, ms) - 1.5 * glad(ms) }) });
-      return {
-        "0": { pivot: [32, 50], at: (ms) => ({ turn: 7 * z * (press(right, ms) - press(left, ms)) * (1 - ramp(ms, both, both + 20)) + 7 * z * dent(ms, up, land), y: 2.4 * (press(left, ms) + press(right, ms)) - 12 * z * hop(ms, up, land), ...jelly(z * (0.12 * dent(ms, both, both + 160) + 0.17 * dent(ms, land - 20, land + 130) - 0.07 * dent(ms, land + 100, land + 270))) }) },
-        "0.1": eye(22.9, left),
-        "0.2": eye(41, right),
-      };
-    },
-  },
-  // Still the bird it used to be: the upper arms are its wings. Three beats up, a glide, and down on its feet
-  xlogo: {
-    ms: 1700,
-    tracks: (how) => {
-      const z = zest[how], beats = [180, 420, 660], land = 1260;
-      const down = (ms: number) => beats.reduce((n, at) => n + dent(ms, at, at + 230), 0) + 0.62 * (ramp(ms, 880, 1010) - ramp(ms, land - 70, land + 90));
-      const raised = (ms: number) => dent(ms, 0, 200) + 0.5 * dent(ms, land + 20, land + 260);
-      const high = (ms: number) => ramp(ms, 200, 360) * 0.42 + ramp(ms, 440, 600) * 0.33 + ramp(ms, 680, 840) * 0.25 - ramp(ms, 960, land, eased.in);
-      // every slice across an arm moves as one, by how far out along the arm it is, so the arm bends and keeps its width
-      const arm = (along: Spot, wing: Spot, foot: Spot) => ({ at: () => ({}), bend: (x: number, y: number, ms: number): Spot => {
-        const out = ((x - 32) * along[0] + (y - 32) * along[1]) / 21, far = Math.min(1.1, Math.abs(out)) ** 1.5, up = out > 0;
-        const by = up ? far * (9 * down(ms) - 3.4 * raised(ms)) : 4 * far * high(ms), [across, low] = up ? wing : foot;
-        return [x + across * by, y + low * by - 6 * high(ms) + z * 1.8 * dent(ms, land - 10, land + 190) * (up ? 1 + far : 1 - far)];
-      } });
-      const left = arm([-0.566, -0.824], [-0.62, 0.78], [-0.95, -0.2]), right = arm([0.652, -0.758], [0.62, 0.78], [0.95, -0.2]);
-      return { "1": left, "2": right, "3": right };
     },
   },
   // The dot of the i goes over to the n to say hello, and comes back
@@ -76,42 +41,6 @@ export const brandOne: Record<string, Score> = {
       return { "3": round(0), "1": round(1), "0": round(2), "2": round(3) };
     },
   },
-  // Pressed: play opens into pause while the video runs along the bottom, and closes into play at the end
-  youtubelogo: {
-    ms: 1650,
-    cast: () => [line("M12 46H52", "#ffffff", 3)],
-    tracks: (how) => {
-      const z = zest[how], press = 130, end = 1180;
-      const open = (ms: number) => ramp(ms, press, press + 190) - ramp(ms, end, end + 190);
-      // from left to right: a bar, the side of the gap, the thread between them, the other side, the other bar
-      const spots: [number, number][] = [[26.17, 26.4], [33, 30.9], [33.3, 30.9], [33.6, 35.9], [33.9, 35.9], [41.07, 40.4]];
-      const across = (x: number) => { const i = Math.max(1, spots.findIndex(([at]) => at >= x - 0.02)), [a, from] = spots[i - 1], [b, to] = spots[i]; return from + ((to - from) * (x - a)) / (b - a); };
-      const deep = (x: number) => clamp((x - 33) / 0.3) * clamp((33.9 - x) / 0.3);
-      return {
-        "0": { pivot: mid, at: (ms) => ({ wide: 1 - 0.08 * z * (dent(ms, press - 100, press + 120) + 0.7 * dent(ms, end - 70, end + 120)) + 0.05 * z * (knock(ms, press + 60, 3, 0.3) + knock(ms, end + 70, 3, 0.3)) }) },
-        "1": { pivot: [33, 32], at: (ms) => ({ wide: 1 - 0.2 * dent(ms, press - 100, press + 120) + 0.12 * z * knock(ms, press + 80, 2.8, 0.28) + 0.2 * z * knock(ms, end + 90, 2.8, 0.28) }), bend: (x, y, ms) => {
-          const t = open(ms);
-          if (!t) return [x, y];
-          const side = x < 26.3 ? (y - 32) / 8.47 : x > 41 ? (y - 32) / 0.05 : Math.sign(y - 32), Y = 32 + 8.3 * side * (1 - deep(x));
-          return [x + (across(x) - x) * t, y + (Y - y) * t];
-        } },
-        a: { at: (ms) => ({ drawn: ramp(ms, press + 130, end - 20, eased.even), seen: ms > press + 160 ? 1 - ramp(ms, end + 60, end + 190) : 0 }) },
-      };
-    },
-  },
-  // Comes up from the bottom edge, and there is something new for you
-  facebooklogo: {
-    ms: 1450,
-    cast: () => [group("translate(0)", dot(51, 13, 10, "#ffffff"), dot(51, 13, 7.6, "#fa383e"))],
-    tracks: (how) => {
-      const z = zest[how], up = 200, news = 520;
-      return {
-        "0": { pivot: mid, at: (ms) => ({ wide: 1 - 0.05 * z * dent(ms, 0, 240), turn: 5 * z * knock(ms, news, 3.4, 0.2) }) },
-        "1": { pivot: [34, 58.6], at: (ms) => ({ tall: ms < up ? tiny(1 - ramp(ms, 0, 150, eased.in)) : tiny(spring(ms, up, 2.7, 0.72)), wide: 1, turn: 5 * z * knock(ms, news, 3.4, 0.2), seen: ms < 146 || ms > up + 15 ? 1 : 0 }) },
-        a: { pivot: [51, 13], at: (ms) => { const t = spring(ms, news - 20, 3, 0.3) * (1 - ramp(ms, 1130, 1260, eased.in)); return { wide: tiny(t), seen: t > 0.03 ? 1 : 0 }; } },
-      };
-    },
-  },
   // The four strands pull out, one by one, and are woven tight again
   slacklogo: {
     ms: 1300,
@@ -121,18 +50,47 @@ export const brandOne: Record<string, Score> = {
       return { "0": strand(0, -1, 0), "1": strand(1, 0, -1), "2": strand(2, 1, 0), "3": strand(3, 0, 1) };
     },
   },
-  // The whale goes under, comes up, and blows
+  // Moby tosses its containers up and they stack themselves back on, row by row. It laughs as the last one lands
   dockerlogo: {
-    ms: 1600,
-    cast: () => [drop(blue, 0, 0, 0.62), drop(blue, 0, 0, 0.5), drop(blue, 0, 0, 0.5)],
+    ms: 1450,
+    cast: () => [group("translate(0)", line("M17.8 39.6Q20.6 35.8 23.4 39.6", "#ffffff", 1.3))],
     tracks: (how) => {
-      const z = zest[how], blow = 640;
-      const wet = (i: number, x: number, high: number) => ({ pivot: [0, 0] as Spot, at: (ms: number) => { const t = ramp(ms, blow + 25 * i, blow + 430, eased.even); return { x: 18 + x * t, y: 14 - high * 4 * t * (1 - t) + 4 * t, turn: x * 7 * t, wide: tiny(1 - 0.35 * t), seen: t > 0 && t < 1 ? 1 - ramp(t, 0.75, 1) : 0 }; } });
+      const z = zest[how], toss = 190, lands = [450, 485, 520, 555, 590, 645, 680, 715, 830], last = lands[8], deck = 32;
+      const boxes: Spot[] = [[11.85, 28.6], [17.82, 28.6], [23.8, 28.6], [29.76, 28.6], [35.66, 28.6], [17.82, 22.7], [23.8, 22.7], [29.76, 22.7], [29.76, 16.7]];
+      const press = (ms: number) => z * (0.24 * dent(ms, 20, toss + 40) - 0.13 * dent(ms, toss - 10, toss + 190) + lands.slice(0, 8).reduce((n, at) => n + 0.03 * dent(ms, at - 15, at + 110), 0) + 0.24 * dent(ms, last - 15, last + 140) - 0.09 * dent(ms, last + 95, last + 270));
+      const low = (ms: number) => z * (1.6 * dent(ms, 20, toss + 60) - 3.4 * dent(ms, toss, toss + 270) + 2.6 * dent(ms, last - 10, last + 170));
+      const tilt = (ms: number) => z * (3 * dent(ms, 20, toss) - 3 * dent(ms, toss - 20, toss + 260));
+      const glad = (ms: number) => ramp(ms, last - 10, last + 50) * (1 - ramp(ms, last + 300, last + 350));
+      const waits = (ms: number) => ramp(ms, toss, toss + 80) * (1 - ramp(ms, last - 40, last));
+      const whale: Track = { pivot: [30, 49.85], at: (ms) => ({ y: low(ms), turn: tilt(ms), ...jelly(press(ms)) }) };
+      // where the back of the whale has gone, for whatever stands on it
+      const carried = (x: number, y: number, ms: number) => {
+        const p = press(ms), a = (tilt(ms) * Math.PI) / 180, X = (x - 30) * (1 + p * 0.8), Y = (deck - 49.85) * (1 - p) + (y - deck);
+        return { x: 30 + X * Math.cos(a) - Y * Math.sin(a) - x, y: 49.85 + X * Math.sin(a) + Y * Math.cos(a) + low(ms) - y, turn: tilt(ms) };
+      };
+      // the middle of its mouth, between the two lips
+      const lip = (x: number) => (x < 12 ? 43.63 + (x - 7.4) * 0.015 : 43.7 - (x - 12) ** 2 * 0.026);
+      const wag = (ms: number) => z * (0.5 * dent(ms, 20, toss + 20) - 0.6 * dent(ms, toss - 40, toss + 260) + 0.45 * Math.sin((ms - last) / 42) * ramp(ms, last, last + 60) * (1 - ramp(ms, last + 260, last + 380)));
       return {
-        "0": { pivot: [30, 40], at: (ms) => ({ y: 9 * ramp(ms, 40, 260) - 9 * spring(ms, 320, 2, 0.32), turn: z * (7 * dent(ms, 0, 330) - 8 * dent(ms, 290, 620)) + 2 * z * knock(ms, 640, 1.8, 0.2), ...jelly(0.1 * z * dent(ms, blow - 130, blow + 60)) }) },
-        a: wet(0, 0.5, 11),
-        b: wet(1, -9, 8),
-        c: wet(2, 9, 8),
+        "0": whale,
+        "0.0": { at: () => ({}), bend: (x, y, ms) => {
+          const by = wag(ms) * eased.soft(clamp((x - 42) / 11)), X = x - 47, Y = y - 31;
+          return [47 + X * Math.cos(by) - Y * Math.sin(by), 31 + X * Math.sin(by) + Y * Math.cos(by)];
+        } },
+        // its lower lip drops while it stares up, and further when it laughs
+        "0.1": { at: () => ({}), bend: (x, y, ms) => [x, y + (y > lip(x) ? Math.sin(Math.PI * clamp((x - 7.4) / 11)) ** 0.8 * (1.1 * waits(ms) + 3.1 * glad(ms)) : 0)] },
+        "0.2": { pivot: [20.2, 40.54], at: (ms) => ({ y: -1.1 * waits(ms), wide: 1 + 0.55 * waits(ms), tall: tiny((1 + 0.55 * waits(ms) - 0.7 * dent(ms, 40, toss)) * (1 - glad(ms))), seen: glad(ms) > 0.6 ? 0 : 1 }) },
+        "0.2.1": { at: (ms) => ({ x: 0.35 * waits(ms), y: -0.55 * waits(ms) }) },
+        a: { ...whale, at: (ms) => ({ ...whale.at(ms), seen: ramp(ms, last + 20, last + 45) * (1 - ramp(ms, last + 305, last + 328)) }) },
+        ...Object.fromEntries(boxes.map(([x, y], i): [string, Track] => {
+          const land = lands[i], up = toss + 4 * (8 - i), high = i === 8 ? 18 : 5 + 14 * ((land - up) / 1000);
+          return [String(i + 1), { pivot: [x, y], at: (ms) => {
+            const air = ms > up && ms < land, by = carried(x, y, ms), t = clamp((ms - up) / (land - up));
+            if (!air) return { ...by, turn: by.turn + (ms >= land ? 360 : 0), ...jelly(0.22 * z * dent(ms, land - 10, land + 120)) };
+            const from = carried(x, y, up), to = carried(x, y, land);
+            return { x: from.x + (to.x - from.x) * t + (x - 23.8) * 0.22 * 4 * t * (1 - t), y: from.y + (to.y - from.y) * t - high * z * 4 * t * (1 - t), turn: from.turn + (360 + to.turn - from.turn) * t };
+          } }];
+        })),
       };
     },
   },

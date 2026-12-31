@@ -1,5 +1,5 @@
 import { inTone } from "../illustrated/drawing";
-import { AROUND, whole } from "../illustrated/loops";
+import { AROUND, RING, arrow, whole } from "../illustrated/loops";
 import { box, bust, dot, form, group, line, oval, path, pearl, rect, tube } from "../illustrated/parts";
 import { behind, rays, ring } from "../illustrated/stories/props";
 import { told } from "../illustrated/told";
@@ -30,8 +30,8 @@ export const aiTwo: FreshSet = {
   },
   humaninloop: {
     label: "Human in the loop",
-    draw: (p) => [group("translate(0)", whole(tube(p.violet, AROUND, 6.6))), bust(p.gold, 31, 36, 0.52)],
-    score: told(1500, { "0": "@32,33 0 | 130 r12 | 420 r-180 | 760 r-180 | 780 r-172 | 1080 r-372 out | 1220 r-360 | 1400 r-360", "1": "@32,47 0 | 420 | 500 h.9 y1 | 600 h1.05 | 690 h.9 y1 | 820 bounce" }),
+    draw: (p) => [group("translate(0)", whole(arrow(p.violet, AROUND, RING))), bust(p.gold, 32, 32.7, 0.52)],
+    score: told(1500, { "0": "@32,33 0 | 130 r12 | 420 r-180 | 760 r-180 | 780 r-172 | 1080 r-372 out | 1220 r-360 | 1400 r-360", "1": "@32,45 0 | 420 | 500 h.9 y1 | 600 h1.05 | 690 h.9 y1 | 820 bounce" }),
     art: { ring: geoPart("amethyst", hoop(330, 20, { r: 6.6, thick: 1.8, head: 2.8 })), head: disc("gold", 6, 4, 4), body: s("gold", 5, 8, ".####./######/######") },
     act: { fx: "twinkle 9 12,4 gold 4", tracks: { ring: "@8,8 0|2 r-60 cut|4 r-120 cut|6 r-180 cut|12 r-240 cut|14 r-300 cut|16 cut|20", head: "0|7 y1|9|10 y1|12|20" } },
   },

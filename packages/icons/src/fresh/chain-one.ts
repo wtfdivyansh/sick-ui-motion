@@ -1,6 +1,7 @@
 import { dot, group, path } from "../illustrated/parts";
 import { dark } from "../illustrated/brands";
 import { dent, eased, knock, ramp } from "../illustrated/score";
+import { products } from "../illustrated/stories/products";
 import { zest } from "../illustrated/stories/post";
 import { told } from "../illustrated/told";
 import { web3 } from "../illustrated/web3-paths";
@@ -15,22 +16,12 @@ const coin = (m: Parameters<typeof disc>[0]) => { const round = disc(m, 0, 0, 16
 
 /** Chains and coins. The marks are the projects' own and are not repainted. */
 export const chainOne: FreshSet = {
-  // A coin toss: up, over twice, and down flat
   bitcoinlogo: {
     label: "Bitcoin",
     draw: () => [group("translate(0)", dot(32, 32, 28, "#f7931a"), fine(0.8, path(web3.bitcoin[0], white)))],
-    score: {
-      ms: 1350,
-      tracks: (how) => {
-        const z = zest[how], up = 150, down = 800;
-        return { "0": { pivot: [32, 60], at: (ms) => {
-          const u = Math.min(1, Math.max(0, (ms - up) / (down - up))), over = Math.cos(4 * Math.PI * eased.soft(u)), hit = dent(ms, down - 10, down + 190), press = dent(ms, 0, up + 30);
-          return { y: -15 * z * 4 * u * (1 - u), wide: 1 + 0.07 * (press + hit) * z, tall: Math.max(0.05, Math.abs(over)) * (1 - 0.11 * z * press - 0.13 * z * hit + 0.06 * z * knock(ms, down + 150, 3, 0.26)), turn: 5 * z * knock(ms, down, 2.6, 0.2) };
-        } } };
-      },
-    },
+    score: products.bitcoinlogo,
     art: { coin: coin("copper"), b: d("paper", 5, 3, "..5.5../5555.../.5..5../.5..5../.555.../.5..5../.5...5./.5...5./5555.../..5.5..") },
-    act: { tracks: { "coin b": "@8,8 0|2 h.9 y1 cut|4 y-3 h.4 cut|5 y-5 h.12 cut|6 y-6 h.7 cut|8 y-6 h.12 cut|9 y-5 h.7 cut|10 y-3 h1 cut|12 y1 h.85 cut|14 cut|18" } },
+    act: { extra: { pick: d("steel", 9, 0, "..4444.../.4..544../4....554./.....5.44/....5..../....5..../....5....") }, fx: "hit 8 9,5 gold 7 | hit 16 9,5 gold 7", tracks: { pick: "@16,7 0 x5 r30|4 x3 r35|7 x1 r-15 in|9 x1 r-15|12 x3 r35|15 x1 r-15 in|17 x1 r-15|20 x3 r20|22 x6 r30", "coin b": "0|7|8 x-1 y1 hold|9 x-1 y1|10 x1 hold|11 x1|12 hold|15|16 x-1 y1 hold|17 x-1 y1|18 x1 hold|19 x1|20 hold|34" } },
   },
   // The Merge: the two halves come apart, and are one again
   ethereumlogo: {
@@ -119,15 +110,12 @@ export const chainOne: FreshSet = {
     art: { coin: coin("sapphire"), a: d("paper", 4, 5, ".55..55./......../55....55/55....55/......../.55..55."), b: d("paper", 3, 3, "....55..../........../.5......5./........../........../........../........../.5......5./........../....55...."), c: d("paper", 1, 1, "..5........5../............../5............5/............../............../............../............../............../............../............../............../5............5/............../..5........5..") },
     act: { tracks: { a: "@c 0|2 w.6 h.6 cut|4 !|6|18", b: "0|2 s0|6 !|8|18", c: "0|2 s0|8 !|10|18" } },
   },
-  // To the moon: it shakes, takes off, and comes back down
   dogecoinlogo: {
     label: "Dogecoin",
     draw: () => [group("translate(0)", dot(32, 32, 28, "#c2a633"), fine(0.7, path(web3.dogecoin.join(""), white)))],
-    score: told(1500, {
-      "0": "@32,60 0 | 60 x-1 h.95 | 110 x1.2 h.92 | 160 x-1.2 h.9 | 210 x1.2 h.88 w1.05 | 440 y-24 h1.14 w.92 s1 in | 520 y-38 h1.14 w.92 s0 | 640 y-38 r-14 s0 cut | 720 y-28 r-12 s1 | 940 y0 r-3 h.86 w1.07 in | 1200 bounce",
-    }),
+    score: products.dogecoinlogo,
     art: { coin: coin("gold"), sign: d("paper", 4, 3, ".55555../.55..55./.55...55/.55...55/5555..55/5555..55/.55...55/.55...55/.55..55./.55555..") },
-    act: { fx: "dust 5 8,15 gold 6 | dust 15 8,15 gold 6", tracks: { "coin sign": "0|2 j1 y1 h.9|4 j1 y1 h.85|6 y-6 cut|7 y-14 in s0|9 y-14 s0|10 y-9 s1 cut|12 y1 h.85 in|14 y-1 cut|16|20" } },
+    act: { extra: { dog: d("copper", 2, 1, ".33......33./.333....333./.3444444443./.4445445444./444444444444/444444444444/445544445544/455555555554/555555555555/555555555555/.5555555555./..55555555.."), look: d("coal", 4, 6, "11....11/11....11"), nose: d("coal", 7, 9, "11/11") }, art: { wink: d("coal", 4, 6, "11....../11...111") }, tracks: { "coin sign": "@8,8 0|2 y1|4 w.6 y-1 cut|6 w.15 y-2 cut|8 w.6 y-1 cut|10 cut|22|24 w.6 y-1 cut|26 w.15 y-2 cut|28 w.6 y-1 cut|30 cut|36", sign: "0|6|7 s0 hold|25 s0|26 hold|36", dog: "@8,8 6 w.6 y-1 cut|8 w.6 y-1 cut|10 cut|22 cut|24 w.6 y-1 cut", look: "10|14 #wink hold|18 #wink|19 hold|22", nose: "10|22" } },
   },
   // Energy runs round the facets, and the last one makes it jump
   tronlogo: {

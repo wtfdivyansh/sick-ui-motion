@@ -1,4 +1,4 @@
-import { AROUND } from "./loops";
+import { AROUND, ARROW, arrow as turning } from "./loops";
 import { group, move, slide, tile, tilt, type Drawing } from "./drawing";
 import type { Paint } from "./ink";
 import { tube } from "./parts";
@@ -42,7 +42,7 @@ export const navigation = {
     label: "Refresh",
     draw: ({ green: p }) => [
       group("translate(0)", move(32, 33, [], [
-        tube(p, AROUND, 9.8),
+        turning(p, AROUND, ARROW),
       ], 610, 0, "rotate(360deg)")),
     ],
   },

@@ -1,7 +1,12 @@
+import { arrow } from "../illustrated/loops";
 import { badge, box, burst, dot, form, group, line, oval, path, pearl, star, tube } from "../illustrated/parts";
+import { inTone } from "../illustrated/drawing";
+import type { Paint } from "../illustrated/ink";
 import { told } from "../illustrated/told";
 import { box as slab, d, disc, geo, geoPart, pane, s } from "../pixel/art/kit";
 import type { FreshSet } from "./kind";
+
+const folder = (c: Paint, x: number, y: number) => group("translate(0)", form(c, `M${x} ${y + 5}Q${x} ${y} ${x + 5} ${y}H${x + 12}Q${x + 14} ${y} ${x + 15.5} ${y + 1.8}L${x + 18} ${y + 5}H${x + 33}Q${x + 38} ${y + 5} ${x + 38} ${y + 10}V${y + 24}H${x}Z`), box(c, x, y + 9, 38, 27, 6));
 
 export const gitThree: FreshSet = {
   releasetag: {
@@ -13,17 +18,18 @@ export const gitThree: FreshSet = {
   },
   revertcommit: {
     label: "Revert commit",
-    draw: (p) => [tube(p.slate, "M5 45H59", 7.5), pearl(40, 45, 9.5, p.blue), tube(p.gold, "M47 26Q43 12 29.5 12Q19 12 13 21.5", 7), tube(p.gold, "M12 10.5V22.5H24", 7)],
+    draw: (p) => [tube(p.slate, "M5 45H59", 6.4), pearl(40, 45, 9.5, p.blue), arrow(p.gold, "M47 26Q43 12 29.5 12Q19 12 13 21.5", 5.8), arrow(p.gold, "M12 10.5V22.5H24", 5.8)],
     score: told(1200, { "1": "@40,45 0 | 130 x3 | 420 x-24 out | 600 x-22 | 860 x2 | 1040", "2": "0 | 60 d0 cut | 180 d0 | 400 d1 out | 900", "3": "@28,24 0 | 60 r60 x20 y-6 s0 cut | 180 r60 x14 y-8 s0 | 400 r-10 s1 out | 620 bounce" }),
     art: { rail: pane("steel", 1, 11, 14, 2, 3), ball: disc("sapphire", 8, 9, 6), arc: d("gold", 5, 2, ".5555../5....5./......5"), tip: d("gold", 3, 3, "5..../55.../55555/555../5....") },
     act: { fx: "windleft 4 13,12 sapphire", tracks: { ball: "0|2 x1|4 x-3|6 x-6|10 x-6|12 x-2|14|18", arc: "@r 0|2 s0|4 a-.5 cut|6 a1 cut|18", tip: "0|2 s0|6 !|8|18" } },
   },
+  // Two of the folder that `repository` is. The second comes out of the first
   clonerepo: {
     label: "Clone repository",
-    draw: (p) => [group("translate(0)", box(p.sky, 22, 5, 36, 42, 6), line("M31 7V45", p.sky.line, 2.4), line("M39 16H50", p.sky.line, 3.4)), group("translate(0)", box(p.violet, 6, 17, 36, 42, 6), line("M15 19V57", p.violet.line, 2.4), line("M23 29H34M23 38H30", p.violet.line, 3.4))],
-    score: told(1100, { "0": "@32,32 0 | 170 x-15 y11 in | 330 x-15 y11 | 520 x4 y-3 out | 760 bounce", "1": "@24,59 0 | 160 | 250 h.93 w1.05 | 340 h.93 w1.05 | 520 h1.05 | 760 bounce" }),
-    art: { b: slab("gem", 6, 1, 8, 10), bl: d("coal", 8, 1, "1/1/1/1/1/1/1/1/1/1"), a: slab("amethyst", 2, 5, 8, 10), al: d("coal", 4, 5, "1.../1.../1.55/1.../1.5./1.../1.../1.../1.../1...") },
-    act: { fx: "hit 8 11,4 gem 5", tracks: { "b bl": "0|2 x-4 y4|6 x-4 y4|8 x1 y-1 !|10|18", "a al": "0|2 y1|4 l1|6 x-1|8|18" } },
+    draw: (p) => [folder(p.sky, 21, 4), group("translate(0)", folder(p.violet, 5, 23), ...[line("M12.5 45.5H35.5", p.paper.base, 3.6), dot(24, 45.5, 5, p.paper.base)].map((mark) => inTone({ tint: 0, gap: false, join: true }, mark)))],
+    score: told(1100, { "0": "@32,32 0 | 170 x-16 y19 in | 330 x-16 y19 | 520 x4 y-3 out | 760 bounce", "1": "@24,59 0 | 160 | 250 h.93 w1.05 | 340 h.93 w1.05 | 520 h1.05 | 760 bounce" }),
+    art: { b: s("gem", 6, 1, "####....../##########/##########/##########/##########/##########/##########/##########"), a: s("amethyst", 0, 6, "#####....../###########/###########/###########/###########/###########/###########/###########/###########"), al: d("paper", 1, 10, "...555.../555555555/...555...") },
+    act: { fx: "hit 8 11,4 gem 5", tracks: { b: "0|2 x-5 y5|6 x-5 y5|8 x1 y-1 !|10|18", "a al": "0|2 y1|4 l1|6 x-1|8|18" } },
   },
   submodule: {
     label: "Submodule",

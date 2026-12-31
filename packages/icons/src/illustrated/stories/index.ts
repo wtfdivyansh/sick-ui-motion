@@ -65,10 +65,13 @@ import { brandThree } from "./brand-three";
 import { brandFour } from "./brand-four";
 import { brandFive } from "./brand-five";
 import { brandSix } from "./brand-six";
+import { mascots } from "./mascots";
+import { products } from "./products";
+import { trades } from "./trades";
 import { flow } from "./flow";
 import { lab } from "./lab";
 import { minds } from "./minds";
 import { quest } from "./quest";
 import { trips } from "./trips";
 
-export const stories: Stories = { ...scored, ...post, ...daily, ...media, ...marks, ...lively, ...going, ...sky, ...desk, ...pages, ...life, ...trips, ...money, ...care, ...second, ...moves, ...homely, ...hello, ...guard, ...play, ...outing, ...nature, ...orbit, ...quest, ...minds, ...flow, ...lab, ...finding, ...ledger, ...office, ...people, ...saying, ...setting, ...capture, ...keeping, ...devices, ...machines, ...building, ...editing, ...webOne, ...webTwo, ...webThree, ...webFour, ...webFive, ...webSix, ...webSeven, ...webEight, ...webNine, ...webTen, ...webEleven, ...webTwelve, ...webThirteen, ...webFourteen, ...webFifteen, ...webSixteen, ...webSeventeen, ...webEighteen, ...webNineteen, ...webTwenty, ...aiOne, ...aiTwo, ...aiThree, ...aiFour, ...aiFive, ...brandOne, ...brandTwo, ...brandThree, ...brandFour, ...brandFive, ...brandSix, ...freshScores };
+export const stories: Stories = { ...scored, ...post, ...daily, ...media, ...marks, ...lively, ...going, ...sky, ...desk, ...pages, ...life, ...trips, ...money, ...care, ...second, ...moves, ...homely, ...hello, ...guard, ...play, ...outing, ...nature, ...orbit, ...quest, ...minds, ...flow, ...lab, ...finding, ...ledger, ...office, ...people, ...saying, ...setting, ...capture, ...keeping, ...devices, ...machines, ...building, ...editing, ...webOne, ...webTwo, ...webThree, ...webFour, ...webFive, ...webSix, ...webSeven, ...webEight, ...webNine, ...webTen, ...webEleven, ...webTwelve, ...webThirteen, ...webFourteen, ...webFifteen, ...webSixteen, ...webSeventeen, ...webEighteen, ...webNineteen, ...webTwenty, ...aiOne, ...aiTwo, ...aiThree, ...aiFour, ...aiFive, ...brandOne, ...brandTwo, ...brandThree, ...brandFour, ...brandFive, ...brandSix, ...mascots, ...products, ...trades, ...freshScores };

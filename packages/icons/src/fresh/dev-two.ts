@@ -1,4 +1,4 @@
-import { BACK, whole } from "../illustrated/loops";
+import { BACK, RING, arrow, whole } from "../illustrated/loops";
 import { badge, box, dot, form, group, line, oval, path, pearl, tube } from "../illustrated/parts";
 import { behind, note } from "../illustrated/stories/props";
 import { told } from "../illustrated/told";
@@ -47,8 +47,8 @@ export const devTwo: FreshSet = {
   },
   rollback: {
     label: "Rollback",
-    draw: (p) => [group("translate(0)", whole(tube(p.gold, BACK, 7.6))), box(p.blue, 25.5, 26, 16, 16, 4.2), line("M30.5 34H36.5", p.blue.line, 3)],
-    score: told(1300, { "0": "@33,32 0 | 140 r14 | 620 r-372 | 820 r-360 | 1200 r-360", "1 2": "@33.5,34 0 | 240 w.05 in | 300 w1 out | 420 w.05 in | 500 w1 out | 620 z1.16 | 820 bounce", "a": "@33.5,34 240 w.05 | 300 w1 | 380 w1 | 420 w.05 in" }, (p) => [box(p.rose, 25.5, 26, 16, 16, 4.2)]),
+    draw: (p) => [group("translate(0)", whole(arrow(p.gold, BACK, RING))), box(p.blue, 24, 25, 16, 16, 4.2), line("M29 33H35", p.blue.line, 3)],
+    score: told(1300, { "0": "@32,33 0 | 140 r14 | 620 r-372 | 820 r-360 | 1200 r-360", "1 2": "@32,33 0 | 240 w.05 in | 300 w1 out | 420 w.05 in | 500 w1 out | 620 z1.16 | 820 bounce", "a": "@32,33 240 w.05 | 300 w1 | 380 w1 | 420 w.05 in" }, (p) => [box(p.rose, 24, 25, 16, 16, 4.2)]),
     art: { ring: geoPart("gold", hoop(300, -20, { r: 6, thick: 2, head: 3 })), cube: slab("sapphire", 6, 6, 4, 4) },
     act: { fx: "hit 12 8,8 sapphire 4", tracks: { ring: "@8,8 0|2 r-60 cut|4 r-120 cut|6 r-180 cut|8 r-240 cut|10 r-300 cut|12 cut|18", cube: "0|4 ruby|6 ruby|8 gold|10 gold|12 sapphire !|14|18" } },
   },

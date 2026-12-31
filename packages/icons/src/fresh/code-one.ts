@@ -2,8 +2,10 @@ import { dot, group, line, oval, path, rect } from "../illustrated/parts";
 import { dark } from "../illustrated/brands";
 import { code } from "../illustrated/code-paths";
 import type { Shape } from "../illustrated/drawing";
-import { dent, eased, ramp } from "../illustrated/score";
+import { eased, ramp } from "../illustrated/score";
+import { products } from "../illustrated/stories/products";
 import { zest } from "../illustrated/stories/post";
+import { trades } from "../illustrated/stories/trades";
 import { told } from "../illustrated/told";
 import { box, d, disc, geo, geoPart, pane, s } from "../pixel/art/kit";
 import type { FreshSet } from "./kind";
@@ -18,56 +20,35 @@ const firm = (outline: string, colour: string): Shape => ({ ...path(outline, col
 
 /** Frameworks and languages for the web. The marks are their owners' own and are not repainted. */
 export const codeOne: FreshSet = {
-  // State changes in the nucleus, and each orbit turns right over once, one after the other
+  // It is put between brackets, as a component is written, and is rendered
   reactlogo: {
     label: "React",
     draw: () => [turned(0), turned(60), turned(120), dot(32, 32, 5, cyan)],
-    score: {
-      ms: 1500,
-      tracks: (how) => {
-        const z = zest[how];
-        const orbit = (at: number) => ({ pivot: [32, 32] as [number, number], at: (ms: number) => ({ wide: 1, tall: Math.cos(2 * Math.PI * ramp(ms, at, at + 760)) }) });
-        return {
-          "0.0": orbit(130), "1.0": orbit(260), "2.0": orbit(390),
-          "3": { pivot: [32, 32], at: (ms) => ({ wide: 1 - 0.3 * z * dent(ms, 0, 230) + 0.4 * z * dent(ms, 130, 480) + 0.18 * z * dent(ms, 1020, 1260) }) },
-        };
-      },
-    },
+    score: trades.reactlogo,
     art: { flat: geoPart("gem", orbit(0), { bare: true }), up: geoPart("gem", orbit(60), { bare: true }), down: geoPart("gem", orbit(120), { bare: true }), core: s("gem", 6, 6, ".##./####/####/.##.") },
-    act: { fx: "ring 5 8,8 gem 5", tracks: { core: "@c 0|2 l1|4 !|6|22", flat: "@c 0|6 h.5 cut|8 h.2 cut|10 h.6 cut|12|22", up: "@c 0|9 w.6 cut|11 w.3 cut|13 w.7 cut|15|22", down: "@c 0|12 w.6 cut|14 w.3 cut|16 w.7 cut|18|22" } },
+    act: { extra: { mini: d("gem", 3, 5, ".3..3./..33../333333/..33../.3..3."), open: d("gem", 0, 5, "..3/.3./3../.3./..3"), close: d("gem", 9, 5, "..3.3../..3..3./.3....3/.3...3./3...3..") }, fx: "ring 21 8,8 gem 5", tracks: { "flat up down core": "@c 0|2 w.6 h.6 cut|4 s0 hold|20 w.7 h.7 hold|22 l1 cut|24|34", mini: "@c 4|10 l1 hold|12 hold|16 l1 hold|18 hold|20", open: "4 x-2|6 x0|16|18 x1|20 x-2", close: "8 x2|10 x0|16|18 x-1|20 x2" } },
   },
-  // Both letters are deleted and typed again, behind a blinking caret
   typescriptlogo: {
     label: "TypeScript",
     draw: () => [dark("#3178c6"), firm(code.typescript[1], white), firm(code.typescript[2], white)],
-    score: told(1650, {
-      "2": "0 | 200 | 201 s0 cut | 950 s0 | 951 y3 w.8 s1 cut | 1140 bounce", "1": "@23,54.8 0 | 330 | 331 s0 cut | 690 s0 | 691 y3 w.8 s1 cut | 880 bounce",
-      "a": "60 | 200 | 201 x-19.5 cut | 330 x-19.5 | 331 x-43 cut | 440 x-43 | 441 x-43 s0 cut | 560 x-43 s0 | 561 x-43 cut | 690 x-43 | 691 x-19.5 cut | 950 x-19.5 | 951 cut | 1080 | 1081 s0 cut | 1200 s0 | 1201 cut | 1330 | 1331 s0 cut",
-    }, () => [rect(55.3, 26.6, 2, 28.2, 1, white)]),
+    score: products.typescriptlogo,
     art: { tile: box("sapphire", 0, 0, 16, 16, 2), t: d("paper", 2, 7, "55555/..5../..5../..5../..5../..5../..5.."), s: d("paper", 9, 7, ".5555/5..../5..../.555./....5/....5/5555.") },
-    act: { extra: { caret: pane("gem", 14, 7, 1, 7, 6) }, tracks: { s: "0|5 s0 cut|24 cut !|26|32", t: "0|8 s0 cut|17 cut !|19|32", caret: "1|5 x-6 cut|8 x-13 cut|11 x-13 s0 cut|14 x-13 cut|17 x-6 cut|24 cut|27 s0 cut|30 cut|32" } },
+    act: { extra: { wrong: d("ruby", 2, 13, ".33.33.33.33/3..3..3..3..") }, tracks: { "t s": "0|2 y-2|16 y-2|18 y-2|34 y-2 s1|35", wrong: "@l 3 a.2 cut|8 a1 lin|15|17 a.2 lin", t: "0|8 x1 hold|9 x-1 hold|10 x1 hold|11 x-1 hold|12 hold|18 y-2|20 y2|34 y2|35", s: "0|8 x1 hold|9 x-1 hold|10 x1 hold|11 x-1 hold|12 hold|20|22 y-2|24 y2|34 y2|35" } },
   },
-  // Loose and quick: one letter jumps while the other is still in the air
   javascriptlogo: {
     label: "JavaScript",
     draw: () => [dark("#f7df1e"), firm(code.javascript[1], "#000000"), firm(code.javascript[2], "#000000")],
-    score: told(1400, {
-      "1": "@27,55 0 | 110 h.8 w1.12 | 330 y-15 r-16 h1.08 out | 540 h.78 w1.14 in | 660 y-4 h1.05 out | 780 h.92 in | 960 bounce",
-      "2": "@46,41 0 | 230 y2 h.84 w1.1 | 400 y-13 r130 out | 660 y1 r360 h.84 w1.1 in | 780 y-3 r360 h1.05 out | 900 r360 h.94 in | 1080 r360 bounce",
-    }),
+    score: products.javascriptlogo,
     art: { tile: box("gold", 0, 0, 16, 16, 1), j: d("coal", 4, 7, "...2/...2/...2/...2/...2/2..2/.22."), s: d("coal", 10, 7, ".222/2.../2.../.22./...2/...2/222.") },
-    act: { tracks: { j: "0|2 h.8 cut|4 y-3|6 y-4|8 y-2|10 y0 h.8 cut|12|26", s: "0|5 h.8 cut|7 y-3|9 y-4|11 y-2|13 y0 h.8 cut|15|26" } },
+    act: { extra: { arrow: d("paper", 3, 1, "5..../55.../555../5555./55555/55.../5.5.."), edge: d("coal", 2, 0, "11...../1.1..../1..1.../1...1../1....1./1.....1/1..1111/1.1.1../11.1.1./....11.") }, tracks: { "arrow edge": "0 x9 y-3|5 out|7 y1|9|14|16 y1|18|21|24 x9 y-3 in", j: "0|7 h.8 cut|9 y-2|11 y-2|13 h.8 cut|14 cut|16 h.8 cut|18 y-3|20 y-3|22 h.8 cut|24 cut|34", s: "0|8 h.8 cut|10 y-2|12 y-2|14 h.8 cut|15 cut|17 h.8 cut|19 y-3|21 y-3|23 h.8 cut|25 cut|34" } },
   },
-  // The bars spring across one after another, and the last one flicks the ball
+  // The ball springs back over the bars and bounces home along them
   motionlogo: {
     label: "Framer Motion",
     draw: () => [dark("#fff312"), ...code.motion.map((mark) => firm(mark, "#0a0a0a"))],
-    score: told(1500, {
-      "1": "@15,32 0 | 170 x-3 k7 w.86 | 330 x3.4 k-12 out | 760 bounce", "2": "@28,32 0 | 210 x-3 k7 w.86 | 380 x3.8 k-12 out | 810 bounce", "3": "@38,32 0 | 250 x-3 k7 w.86 | 430 x4.6 k-12 out | 860 bounce",
-      "4": "0 | 390 | 560 x3 y-12 w.9 h1.08 out | 760 y2.6 in w1.14 h.84 | 900 y-4 out | 1010 in | 1200 bounce",
-    }),
+    score: trades.motionlogo,
     art: { tile: box("gold", 0, 0, 16, 16, 2), a: d("coal", 1, 6, "..22/.22./22../2..."), b: d("coal", 5, 6, "..22/.22./22../2..."), c: d("coal", 8, 6, "..22/.22./22../2..."), dot: d("coal", 13, 6, "22/22") },
-    act: { tracks: { a: "0|3 x-1|5 x1|7|26", b: "0|4 x-1|6 x1|8|26", c: "0|5 x-1|7 x1|9|26", dot: "0|6|8 y-2|10 y-4|12 y-2|14 y0 !|16 y-1|18|26" } },
+    act: { tracks: { dot: "0|1 h.5 cut|3 x-3 y-5 lin|5 x-7 y-5 lin|7 x-10 y-2 lin|9 x-8 y-5 lin|11 x-6 y-2 lin|13 x-5 y-5 lin|15 x-3 y-2 lin|17 x-1 y-4 lin|19 lin|21 y-2|23|34", a: "0|7|8 h.5 cut|10 y-1 cut|12 cut|34", b: "0|11|12 h.5 cut|14 y-1 cut|16 cut|34", c: "0|15|16 h.5 cut|18 y-1 cut|20 cut|34" } },
   },
   // The next page: the N is drawn stroke by stroke, stem, diagonal, stem
   nextlogo: {

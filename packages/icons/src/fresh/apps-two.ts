@@ -1,7 +1,9 @@
-import { dot, group, line, oval, path } from "../illustrated/parts";
+import { dot, group, line, path } from "../illustrated/parts";
 import { dark } from "../illustrated/brands";
 import { dent, eased, knock, ramp, type Frame } from "../illustrated/score";
+import { mascots } from "../illustrated/stories/mascots";
 import { zest } from "../illustrated/stories/post";
+import { trades } from "../illustrated/stories/trades";
 import { told } from "../illustrated/told";
 import { tools } from "../illustrated/tool-paths";
 import { box, d, disc, pane, s } from "../pixel/art/kit";
@@ -72,22 +74,13 @@ export const appsTwo: FreshSet = {
     art: { tile: box("coal", 0, 0, 16, 16, 2), a: pane("paper", 2, 4, 1, 5, 5), b: pane("paper", 5, 3, 1, 7, 5), c: pane("paper", 8, 2, 1, 8, 5), e: pane("paper", 10, 3, 1, 7, 5), f: pane("paper", 13, 4, 1, 5, 5), smile: d("paper", 2, 11, "5..........5/.55......55./...555555...") },
     act: { tracks: { "a f": "@c 0|2 h.5 cut|4 h1.3 cut|6 h.7 cut|8 h1.2 cut|10 h.6 cut|12 cut|18", "b e": "@c 0|2 h1.2 cut|4 h.5 cut|6 h1.2 cut|8 h.6 cut|10 h1.1 cut|12 cut|18", c: "@c 0|2 h.6 cut|4 h1.1 cut|6 h.5 cut|8 h1.1 cut|10 h.7 cut|12 cut|18", smile: "0|10 y1|14|18" } },
   },
-  // Freddie opens the eye he winks with, and winks
+  // A letter lands on his cap. He tosses it on its way, with a wink
   mailchimplogo: {
     label: "Mailchimp",
     draw: () => [dark("#ffe01b"), group("translate(0)", fine(0.7, path(tools.mailchimp[0], "#241c15")), ...[1, 2, 3, 4].map((i) => fine(0.45, path(tools.mailchimp[i], white))), ...[5, 6, 7, 8, 9, 10].map((i) => ({ ...path(tools.mailchimp[i], "#241c15"), solid: true })))],
-    score: {
-      ms: 1500,
-      cast: () => [oval(39, 30.4, 1.25, 2.5, "#241c15")],
-      tracks: (how) => {
-        const z = zest[how], open = 200, wink = 760;
-        const head = (ms: number): Frame => ({ turn: z * (-7 * (ramp(ms, 60, 330) - ramp(ms, wink - 40, wink + 160)) + 8 * dent(ms, wink, wink + 520)), y: -1.6 * z * dent(ms, 60, 420) + 2.2 * z * dent(ms, wink - 30, wink + 260), wide: 1 });
-        const shut = (ms: number) => (ms > open && ms < wink ? 0 : 1);
-        return { "1": { pivot: [32, 54], at: head }, "1.6": { pivot: [39, 31], at: (ms) => ({ seen: shut(ms), wide: 1 + 0.25 * z * dent(ms, wink, wink + 260) }) }, "1.7": { at: (ms) => ({ seen: shut(ms) }) }, a: { pivot: [32, 54], at: (ms) => ({ ...head(ms), seen: 1 - shut(ms) }) } };
-      },
-    },
+    score: trades.mailchimplogo,
     art: { tile: box("gold", 0, 0, 16, 16, 2), hair: d("coal", 2, 1, "....#######.../...#########../..##########../.##########.../###########.../###########.../############../#############./.############./.#############/.#############/...##########./....#########./.....######..."), cap: d("paper", 2, 1, ".....##/....###/...##../..##.../.##..../.##..../##....."), face: d("paper", 8, 5, "...##../#####../#####../.######/.#####./#######/#######/.#####./..###.."), eyes: d("coal", 9, 7, "1.1"), ear: d("paper", 3, 8, ".#./###/###") },
-    act: { extra: { lid: d("coal", 9, 6, "1") }, tracks: { "hair cap face eyes ear": "0|2 y-1|10 y-1|11 y1|14|18", eyes: "0|10 #wink|14 #wink|15 cut|18", lid: "2 y-1|10 y-1|11" }, art: { wink: d("coal", 8, 7, "11.1") } },
+    act: { extra: { mail: d("paper", 3, -3, "55555555/53555535/55333355/55555555/55555555"), rim: d("coal", 2, -4, "1111111111/1........1/1........1/1........1/1........1/1........1/1111111111") }, tracks: { "hair cap face eyes ear": "0|6|7 y1 cut|9 cut|11 y1|13 y1|14 y-1 cut|17 y-1|19|34", eyes: "0|14 #wink hold|24 #wink|25 cut|34", "mail rim": "1 y-6|6 y0 in|7 y1 cut|9 cut|11 y1|13 y1|15 x3 y-3 lin|17 x6 y-6 lin|20 x12 y-10 lin" }, art: { wink: d("coal", 8, 7, "11.1") } },
   },
   // The two arms snap like a bracket being typed, twice, and the panel answers
   vscodelogo: {
@@ -109,15 +102,12 @@ export const appsTwo: FreshSet = {
     art: { cube: s("coal", 1, 1, ".....####...../...########.../.############./##############/##############/##############/##############/##############/##############/##############/##############/.############./...########.../.....####....."), tip: d("paper", 3, 5, "55555555555/..55555555./....555555./.....5555../.....5555../.....555.../.....55..../.....5.....") },
     act: { tracks: { tip: "@11,6 0|2 x-2 y2 w.7 h.7 cut|4 x-3 y1 w.7 h.7|6 x-1 y0 w.7 h.7|8 w.6 h.6 cut|10 cut !|12|18", cube: "0|8 y1|10|18" } },
   },
-  // Sent: the runner is off with the message, and is back with the answer
   postmanlogo: {
     label: "Postman",
     draw: () => [path(tools.postman[0], "#ff6c37"), { ...path(tools.postman[1], white), solid: true }],
-    score: told(1200, {
-      "1": "@32,32 0 | 130 x-3 y3 r-6 | 300 x15 y-15 s1 in | 360 x20 y-20 z.8 s0 | 400 x-19 y19 z.8 s0 cut | 440 x-19 y19 z.8 s0 | 520 x-14 y14 z1 s1 | 740 x2.5 y-2.5 r5 out | 940 bounce", "0": "@32,60 0 | 130 h.97 | 300 x-1.5 y1 | 460 | 720 | 780 x1.5 y-1 | 960 bounce",
-    }),
+    score: mascots.postmanlogo,
     art: { disc: { ...disc("copper", 0, 0, 16), bare: true, g: disc("copper", 0, 0, 16).g.map((row) => row.replaceAll("6", "5")) }, man: d("paper", 4, 3, ".......55/.......55/.....55../....555../...555.../...55..../..55...../.5......./5........") },
-    act: { tracks: { man: "0|2 x-1 y1|4 x2 y-2 in|6 x4 y-3 a.6 cut|7 s0|8 s0|10 x-3 y3 cut|12 x1 y-1|14|18", disc: "0|12 l1|14|18" } },
+    act: { extra: { letter: d("paper", 8, 9, "555555/535535/553355/555555"), ok: disc("leaf", 8, 8, 8), tick: d("paper", 10, 10, "...5/5.5./.5..") }, tracks: { man: "0|2 x-1 y1|4 x-1 y1|6 x1 y-1 cut|8|12|13 y-1 hold|15 y-1|16 hold|17 y-1 hold|19 y-1|20 hold|34", letter: "2 y1|4|6 x3|8 x8 in", ok: "@c 11 w.4 h.4 cut|13|24|26 w.4 h.4", tick: "13|24" } },
   },
   // Launched: the key goes down in the middle, and the stripes shoot out from it
   raycastlogo: {

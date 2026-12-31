@@ -2,6 +2,7 @@ import { dot, group, path } from "../illustrated/parts";
 import { dark } from "../illustrated/brands";
 import { clamp, dent, eased, knock, ramp } from "../illustrated/score";
 import { zest } from "../illustrated/stories/post";
+import { trades } from "../illustrated/stories/trades";
 import { told } from "../illustrated/told";
 import { web3 } from "../illustrated/web3-paths";
 import { box, d, disc, s } from "../pixel/art/kit";
@@ -70,15 +71,13 @@ export const chainTwo: FreshSet = {
     art: { left: d("amethyst", 0, 6, "...444.../.44..444./44....444/44...../44...../44....44/.44..44../...44..."), right: d("amethyst", 7, 1, "....44.../..44..44./.44....44/.44....44/......44/.....444/.44.444../..4444.../...4.....") },
     act: { tracks: { left: "0|2 x1|4 x-1 y1 out|8 x-1 y1|10 x1 y-1 cut l1|12|18", right: "0|2 x-1|4 x1 y-1 out|8 x1 y-1|10 x-1 y1 cut l1|12|18" } },
   },
-  // Quick as lightning: it strikes in from above, and the coin takes the hit
+  // Paid with: a tap on the reader, and it goes through
   litecoinlogo: {
     label: "Litecoin",
     draw: () => [dot(32, 32, 28, "#345d9d"), path(web3.litecoin[0], white)],
-    score: told(1200, {
-      "1": "@26,50 0 | 90 y1.6 h.9 | 230 x7 y-26 h1.2 s0 in | 320 x7 y-26 h1.25 s0 | 360 x5 y-19 h1.25 s1 | 460 x-.6 y1 h.88 in | 680 bounce", "0": "@32,60 0 | 120 h.98 | 300 | 440 | 520 h.88 w1.07 | 660 h1.05 w.97 | 920 bounce",
-    }),
+    score: trades.litecoinlogo,
     art: { coin: coin("sapphire"), sign: d("paper", 4, 3, "...555../...555../..555.../..555.5./..5555../.555..../5555..../.55...../55555555/5555555.") },
-    act: { fx: "zap 8 8,8 gem 4", tracks: { sign: "0|2 y1|4 x2 y-7 s0|6 x2 y-7 s0|7 x1 y-4 s1 b-.6|8 y1 cut !|10|18", coin: "0|8 y1 l1|10|18" } },
+    act: { extra: { reader: d("steel", 8, 5, ".555555./55555555/51111115/51111115/51111115/55555555/53535355/55555555/53535355/.555555."), paid: d("leaf", 9, 7, "444444/444444/444444"), tick: d("paper", 10, 7, "...5/5.5./.5.."), mini: d("sapphire", 0, 2, ".44444./4455444/4454444/4454444/4455544/4444444/.33333.") }, tracks: { "coin sign": "@c 0|2 w.7 h.7 cut|4 s0 hold|22 w.8 h.8 hold|24 l1 cut|26|34", mini: "4|8|10 x3 y1 in|12 x3 y1|14|22", reader: "4 y6|6 out|10|12 x1 hold|14 hold|20|22 y6", paid: "12|21", tick: "12|21" } },
   },
   // Cut like a gem: the edge in the middle runs to one side and the other as it turns
   tonlogo: {

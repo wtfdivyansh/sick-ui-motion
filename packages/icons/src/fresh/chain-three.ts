@@ -1,7 +1,9 @@
 import { dot, group, path, rect } from "../illustrated/parts";
 import { dark } from "../illustrated/brands";
 import { clamp, dent, eased, knock, ramp } from "../illustrated/score";
+import { mascots } from "../illustrated/stories/mascots";
 import { zest } from "../illustrated/stories/post";
+import { trades } from "../illustrated/stories/trades";
 import { told } from "../illustrated/told";
 import { web3 } from "../illustrated/web3-paths";
 import { box, d, disc, s } from "../pixel/art/kit";
@@ -69,40 +71,20 @@ export const chainThree: FreshSet = {
     art: { tile: box("coal", 0, 0, 16, 16, 2), blob: d("gem", 2, 3, "........33../.......3333./.33....3333./3333..33333./33333333333./33333333333./3333..33333./.33....3333./.......3333./........33..") },
     act: { art: { left: d("gem", 2, 3, ".33......../3333......./33333....33/33333...333/33333333333/33333333333/33333...333/33333....33/3333......./.33........") }, tracks: { blob: "0|2 x1|4 #left x-1 cut|7 #left|8 x1 cut|11|12 #left cut|14 cut|18" } },
   },
-  // The fox follows you: a look to one side, a look to the other, and a blink
+  // Its eyes and its nose follow the cursor, which gives the nose a boop
   metamasklogo: {
     label: "MetaMask",
     draw: () => ["#ff5c16", "#ff5c16", "#e34807", "#ff8d5d", "#661800", "#c0c4cd", "#e7ebf6", "#661800", "#661800"].map((colour, i) => (i > 6 ? solid(web3.metamask[i], colour) : fine(0.45, path(web3.metamask[i], colour)))),
-    score: {
-      ms: 1450,
-      tracks: (how) => {
-        const z = zest[how];
-        const aside = (ms: number) => -ramp(ms, 60, 280) + 2 * ramp(ms, 500, 780) - ramp(ms, 1010, 1260), low = (ms: number) => 0.5 * dent(ms, 60, 520) - 0.8 * dent(ms, 480, 1000);
-        // the nose is nearest, so it goes furthest, and the ears turn a little the other way
-        const head = { at: () => ({}), bend: (x: number, y: number, ms: number): [number, number] => { const near = 1 - Math.hypot(x - 32, (y - 46) * 0.85) / 30; return [x + z * 6.4 * near * aside(ms), y + z * 3.4 * near * low(ms)]; } };
-        const eye = (x: number) => ({ pivot: [x, 39.5] as [number, number], at: (ms: number) => ({ tall: 1 - 0.92 * dent(ms, 850, 990), wide: 1, x: z * 5 * 0.7 * aside(ms), y: z * 2.2 * low(ms) }) });
-        return { "0": head, "1": head, "2": head, "3": head, "4": head, "5": head, "6": head, "7": eye(22.7), "8": eye(41.3) };
-      },
-    },
+    score: trades.metamasklogo,
     art: { face: s("copper", 1, 1, "#............#/##..........##/###........###/####......####/##############/##############/##############/##############/.############./.############./..##########../...########.../....######...."), ears: d("coal", 1, 1, "2............2/22..........22/222........222/.222......222."), cheeks: d("copper", 3, 10, "5........5/55......55/.55....55."), chin: d("steel", 6, 10, "5555/5115/.55."), eyes: d("coal", 4, 7, "11....11/.1....1.") },
-    act: { tracks: { "chin eyes cheeks": "0|2 x-1|6 x-1|8 x1|12 x1|14|20", ears: "0|2 x0|20", eyes: "0|10 s0|12|20", chin: "0|2 x-1 y1|6 x-1 y1|8 y-1|12 y-1|14|20" } },
+    act: { art: { joy: d("coal", 4, 7, ".1....1./1.1..1.1") }, extra: { hand: d("paper", 0, 0, "5..../55.../555../5555./55.../5.5.."), edge: d("coal", 0, 0, ".1.../..1../...1./....1/..111/.1.1.") }, tracks: { "chin eyes cheeks": "0|2 x-1 y-1|5 x-1 y-1|8 x1 y-1|10 x1|13 y1|16|17 y-1 hold|19 hold|21 y-1 hold|23 hold|34", eyes: "0|16 #joy hold|26 #joy|27 cut|34", ears: "0|16 y1 hold|18 hold|34", "hand edge": "0 x-1|3 x0 y1|5 x1 y1|9 x10 y0|11 x10 y3|15 x8 y10 in|18 x8 y10|23 x14 y14 in" } },
   },
-  // It fades into the wall, and is back with a boo
   phantomlogo: {
     label: "Phantom",
     draw: () => [dark("#ab9ff2"), path(web3.phantom[0], white), solid(web3.phantom[1], "#ab9ff2"), solid(web3.phantom[2], "#ab9ff2")],
-    score: {
-      ms: 1600,
-      tracks: (how) => {
-        const z = zest[how], boo = 640;
-        const size = (ms: number) => 1 - 0.3 * (ramp(ms, 220, 460) - ramp(ms, boo, boo + 110, eased.out)) + 0.17 * z * dent(ms, boo + 30, boo + 330) - 0.05 * z * knock(ms, boo + 320, 2.6, 0.3);
-        const seen = (ms: number) => 1 - 0.86 * (ramp(ms, 220, 460) - ramp(ms, boo - 10, boo + 80)), up = (ms: number) => -2.4 * Math.sin((ms / 1500) * 4 * Math.PI) * (1 - ramp(ms, 1200, 1500)) * ramp(ms, 0, 160);
-        const eye = (x: number) => ({ pivot: [x, 26.6] as [number, number], at: (ms: number) => ({ x: (x - 32) * (size(ms) - 1), y: up(ms) - 5.4 * (size(ms) - 1), wide: 1 + 0.4 * z * dent(ms, boo, boo + 420), tall: (1 + 0.5 * z * dent(ms, boo, boo + 420)) * (1 - 0.9 * dent(ms, 90, 210)), seen: seen(ms) }) });
-        return { "1": { pivot: [32, 32], at: (ms) => ({ wide: size(ms), y: up(ms), seen: seen(ms) }), bend: (x, y, ms) => { const low = clamp((y - 30) / 18), on = 1 - ramp(ms, 1200, 1550); return [x + 2.4 * z * on * low ** 1.5 * Math.sin(ms / 95 + y / 6) * ramp(ms, 0, 200), y + 1.8 * z * on * low * Math.sin(ms / 80 - x / 5) * ramp(ms, 0, 200)]; } }, "2": eye(37.9), "3": eye(44.8) };
-      },
-    },
+    score: mascots.phantomlogo,
     art: { tile: box("amethyst", 0, 0, 16, 16, 2), ghost: d("paper", 2, 3, ".....55555../...55555555./..555555555./.5555555555./.5555555555./55555555555./5555555555../555555555.../555.55.5..../.5....."), eyes: d("coal", 9, 6, "1.1/1.1") },
-    act: { art: { wave: d("paper", 2, 3, ".....55555../...55555555./..555555555./.5555555555./.5555555555./55555555555./5555555555../555555555.../.55.555.5.../..5..5....") }, tracks: { ghost: "0|2 y-1 #wave|4 d.6|6 d.2|8 d.2|10 #wave y-1 ! cut|12 y-1|14 #wave|16|20", eyes: "0|2 y-1|4|5 s0|9 s0|10 y-1 cut|12 y-1|14|20" } },
+    act: { extra: { mouth: d("coal", 9, 9, "11/11"), coin: d("gold", 9, 8, ".44./4554/4554/.44.") }, art: { joy: d("coal", 8, 6, ".1.1./1.1.1"), lump1: d("paper", 2, 3, ".....55555../...55555555./..555555555./.55555555555/.55555555555/55555555555./5555555555../555555555.../.55.555.5.../..5..5...."), lump2: d("paper", 2, 3, ".....55555../...55555555./..555555555./.5555555555./55555555555./55555555555./5555555555../55555555..../5555.55.5.../.555.5......") }, tracks: { ghost: "0|2 x1|8 x1|10 #lump1 hold|12 #lump1|13 #lump2 hold|15 #lump2|16 y-1 hold|18|20 y-1|22|34", eyes: "0|2 x1 y-1|8 x1 y-1|10 #joy hold|15 #joy|16 #joy y-1 hold|18 #joy|20 #joy y-1|22 #joy|24 hold|34", mouth: "2 x1|10 x1", coin: "2 x6 y-8|4 x4 y-8 lin|6 x2 y-6 lin|8 x1 y-2 lin|9 y1 lin" } },
   },
   // Connected: the signal rises twice, comes down, and the line below takes it
   walletconnectlogo: {

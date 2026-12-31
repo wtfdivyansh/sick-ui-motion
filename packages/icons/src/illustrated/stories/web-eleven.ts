@@ -42,7 +42,7 @@ export const webEleven: Record<string, Score> = {
       const z = zest[how], go = 190, hit = 560;
       const turn = (ms: number) => -38 * dent(ms, 0, 2 * go) * (ms < go ? 1 : 0) + (ms < go ? 0 : -38 + 398 * ramp(ms, go, hit, eased.soft)) + 20 * z * knock(ms, hit, 2.7, 0.3);
       const arrow = { pivot: [32, 33] as Spot, at: (ms: number) => ({ turn: turn(ms) }) };
-      return { "0": arrow, "1": { pivot: [30, 33], at: (ms) => ({ x: -2.5 * dent(ms, 0, 380) + 7 * z * knock(ms, hit - 60, 2.7, 0.3), wide: 1 + 0.22 * z * knock(ms, hit - 60, 2.7, 0.3), tall: 1 }) } };
+      return { "0": arrow, "1": { pivot: [32, 33], at: (ms) => ({ x: -2.5 * dent(ms, 0, 380) + 7 * z * knock(ms, hit - 60, 2.7, 0.3), wide: 1 + 0.22 * z * knock(ms, hit - 60, 2.7, 0.3), tall: 1 }) } };
     },
   },
   // Turn it up a click, and another, then back until the person is just right

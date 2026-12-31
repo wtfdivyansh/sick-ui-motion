@@ -1,5 +1,5 @@
 import { inTone } from "./drawing";
-import { BACK, whole } from "./loops";
+import { BACK, RING, arrow, whole } from "./loops";
 import { pace } from "./lines";
 import {
   box,
@@ -157,8 +157,8 @@ export const organize = {
     ...[7, 10.5, 14].map((h, i) => rect(37 + 5.6 * i, 48.5 - h, 4, h, 1.6, p.paper.shine)),
   ]),
   retry: icon("Retry", "spring", (p) => [
-    group("translate(0)", whole(tube(p.blue, BACK, 7.6))),
-    form(p.green, "M28.4 27.2Q28.4 24.4 30.9 25.8L41.2 31.8Q43.2 33.1 41.2 34.4L30.9 40.4Q28.4 41.8 28.4 39Z"),
+    group("translate(0)", whole(arrow(p.blue, BACK, RING))),
+    form(p.green, "M27.2 27.1Q27.2 24.3 29.7 25.7L40 31.7Q42 33 40 34.3L29.7 40.3Q27.2 41.7 27.2 38.9Z"),
   ]),
   import: icon("Import", "stamp", (p) => exchangeFile(p, true)),
   split: icon("Split", "flutter", (p) => [

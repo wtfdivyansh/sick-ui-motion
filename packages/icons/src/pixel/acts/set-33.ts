@@ -11,7 +11,7 @@ export const set33: Record<string, Act> = {
   nvidialogo: { tracks: { eye: "@c 0|2 b1 h.5 cut|4 h.2 cut|6 h.5 cut|8 x1|10 x1|12 x-1|14|18", lid: "@6,7 0|2 h.7 cut|4 h.4 cut|6 h.7 cut|8 h1 cut|18", block: "0|4 l1|6|18" } },
   paypallogo: { fx: "hit 8 7,8 gem 3", tracks: { back: "0|2 x-1 y-1|4 x-1 y-1|6 x1|8|18", front: "0|2 x1 y1|4 x1 y1|6 x-1|8 !|10|18" } },
   awslogo: { fx: "hit 10 13,11 gold 3", tracks: { a: "0|10 y-1|12|18", w: "0|12 y-1|14|18", s: "0|14 y-1|16|18", smile: "@l 0|2 a0|4 a.35|6 a.7|8 a1|18", tip: "0|2 s0|10 !|12|18" } },
-  whatsapplogo: { fx: "ring 4 8,7 leaf 9 | ring 10 8,7 leaf 9", tracks: { phone: "0|2 x-1|3 x1|4 x-1|5 x1|6|8 x-1|9 x1|10 x-1|11 x1|12|18", bubble: "0|2 l1|6|8 l1|12|18" } },
+  whatsapplogo: { extra: { t1: d("steel", 3, 4, "......5/.....5./5...5../.5.5.../..5...."), t2: d("steel", 7, 4, ".....5/....5./...5../..5.../.5...."), blue: d("paper", 3, 4, "......5...5/.....5...5./5...5...5../.5.5...5.../..5...5....") }, tracks: { phone: "@c 0|2 w.6 h.6 cut|4 w.4 h.4 s0 cut|24 s0|26 w.6 h.6 cut|28 cut|34", t1: "6|16", t2: "10|16", blue: "@c 16 y-1|18|24", bubble: "0|2 y1|4|16 l1 hold|18 l1|20 hold|34" } },
   azurelogo: { tracks: { left: "0|2 x-1 y1|4 x2|6 x2|8 x-1 !|10|18", right: "0|2 x1 y1|4 x-2|6 x-2|8 x1 !|10|18", floor: "@l 0|2 s0|10 a.3|12 a.7|14 a1 !|16|18" } },
   figmalogo: {
     fx: "hit 16 10,7 gem 3",

@@ -3,7 +3,7 @@ import { box, disc } from "../art/kit";
 
 export const set26: Record<string, Act> = {
   comparebranches: { fx: "hit 8 8,3 amethyst 3 | hit 8 8,12 sapphire 3", tracks: { a: "0|2 !|4|18", b: "0|2 !|4|18", up: "@b 0|2 b0|4 b-.4|6 b-1|18", down: "@t 0|2 b0|4 b.4|6 b1|18", heada: "0|2 s0|6 x3|8 x-1|10|18", headb: "0|2 s0|6 x-3|8 x1|10|18" } },
-  repository: { fx: "dust 8 8,15 6 | twinkle 14 11,4 paper 2", tracks: { "book pages spine text": "0|2 y-2|4 y-2|6 y1|8|18", mark: "0|2 y-3|4 y-1|6 y2|8 y1|10 y-1|12|18", text: "@l 0|2 a0|10 a.5|12 a1 cut|18" } },
+  repository: { fx: "dust 8 8,15 6", extra: { _sheet: box("paper", 4, 1, 8, 9, 0) }, tracks: { _sheet: "2 y-8|8 y3 in|10 y4", "book pages": "0|8 y1|10|24", spine: "@b 0|2 s0 hold|10 b.3 hold|12 b.6 hold|14 hold|24", text: "@l 0|2 s0 hold|14 a.4 hold|16 a.7 hold|18 hold !|20|24" } },
   function: { fx: "hit 10 10,10 amethyst 5 | dust 12 10,15 4", tracks: { f: "@t 0|2 b0|4 b.4|6 b.8|8 b1|18", x: "0|2 s0|8 y-6|10 ! y1|12|18" } },
   asterisk: { fx: "hit 10 8,8 5", tracks: { a: "@c 0|14", b: "@c 0|2 r-60 s0|6 s1 r-60|8 r-30|10 r0 !|12|14", c: "@c 0|2 r60|4 r60|6 r60|8 r30|10 r0 !|12|14" } },
   variable: { fx: "puff 4 8,7 gold 3 | puff 10 8,7 leaf 3 | puff 14 8,7 amethyst 3", art: { ball: disc("gold", 5, 4, 6), box: box("leaf", 5, 4, 6, 6) }, tracks: { x: "0|2 s0|4 #ball|8 s0|10 #box|12 s0|14 !|16|18", l: "0|4 x-1|6|10 x-1|12|14 x-1|16|18", r: "0|4 x1|6|10 x1|12|14 x1|16|18" } },

@@ -1,8 +1,7 @@
-import { group, line, rect } from "../parts";
-import { clamp, dent, eased, hop, jelly, knock, ramp, spring, type Score } from "../score";
+import { group, rect } from "../parts";
+import { clamp, dent, eased, hop, knock, ramp, spring, type Score, type Track } from "../score";
 import { type Spot } from "./media";
 import { zest } from "./post";
-import { behind } from "./props";
 
 const mid: Spot = [32, 32];
 
@@ -35,21 +34,19 @@ export const brandFour: Record<string, Score> = {
       return { "0": { pivot: mid, at: card }, "1": { pivot: mid, at: (ms) => ({ ...card(ms), seen: front(ms) ? 1 : 0 }) }, a: { pivot: mid, at: (ms) => ({ ...card(ms), seen: front(ms) ? 0 : 1 }) } };
     },
   },
-  // Sent: the red flap swings up, a letter shoots out from behind it, and the envelope snaps shut
+  // Only the M: its red V is the flap of an envelope. It flies open, and is slapped shut
   gmaillogo: {
     ms: 1500,
-    cast: () => [behind(0, group("translate(0)", rect(18.5, 13, 27, 30, 2.5, "#dfe3ea"), line("M24 20.5H40", "#aab2c0", 2.4), line("M24 26.5H35", "#aab2c0", 2.4)))],
     tracks: (how) => {
-      const z = zest[how], open = 70, go = 450, shut = 740;
-      const flap = (ms: number) => ramp(ms, open, open + 230, eased.over) - ramp(ms, shut - 90, shut + 60, eased.in) - 0.16 * z * knock(ms, shut + 60, 3.4, 0.24);
-      const press = (ms: number) => z * (0.1 * dent(ms, 0, open + 90) + 0.13 * dent(ms, go - 130, go + 40) - 0.08 * dent(ms, go, go + 200) + 0.15 * dent(ms, shut + 20, shut + 180));
-      const part = { pivot: [32, 54.6] as Spot, at: (ms: number) => jelly(press(ms)) };
-      return {
-        "0": part, "4": part, "1": part, "2": part,
-        // the shoulders hold, and the middle goes from a V to a roof
-        "3": { ...part, bend: (x, y, ms) => [x, y - 24 * Math.max(0, 1 - Math.abs(x - 32) / 15.82) * flap(ms)] },
-        a: { pivot: [32, 43], at: (ms) => { const up = ramp(ms, go, go + 330, eased.in); return { tall: 0.3 + 0.7 * ramp(ms, open + 130, open + 300, eased.out), y: 3 * dent(ms, go - 130, go + 60) - 52 * up, turn: 9 * z * up, seen: ramp(ms, open + 130, open + 190) * (1 - ramp(ms, go + 210, go + 320)) }; } },
+      const z = zest[how], slap = 860, hinge = 23.4;
+      const at = (ms: number) => {
+        const p = z * (0.1 * dent(ms, 0, 200) - 0.07 * dent(ms, 180, 420) + 0.17 * dent(ms, slap - 20, slap + 130) - 0.06 * dent(ms, slap + 110, slap + 300));
+        return { y: -5 * z * hop(ms, 170, 430), wide: 1 + 0.6 * p, tall: 1 - p };
       };
+      // 1 hangs down as a V, -1 stands up as a roof
+      const flap = (ms: number) => 1 - 2 * spring(ms, 130, 2.1, 0.55) * (1 - ramp(ms, 640, slap, eased.in)) + 0.24 * z * knock(ms, slap, 4, 0.22);
+      const whole: Track = { pivot: [32, 54.6], at };
+      return { "0": whole, "1": whole, "2": whole, "4": whole, "3": { ...whole, bend: (x, y, ms) => [x, hinge + (y - hinge) * flap(ms)] } };
     },
   },
   // Music: the three lines swing like strings
@@ -60,18 +57,6 @@ export const brandFour: Record<string, Score> = {
       const loud = (ms: number) => ramp(ms, 20, 200) * (1 - ramp(ms, 760, 1200));
       const string = (size: number, late: number) => ({ at: () => ({}), bend: (x: number, y: number, ms: number): Spot => [x, y + size * z * loud(ms) * Math.sin(x / 7 - (ms - late) / 62)] });
       return { "0": { pivot: mid, at: (ms) => ({ wide: 1 + 0.035 * z * [60, 330, 600].reduce((n, at) => n + dent(ms, at, at + 190), 0) }) }, "3": string(3, 0), "2": string(2.6, 70), "1": string(2.2, 140) };
-    },
-  },
-  // Something happens on the stream: it shoots up, eyes wide, and twitches
-  twitchlogo: {
-    ms: 1350,
-    tracks: (how) => {
-      const z = zest[how], up = 150, down = 640;
-      const tall = (ms: number) => ramp(ms, up - 20, up + 110, eased.out) - ramp(ms, down - 110, down, eased.in);
-      const press = (ms: number) => z * (0.13 * dent(ms, 0, up + 40) - 0.1 * tall(ms) + 0.14 * dent(ms, down - 20, down + 140) - 0.05 * dent(ms, down + 120, down + 290));
-      const jolt = (ms: number) => 5 * z * Math.sin(ms / 15) * tall(ms) * ramp(ms, 260, 300);
-      const body = { pivot: [22, 58] as Spot, at: (ms: number) => ({ y: -3 * z * tall(ms), skew: jolt(ms) * 0.6, ...jelly(press(ms)) }) };
-      return { "0": body, "1": body, "2": { ...body, at: (ms) => ({ ...body.at(ms), x: -0.35 * jolt(ms) }) }, "2.0": { pivot: [33, 21], at: (ms) => ({ tall: 1 + 0.45 * tall(ms) - 0.85 * dent(ms, down + 60, down + 220), wide: 1 + 0.3 * tall(ms) }) }, "2.1": { pivot: [44, 21], at: (ms) => ({ tall: 1 + 0.45 * tall(ms) - 0.85 * dent(ms, down + 60, down + 220), wide: 1 + 0.3 * tall(ms) }) } };
     },
   },
   // Both flaps fold shut, and the box springs open again

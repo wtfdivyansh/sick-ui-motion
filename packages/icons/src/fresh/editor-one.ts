@@ -1,5 +1,5 @@
 import { inTone } from "../illustrated/drawing";
-import { HALF, whole } from "../illustrated/loops";
+import { HALF, arrow, whole } from "../illustrated/loops";
 import { box, dot, form, group, line, path, pearl, pencil, rect, rotate, tube } from "../illustrated/parts";
 import { told } from "../illustrated/told";
 import { box as slab, d, geoPart, hoop, pane, s } from "../pixel/art/kit";
@@ -64,8 +64,8 @@ export const editorOne: FreshSet = {
   },
   hotreload: {
     label: "Hot reload",
-    draw: (p) => [group("translate(0)", whole(tube(p.blue, HALF, 6.6)), whole(rotate(180, tube(p.blue, HALF, 6.6)))), group("translate(9 9) scale(.72)", form(p.red, "M33 15Q34 23 40 28Q45 33 42 40Q39 47 32 47Q23 47 21 39Q20 33 25 28Q26 32 29 32Q27 22 33 15Z")), group("translate(9 9) scale(.72)", path("M32 33Q38 37 36.5 41.5Q35 45 31.5 45Q27.5 44.6 27.5 40.6Q28 37 32 33Z", p.gold.light, p.gold.line, 1.6))],
-    score: told(1300, { "0": "@32,32 0 | 120 r-16 | 560 r190 out | 720 r180 | 1200 r180", "1": "@32,47 0 | 120 h.8 w1.08 | 300 h1.18 w.94 out | 430 h.92 k5 | 560 h1.12 k-5 | 700 h.95 k3 | 860 h1.05 | 1020", "2": "@32,46 0 | 120 z.7 | 300 z1.25 out | 430 z.85 | 560 z1.2 | 700 z.92 | 900" }),
+    draw: (p) => [group("translate(0)", whole(arrow(p.blue, HALF, 5.4)), whole(rotate(180, arrow(p.blue, HALF, 5.4)))), group("translate(9.2 8.6) scale(.72)", form(p.red, "M33 15Q34 23 40 28Q45 33 42 40Q39 47 32 47Q23 47 21 39Q20 33 25 28Q26 32 29 32Q27 22 33 15Z")), group("translate(9.2 8.6) scale(.72)", path("M32 33Q38 37 36.5 41.5Q35 45 31.5 45Q27.5 44.6 27.5 40.6Q28 37 32 33Z", p.gold.light, p.gold.line, 1.6))],
+    score: told(1300, { "0": "@32,32 0 | 120 r-16 | 560 r372 out | 720 r360 | 1200 r360", "1": "@32,47 0 | 120 h.8 w1.08 | 300 h1.18 w.94 out | 430 h.92 k5 | 560 h1.12 k-5 | 700 h.95 k3 | 860 h1.05 | 1020", "2": "@32,46 0 | 120 z.7 | 300 z1.25 out | 430 z.85 | 560 z1.2 | 700 z.92 | 900" }),
     art: { a: geoPart("sapphire", hoop(200, 340, { r: 6.4, thick: 2, head: 2.6 })), b: geoPart("sapphire", hoop(20, 160, { r: 6.4, thick: 2, head: 2.6 })), fire: s("ruby", 5, 2, "...#../..##../..##../.####./#####./######/######/######/######/.####."), heart: d("gold", 6, 8, ".5../.55./5555/.55.") },
     act: { fx: "rise 4 8,3 gold 5", tracks: { "a b": "@8,8 0|2 r45 cut|4 r90 cut|6 r135 cut|8 r180 cut|20 r180", fire: "@b 0|2 h.8 cut|4 h1.1 cut !|6 cut|8 k1|10|12 k-1|14|20", heart: "0|4 y-1|6|8 l1|10|12 y-1|14|20" } },
   },

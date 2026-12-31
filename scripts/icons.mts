@@ -50,7 +50,7 @@ const svg = (name: string, style: IconStyle, size: number, animated: boolean) =>
 type Answer = { result: { value: never }; exceptionDetails?: { exception?: { description?: string } }; data: string };
 /** Opens a page in Chrome, runs a script in it, and takes a picture if asked for one. */
 async function chrome<T>(html: string, width: number, height: number, script: string, picture?: string): Promise<T> {
-  const folder = fs.mkdtempSync(path.join(os.tmpdir(), "icons-")), page = path.join(folder, "page.html"), port = 9400 + Math.floor(Math.random() * 400);
+  const folder = fs.mkdtempSync(path.join(os.tmpdir(), "icons-")), page = path.join(folder, "page.html"), port = 20000 + Math.floor(Math.random() * 40000);
   fs.writeFileSync(page, html);
   const browser = spawn(process.env.CHROME ?? "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", ["--headless=new", `--remote-debugging-port=${port}`, `--user-data-dir=${folder}/profile`, "--hide-scrollbars", "about:blank"], { stdio: "ignore" });
   try {

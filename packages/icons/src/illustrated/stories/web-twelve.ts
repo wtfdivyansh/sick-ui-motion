@@ -1,19 +1,25 @@
-import { box, tube } from "../parts";
+import { box, group, line, tube } from "../parts";
 import { clamp, dent, eased, hop, jelly, knock, ramp, spring, type Score } from "../score";
 import { during, type Spot } from "./media";
 import { tiny, zest } from "./post";
 import { behind } from "./props";
 
 export const webTwelve: Record<string, Score> = {
-  // Somebody tugs the ribbon, the book hangs on to it, and up it jumps when they let go
+  // A file is committed to it, and the history on the front grows by a branch
   repository: {
-    ms: 1200,
+    ms: 1300,
+    cast: (p) => [behind(1, group("translate(0)", box(p.paper, 17, 7, 30, 34, 4), line("M23.5 15.5H40.5M23.5 23H34", p.paper.line, 3)))],
     tracks: (how) => {
-      const z = zest[how], go = 330;
-      const tug = (ms: number) => ramp(ms, 20, 250) - spring(ms, go, 3, 0.36);
+      const z = zest[how], land = 340;
+      const press = (ms: number) => jelly(z * (0.13 * dent(ms, land - 15, land + 140) - 0.05 * dent(ms, land + 110, land + 260)));
+      const folder = { pivot: [32, 58] as Spot, at: press };
+      const grows = (from: number, to: number) => ({ at: (ms: number) => { const t = ms < 120 ? 1 - ramp(ms, 0, 100) : ramp(ms, from, to, eased.soft); return { drawn: Math.max(0.01, t), seen: t > 0.02 ? 1 : 0 }; } });
+      const pops = (x: number, y: number, from: number) => ({ pivot: [x, y] as Spot, at: (ms: number) => ({ wide: tiny(ms < 120 ? 1 - ramp(ms, 0, 100) : spring(ms, from, 3.6, 0.34)), seen: ms > 100 && ms <= from ? 0 : 1 }) });
       return {
-        "0": { pivot: [23, 44], at: (ms) => ({ y: 5.5 * tug(ms) - 5 * z * hop(ms, go + 40, 640) + 0.8 * Math.sin(ms / 13) * during(ms, 200, go) }) },
-        "1": { pivot: [32, 53], at: (ms) => ({ y: 1.6 * ramp(ms, 120, go) * (1 - ramp(ms, go, go + 40)) - 9 * z * hop(ms, go + 40, 640), turn: -3.5 * z * dent(ms, 60, go + 60) + 3 * z * knock(ms, 620, 3, 0.3), ...jelly(0.12 * z * dent(ms, 610, 750)) }) },
+        "0": folder, "1": folder,
+        "2": grows(land + 70, land + 200), "3": grows(land + 230, land + 390),
+        "4": pops(22, 49, land + 20), "5": pops(22, 29.5, land + 170), "6": pops(42, 29.5, land + 360),
+        a: { pivot: [32, 24], at: (ms) => ({ y: -34 * (1 - ramp(ms, 40, land, eased.in)) + 14 * ramp(ms, land - 60, land + 40), turn: -9 * z * (1 - ramp(ms, 40, land)), seen: ms < land + 40 ? ramp(ms, 40, 110) : 0 }) },
       };
     },
   },

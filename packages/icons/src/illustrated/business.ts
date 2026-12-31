@@ -47,14 +47,15 @@ export const business = {
     line("M13 36.5C16 28 20 28 19 33C18 38 22 37 24 33C26 30 27 36 31 34", p.blue.shade, 3.2),
     group("translate(0)", form(p.red, "M39 40H53V58Q53 60.6 50.8 59.2L46 56L41.2 59.2Q39 60.6 39 58Z"), pearl(46, 34, 10.8, p.gold), dot(46, 34, 4.4, p.gold.line)),
   ]),
+  // from the back to the front, so that what comes out of it passes between the flaps
   openpackage: icon("Open package", "lift", (p) => [
-    path("M10 27L32 17L54 27L32 37Z", p.gold.line, p.gold.line, 2.6),
+    path("M10 27L32 17L54 27L32 37Z", p.gold.line),
+    form(p.sun, "M10 27L32 17L25.5 8.5L3.5 18.5Z"),
+    form(p.sun, "M54 27L32 17L38.5 8.5L60.5 18.5Z"),
     form(p.gold, "M10 27L32 37V59L13 50.6Q10 49.2 10 46Z", "M14.5 34V45"),
     form(p.gold, "M54 27L32 37V59L51 50.6Q54 49.2 54 46Z"),
     form(p.sun, "M10 27L32 37L25.5 45.5L3.5 35.5Z"),
     form(p.sun, "M54 27L32 37L38.5 45.5L60.5 35.5Z"),
-    form(p.sun, "M10 27L32 17L25.5 8.5L3.5 18.5Z"),
-    form(p.sun, "M54 27L32 17L38.5 8.5L60.5 18.5Z"),
   ]),
   packagecheck: icon("Package check", "stamp", (p) => [
     group("translate(0)", box(p.gold, 5, 11, 46, 44, 6), line("M6 25H50", p.gold.line, 2.6)),

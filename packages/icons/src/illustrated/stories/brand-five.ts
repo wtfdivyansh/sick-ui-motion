@@ -1,33 +1,10 @@
-import { dent, eased, hop, jelly, knock, ramp, spring, type Score } from "../score";
+import { dent, eased, hop, knock, ramp, spring, type Score } from "../score";
 import { type Spot } from "./media";
 import { zest } from "./post";
 
 const mid: Spot = [32, 32];
 
 export const brandFive: Record<string, Score> = {
-  // The a jumps on the smile as if it were a trampoline
-  amazonlogo: {
-    ms: 1450,
-    tracks: (how) => {
-      const z = zest[how], a = 210, b = 600, c = 900;
-      const dip = (ms: number) => 4.5 * dent(ms, 0, a + 60) + 5 * dent(ms, b - 40, b + 150) + 3 * dent(ms, c - 40, c + 150) - 1.6 * knock(ms, c + 120, 3.6, 0.3);
-      const sag = (x: number) => Math.max(0, 1 - ((x - 32) / 23) ** 2);
-      return {
-        "1": { pivot: [32, 43], at: (ms) => ({ y: z * (0.8 * dip(ms) - 5.5 * hop(ms, a, b) - 3 * hop(ms, b + 60, c)), ...jelly(z * (0.12 * dent(ms, 40, a + 40) - 0.08 * dent(ms, a, a + 190) + 0.14 * dent(ms, b - 20, b + 120) + 0.08 * dent(ms, c - 20, c + 130))) }) },
-        "2": { at: () => ({}), bend: (x, y, ms) => [x, y + 0.8 * z * dip(ms) * sag(x)] },
-        "3": { pivot: [50, 44], at: (ms) => ({ turn: -4 * z * dip(ms) }) },
-      };
-    },
-  },
-  // Picked up by the handle, swung, and set down
-  shopifylogo: {
-    ms: 1450,
-    tracks: (how) => {
-      const z = zest[how], up = 180, down = 860;
-      const held = (ms: number) => ramp(ms, up - 60, up + 120, eased.out) - ramp(ms, down - 130, down, eased.in);
-      return { all: { pivot: [26, 5], at: (ms) => ({ y: -3 * z * held(ms) + 5 * z * dent(ms, down - 20, down + 130), turn: 15 * z * Math.sin((ms - up) / 88) * held(ms), tall: 1 - z * (0.09 * dent(ms, 0, up) - 0.06 * held(ms) + 0.1 * dent(ms, down - 20, down + 140)), wide: 1 + z * (0.06 * dent(ms, 0, up) - 0.04 * held(ms) + 0.09 * dent(ms, down - 20, down + 140)) }) } };
-    },
-  },
   // The lines are drawn in, and shoot out again one after the other
   linearlogo: {
     ms: 1300,

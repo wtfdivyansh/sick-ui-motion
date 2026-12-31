@@ -1,4 +1,5 @@
-import { BACK, whole } from "./loops";
+import { inTone } from "./drawing";
+import { BACK, RING, arrow, whole } from "./loops";
 import { dot, group, line, move, outline, oval, path, pearl, pop, slide, tile, tilt, type Drawing } from "./drawing";
 import type { Paint } from "./ink";
 import { tube } from "./parts";
@@ -64,8 +65,8 @@ export const media = {
   history: {
     label: "History",
     draw: ({ blue }) => [
-      group("translate(0)", whole(tube(blue, BACK, 7.6))),
-      tube(blue, "M32.5 33.5V23.5", 5.8), tube(blue, "M32.5 33.5L39.5 37.5", 5.8),
+      group("translate(0)", whole(arrow(blue, BACK, RING))),
+      inTone({ tint: 1 }, arrow(blue, "M32 33V23", 5)), inTone({ tint: 1 }, arrow(blue, "M32 33L38.6 37", 5)),
     ],
   },
   info: {

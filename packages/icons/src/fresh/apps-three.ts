@@ -1,6 +1,7 @@
 import { group, path } from "../illustrated/parts";
 import { dark } from "../illustrated/brands";
 import { dent, eased, knock, ramp } from "../illustrated/score";
+import { mascots } from "../illustrated/stories/mascots";
 import { zest } from "../illustrated/stories/post";
 import { told } from "../illustrated/told";
 import { tools } from "../illustrated/tool-paths";
@@ -27,15 +28,12 @@ export const appsThree: FreshSet = {
     art: { tile: box("coal", 0, 0, 16, 16, 2), big: d("paper", 5, 2, "..55...../.5..5..../.5..5..../.....5.../.....5.../......5../......5../.......5./.......5./........5/......555"), wide: d("paper", 4, 5, ".55.../5..5../....5./....5./.....5/.....5/.....5/.....5"), arc: d("paper", 2, 9, ".5../5.5./5..5/5555") },
     act: { fx: "hit 2 3,12 ruby 3", tracks: { arc: "0|4 x1 y-1|6|18", wide: "0|6 x1 y-1|8|18", big: "0|8 x1 y-1|10|18" } },
   },
-  // The dog watches the graph jump, blinks, and barks twice
   datadoglogo: {
     label: "Datadog",
     draw: () => [group("translate(0)", path("M51.4 4.2L6.2 9.4L11.8 54.6L55.6 49Z", white), fine(0.5, path(tools.datadog[0], "#632ca6")), fine(0.5, path(tools.datadog[1], white)), fine(0.5, path(tools.datadog[2], "#632ca6")), ...[3, 4, 5].map((i) => ({ ...path(tools.datadog[i], "#632ca6"), solid: true })))],
-    score: told(1500, {
-      "0": "@32,56 0 | 520 | 600 h.95 | 700 y-4 r-5 out | 800 y0 h.94 in | 880 h.95 | 980 y-4.5 r-6 out | 1090 y0 h.94 in | 1280 bounce", "0.3": "@43.5,56 0 | 100 h.35 | 230 h1.12 out | 320 h.6 | 430 h1.15 out | 600 bounce", "0.4 0.5": "@35,22 0 | 420 | 470 h.1 | 540 | 1090 | 1140 h.1 | 1220",
-    }),
+    score: mascots.datadoglogo,
     art: { sheet: s("amethyst", 0, 0, "################/################/################/################/################/################/################/################/################/################/################/################/################/################/################"), dog: d("paper", 2, 2, "..555555.../.555555555./.555555555./.555555555./.5555555555/.5555555555/.555555555./.55555...../5555......./.555......."), ears: d("coal", 2, 2, "22......22/222.....22/22.......2/2"), eyes: d("coal", 6, 5, "1...1"), nose: d("coal", 9, 7, "11"), graph: pane("paper", 7, 9, 8, 5, 5), bars: d("amethyst", 8, 10, ".....3/.3..33/333333") },
-    act: { tracks: { bars: "@b 0|2 h.4 cut|4 cut|6 h.4 cut|8 cut|20", eyes: "0|10 s0|12|20", "dog ears eyes nose": "0|14 y-1|15|16|18 y-1|19|20", nose: "0|14 l1|20" } },
+    act: { tracks: { bars: "@b 0|2 h.4 cut|4 h.4|6 cut|32", "dog ears eyes nose": "0|6|8 x-1 hold|14 x-1|16 x1 hold|22 x1|24 hold|32", ears: "0|6 y-1 hold|22 y-1|24 hold|32", eyes: "0|13|14 s0 hold|15 s0|16 hold|32" } },
   },
   // The flame flares up in a gust and settles
   firebaselogo: {

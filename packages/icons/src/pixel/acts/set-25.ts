@@ -3,7 +3,7 @@ import { d, disc } from "../art/kit";
 import { gear, gearTurned } from "./shapes";
 
 export const set25: Record<string, Act> = {
-  openpackage: { fx: "bits 6 8,3 4 | twinkle 10 8,1 paper 3 | dust 14 8,15 6", extra: { _gem: disc("ruby", 5, 2, 6) }, tracks: { l: "@7,6 0|2 x4 w.6 y1 cut|4 x4 w.6 y1 j.5|6 y-1 cut|8|18", r: "@9,6 0|2 x-4 w.6 y1 cut|4 x-4 w.6 y1 j.5|6 y-1 cut|8|18", _gem: "6 y2|8 y-1|12 y-1|14 y3|16", body: "0|14 y1|16|18" } },
+  openpackage: { fx: "bits 12 8,3 4 | dust 24 8,15 6", extra: { lid: d("trim", 1, 5, "44444444444444/33333333333333"), _gem: d("gold", 4, 3, "...55.../...55.../55555555/.555555./.55..55./.5....5.") }, tracks: { "l r": "0|2 h.6 cut|4 s0 hold|12 y-1 hold|14 hold|34", lid: "4|6 y-1 hold|7 hold|8 y-1 hold|9 hold|12", body: "0|6 y-1 hold|7 hold|8 y-1 hold|9 hold|24 y1 hold|26 hold|34", seam: "0|6 y-1 hold|7 hold|8 y-1 hold|9 hold|34", _gem: "12 y4|14 y-2 out|16 y-6 out|18 y-7|20 y-6|22 y-2 in|24 y4 in" } },
   packagecheck: { fx: "winddown 4 7,1 ruby | hit 10 11,11 leaf 6 | dust 10 6,14 6", tracks: { tape: "@t 0|2 b0|4 b.4|6 b.8|8 b1|18", "badge tick": "0|2 s0|10 !|12|18", tick: "0|10 s0|12|18", "body line tape": "0|10 y1|12|18" } },
   newmessage: { fx: "puff 4 6,8 sapphire 5 | hit 10 8,5 paper 4", tracks: { "body plus": "0|2 s0|6 y1|8|18", plus: "0|6 s0|10 !|12|18" } },
   rss: { fx: "ring 2 4,12 gold 5", tracks: { dot: "0|2 !|4|18", near: "0|2 s0|6 !|8|18", far: "0|2 s0|10 !|12|18", "dot near far": "0|14 l1|16|18" } },

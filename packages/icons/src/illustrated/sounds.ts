@@ -1,4 +1,4 @@
-import { AROUND, whole } from "./loops";
+import { AROUND, RING, arrow, whole } from "./loops";
 import { box, form, icon, tube, group, pearl, line, rect, dot } from "./parts";
 
 /** Playing, recording, listening. */
@@ -10,10 +10,10 @@ export const sounds = {
     tube(p.sky, "M50 14.5Q62 32 50 49.5", 7),
   ]),
   repeat: icon("Repeat", "shake", (p) => [
-    tube(p.blue, "M9 30V26Q9 17 18 17H54", 7.6),
-    tube(p.blue, "M45.5 8L54.5 17L45.5 26", 7.6),
-    tube(p.violet, "M55 34V38Q55 47 46 47H10", 7.6),
-    tube(p.violet, "M18.5 38L9.5 47L18.5 56", 7.6),
+    arrow(p.blue, "M9 30V26Q9 17 18 17H54", 6.4),
+    arrow(p.blue, "M45.5 8L54.5 17L45.5 26", 6.4),
+    arrow(p.violet, "M55 34V38Q55 47 46 47H10", 6.4),
+    arrow(p.violet, "M18.5 38L9.5 47L18.5 56", 6.4),
   ]),
   shuffle: icon("Shuffle", "shake", (p) => [
     group("translate(0)", tube(p.violet, "M6 46.5H13C27 46.5 31 17.5 45 17.5H48", 9), form(p.violet, "M47 9Q47 5 50.5 7L60 15Q63 17.5 60 20L50.5 28Q47 30 47 26Z")),
@@ -24,8 +24,8 @@ export const sounds = {
     form(p.blue, "M25 14Q25 8 30.5 11L55 27.5Q60 32 55 36.5L30.5 53Q25 56 25 50Z", "M29.5 17V34"),
   ]),
   skipahead: icon("Skip ahead", "spring", (p) => [
-    group("translate(0)", whole(tube(p.blue, AROUND, 7.6))),
-    form(p.violet, "M23.4 27.2Q23.4 24.4 25.9 25.8L36.2 31.8Q38.2 33.1 36.2 34.4L25.9 40.4Q23.4 41.8 23.4 39Z"),
+    group("translate(0)", whole(arrow(p.blue, AROUND, RING))),
+    form(p.violet, "M27.2 27.1Q27.2 24.3 29.7 25.7L40 31.7Q42 33 40 34.3L29.7 40.3Q27.2 41.7 27.2 38.9Z"),
   ]),
   bellringing: icon("Bell ringing", "sway", (p) => [
     pearl(32, 51, 6.6, p.red),

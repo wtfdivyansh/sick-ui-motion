@@ -120,8 +120,8 @@ export const signs: Record<string, Score> = {
       const swell = (ms: number) => 1 + z * (-0.04 * dent(ms, 0, 220) + 0.06 * knock(ms, stop - 30, 3, 0.28));
       return {
         "0": { pivot: [32, 33], at: (ms) => ({ wide: swell(ms), turn: wound(ms) }) },
-        "1": { pivot: [33, 33], at: (ms) => ({ turn: 2 * wound(ms) }) },
-        "2": { pivot: [33, 33], at: (ms) => ({ turn: wound(ms) }) },
+        "1": { pivot: [32, 33], at: (ms) => ({ turn: 2 * wound(ms) }) },
+        "2": { pivot: [32, 33], at: (ms) => ({ turn: wound(ms) }) },
       };
     },
   },
